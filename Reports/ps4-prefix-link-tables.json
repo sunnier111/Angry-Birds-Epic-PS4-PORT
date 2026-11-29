@@ -1,0 +1,10 @@
+{
+  "Status": "remote-link-tables-verified",
+  "Tables": [
+    {
+      "Remote": "/data/prospero-win/prefixes/epic-port-lab/dosdevices/.pw-symlinks",
+      "SHA256": "2038ab1deb13232df5aaf6c4b1a4a7c067a04d020c736d583dbb3468def45337",
+      "Links": 2
+    }
+  ]
+}

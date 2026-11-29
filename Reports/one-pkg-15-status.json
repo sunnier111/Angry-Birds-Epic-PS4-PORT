@@ -1,0 +1,22 @@
+{
+  "GeneratedUtc": "2026-11-26T21:58:00Z",
+  "Status": "implemented-built-uploaded-gameplay-unverified",
+  "UserReport": "v14: cursor still unusable/glitchy with right stick; R3 does nothing; dark bottom bar still present; asked to remove all R3 mentions from hints.",
+  "NewHypothesis": "The dark full-width band is likely an outline of an oversized background UIWidget drawn by ConsoleSelectionVisual.DrawOutline (mask/contour texture), not the hint label background. A region wider than half the screen is now skipped.",
+  "Fixes": [
+    "Removed all R3 wording from console hints ('R1x2: Free') and free hint ('R1x2: Console mode ... D-pad: Cursor').",
+    "Free cursor no longer reads right-stick axes 2/3 (they jitter/fail through this bridge); D-pad/arrow keys now drive the hand cursor.",
+    "ConsoleSelectionVisual.DrawOutline skips contours for regions wider than 50% of screen or taller than 30%, to prevent the full-width dark band."
+  ],
+  "StaticChecks": {
+    "UnityBuild": "Reports/build-WindowsLab-e4d97108052644cdbf1dae3bd1f331e1.log: built, ExitCode 0, Unity 2021.3.6f1",
+    "PackageValidation": "PkgTool digest and metadata passed; 792 player files"
+  },
+  "Package": {
+    "Path": "Artifacts\\AngryBirdsEpic-PS4-OnePkg-15.pkg",
+    "SHA256": "C2C318AEAEAA02C69DBF325CBC984FF1E1C0FB58D44C0EF84FEF8D7977BACD76",
+    "Bytes": 2144010240,
+    "ConsoleFileSizeConfirmed": true
+  },
+  "Honesty": "No 100% guarantee: the band's source was not confirmed at runtime. If it persists in v15, a runtime UI hierarchy dump is required instead of further guesses."
+}

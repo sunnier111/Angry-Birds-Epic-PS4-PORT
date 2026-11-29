@@ -1,0 +1,24 @@
+Mono path[0] = 'C:/Games/EpicPortLab/EpicPortLab_Data/Managed'
+Mono config path = 'C:/Games/EpicPortLab/MonoBleedingEdge/etc'
+GetIpAddrTable failed with error 2
+Error: Operation has failed with error 0x2: File not found.
+
+Found NO interfaces on host .
+GetIpAddrTable failed with error 2
+Error: Operation has failed with error 0x2: File not found.
+
+Multi-casting "[IP] 0.0.0.0 [Port] 55224 [Flags] 2 [Guid] 459604426 [EditorId] 937692271 [Version] 1048832 [Id] WindowsPlayer(2,PS5) [Debug] 1 [PackageName] WindowsPlayer [ProjectName] EpicPortLab" to [225.0.0.222:54997]...
+Starting managed debugger on port 56426
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=0.0.0.0:56426
+Initialize engine version: 2021.3.6f1 (7da38d85baf6)
+[Subsystems] Discovering subsystems at path C:/Games/EpicPortLab/EpicPortLab_Data/UnitySubsystems
+Forcing GfxDevice: Direct3D 11
+GfxDevice: creating device client; threaded=1; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: PS5 (ID=0x9920)
+    Vendor:   ATI
+    VRAM:     1344 MB
+    Driver:   35.0.21025.1024
+Begin MonoManager ReloadAssembly
+- Completed reload, in  1.337 seconds

@@ -1,0 +1,33 @@
+PASS initial focus prefers a playable bird and does not activate it
+PASS stick selects the bird above instead of moving a free cursor
+PASS held stick has a repeat delay
+PASS first confirm selects the acting bird
+PASS target selection follows direction and ignores menu controls
+PASS moving or confirming a target never silently replaces the actor
+PASS circle cancels target selection and returns to the bird
+PASS neutral stick rearms a new directional press
+PASS a removed or unavailable actor cancels a pending action
+PASS an enemy cannot become the acting bird
+PASS loading or empty screens retain no stale selection
+PASS directional level selection can reach an offscreen unlocked level
+PASS a modal replaces world selection without committing a world action
+PASS focus loss clears selection before resume
+PASS a newly ready bird replaces temporary enemy focus after loading
+PASS an actor that lost its turn cannot retain a pending action
+PASS explicit enemy focus remains stable for opening its details
+PASS shop reveals an offscreen right offer with horizontal movement only
+PASS shop reveals an offscreen left offer without moving a visible offer
+PASS visible shop offers do not recenter or jump
+PASS outline crop contains the selected character with padding
+PASS crop placement retains the original screen position
+PASS character mask uses less than one twentieth of the previous full-screen pixel area
+PASS fully offscreen selection does not allocate a render surface
+PASS partial edge selection clamps to the visible screen
+PASS startup waits at zero when no work has completed
+PASS real balancing completion advances the startup bar
+PASS elapsed time without new work never advances the bar
+PASS completed scene fraction advances the current startup phase
+PASS registering more pending scenes does not move the bar backward
+PASS bar does not claim full readiness while original startup is still visible
+PASS completion requires initialized game and original startup dismissal
+PASS later scene loads cannot restart the edition startup screen

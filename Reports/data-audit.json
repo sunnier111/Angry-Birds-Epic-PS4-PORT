@@ -1,0 +1,1538 @@
+{
+  "GeneratedUtc": "2026-11-22T09:54:54.302626+00:00",
+  "Game": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Game",
+  "Serializer": "ABHModelSerializer",
+  "SchemaAssemblies": [
+    {
+      "Name": "protobuf-net",
+      "SHA256": "9D4ED08C8E733BED198262E44889EAA924C7834845411F97BEAE624D174F8560"
+    },
+    {
+      "Name": "ABHSharedClient",
+      "SHA256": "C5F5CC31F4BC789F05B5BAAFFBD7A8BEBF077804B5D02C9461556247C07374C7"
+    },
+    {
+      "Name": "ABH.Chimera.Library.Components",
+      "SHA256": "460451765575C42ABD2936BB1F2D7F5C47BC597C48B363B6ACF95F73E69A7D31"
+    },
+    {
+      "Name": "ABH.Shared.Models.Serialization",
+      "SHA256": "F75C6C64929A95A7286D29FC8C128E4C15B414BB2BC7D9F283D44A1BF0A1823F"
+    }
+  ],
+  "Containers": [
+    {
+      "File": "Assets\\StreamingAssets\\local\\live_SerializedBalancingDataContainer_2.0.0.bytes",
+      "CompressedBytes": 274264,
+      "PayloadBytes": 3599757,
+      "GZip": true,
+      "SHA256": "AFB22DCB669F30105A0E4DC0CF27E44403E023F12A6857F93CFD26A49658929F",
+      "Properties": [
+        {
+          "Name": "AllBalancingData",
+          "Type": "System.Collections.Generic.Dictionary\u00602[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Byte[], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+          "Count": 54
+        },
+        {
+          "Name": "Version",
+          "Type": "System.String",
+          "Count": null
+        }
+      ],
+      "Tables": [
+        {
+          "Name": "ABH.Shared.BalancingData.AchievementBalancingData",
+          "Bytes": 64,
+          "SHA256": "CC5EAF13020BF744D2D37CB55BF20525E41DE475DC04DFD1CEDCD539AFF265C8",
+          "Records": 3,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.BannerBalancingData",
+          "Bytes": 177,
+          "SHA256": "7ADDBCDC56BEBB22F8B53E311A45C4DA7DC7A34E7D1B18317CAD1A5117421193",
+          "Records": 3,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.BannerItemBalancingData",
+          "Bytes": 78849,
+          "SHA256": "773DF4FBC3616915271C0FE84EBB6E803F89611C08FAB1AA39B957E5BFAA1F6C",
+          "Records": 478,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.BasicItemBalancingData",
+          "Bytes": 19991,
+          "SHA256": "DD579402D8474D2526245D3D1398F9AA82EF0474813E637C1E21F58B5F6CD1DF",
+          "Records": 306,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.BattleBalancingData",
+          "Bytes": 1168668,
+          "SHA256": "62584BCB6596460B3BAE4F28A18C1CCC6EA3023C9F32822DC59467CB3D54DC88",
+          "Records": 3846,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.BattleHintBalancingData",
+          "Bytes": 5715,
+          "SHA256": "17E3DA44DABD9260C65448F7011CBAC1D29BEDE3980A1E7BCAAECEAA65F6A916",
+          "Records": 14,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.BattleParticipantTableBalancingData",
+          "Bytes": 272797,
+          "SHA256": "93248099104752403F01CB5843AD37C0D20DE550CF65FAF9C4F4994B5C240932",
+          "Records": 1520,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.BirdBalancingData",
+          "Bytes": 5989,
+          "SHA256": "2B125185115BC19F8A42D17333E4EBDF253FD34425635F44E13D26985BA99F19",
+          "Records": 47,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.BonusPerFriendBalancingData",
+          "Bytes": 869,
+          "SHA256": "90AF0FA6A7BF6002F5F14B51036F5C75B5FC4EB7EBAD1EFE062E0F94AFB654C8",
+          "Records": 30,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.BossBalancingData",
+          "Bytes": 4508,
+          "SHA256": "37775907AF086F7F30D9F6A9F4D96C255A52A39781B50C76BA42F4B76267A5C6",
+          "Records": 10,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.BuyableShopOfferBalancingData",
+          "Bytes": 84200,
+          "SHA256": "009641019203F51378E6187DCD9E5C8D7F8D533BC1686BCA6EF067A034549EB8",
+          "Records": 369,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.ChronicleCaveBattleBalancingData",
+          "Bytes": 86607,
+          "SHA256": "D60FC67F315F89C09AE7EE06BD6698FC770F997FD1CBB677EA13D81AA5066FF6",
+          "Records": 395,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.ChronicleCaveBattleParticipantTableBalancingData",
+          "Bytes": 690974,
+          "SHA256": "9FB457CE17FB89294F410D93EF26345AC57D8EB916748145135948BF43C28A7D",
+          "Records": 1847,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.ChronicleCaveFloorBalancingData",
+          "Bytes": 7966,
+          "SHA256": "8D6ACCD91DCB37574306827C4EFB993B6489CE28D3FA1B3FD377BD96039BF180",
+          "Records": 19,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.ChronicleCaveHotspotBalancingData",
+          "Bytes": 27878,
+          "SHA256": "FB9CD453D4AF98C42330F46D567AE02BA741A7E58419E406D836269EF6C39301",
+          "Records": 261,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.ClassItemBalancingData",
+          "Bytes": 26678,
+          "SHA256": "03E7B6B002C750CD1F6BD6D11C70FCE73A6843280205FE68FC62FB02395D55F1",
+          "Records": 207,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.ClassSkinBalancingData",
+          "Bytes": 6075,
+          "SHA256": "5BCCF217F8131615D122501C5E8418819767B58C4A1A409AB00DAC4ED0DB8004",
+          "Records": 68,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.ClientConfigBalancingData",
+          "Bytes": 1078,
+          "SHA256": "D9906E3F8EDB6CD13A900962D28016B11215145C48A0B9FC346E52FCB55FE507",
+          "Records": 3,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.CollectionGroupBalancingData",
+          "Bytes": 9038,
+          "SHA256": "8F91C53D488618335E50D55C09645CCEB4BB4318E4E861E781F9399286E03D8D",
+          "Records": 15,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.ConditionalInventoryBalancingData",
+          "Bytes": 2131,
+          "SHA256": "DBE9043556AC3E7AB3222A08BAA497D67354061B54ACADDA648B96ABE776B381",
+          "Records": 19,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.ConsumableItemBalancingData",
+          "Bytes": 9151,
+          "SHA256": "1FD0D602A704A66A1265B102F6AADC475F6D07D112D7E44B4D30FDDDDE2D3604",
+          "Records": 51,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.CraftingItemBalancingData",
+          "Bytes": 3485,
+          "SHA256": "0B55D05FFF377A7849BB8AC7EF4C82ED6CB1875A3FA7BBACAB1B6015C827DB01",
+          "Records": 32,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.CraftingRecipeBalancingData",
+          "Bytes": 16654,
+          "SHA256": "C7C4C90649A26F0E11E2461ACD79D95135765B005AA4861CECC6D1A421277747",
+          "Records": 143,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.CustomMessageBalancingData",
+          "Bytes": 1882,
+          "SHA256": "E09EC5A1DAA1E081F4F2FA67953C6D589074956D1F79C07EF5FBCE6851B2D498",
+          "Records": 11,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.DailyLoginGiftsBalancingData",
+          "Bytes": 16453,
+          "SHA256": "04DA5285855C516A0E4DB86956A0DC6525D686FDA4AE1CB2014F35FEA341BB97",
+          "Records": 27,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.EnchantingBalancingData",
+          "Bytes": 11687,
+          "SHA256": "44A53EA2E4A6F661447B37B179DB46D0E94F0175C0C17989DD6A0BBA2105EFD0",
+          "Records": 88,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.EquipmentBalancingData",
+          "Bytes": 42800,
+          "SHA256": "B7386086BB8633F695BD9C59EA6638EDED7A4F0F644D3EB6E3CEB52705197F88",
+          "Records": 304,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.EventItemBalancingData",
+          "Bytes": 11851,
+          "SHA256": "7073750DE179BC7EB744581B2122C4DD17828BB9D923BA1E4F85CB15D38D5877",
+          "Records": 58,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.EventPopupBalancingData",
+          "Bytes": 36,
+          "SHA256": "6DEDF2B8F5ECABA8D2F63FFDE19CAA1B657843F8ED43FBE60816175E3ECE6024",
+          "Records": 1,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.ExperienceLevelBalancingData",
+          "Bytes": 2765,
+          "SHA256": "DAFE4DE55101F15AEB6E1BE8F8D3BA7273046AF41C377DBEC80AF379C73D9754",
+          "Records": 69,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.ExperienceMasteryBalancingData",
+          "Bytes": 1289,
+          "SHA256": "37DC4C31D6A0B94A23567E45C6EB47FA688626F1A5425EAD96E0FC9EF1A0DE40",
+          "Records": 70,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.ExperienceScalingBalancingData",
+          "Bytes": 484,
+          "SHA256": "7C8E4353A735CA7C827F20CCF3217959A8D6A422735F527B8C2F17D3CB420910",
+          "Records": 24,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.GachaShopOfferBalancingData",
+          "Bytes": 52769,
+          "SHA256": "38157BA342B3441A0C554DE168F61953F8C78E079B6D492E3D46D25663AA05B9",
+          "Records": 232,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.GlobalDifficultyBalancingData",
+          "Bytes": 144,
+          "SHA256": "7DC9FAF1AA12C6E0A8AB3AE381B78611681E3449C9D4C7F95A1B9A3E78C73F1B",
+          "Records": 3,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.HotspotBalancingData",
+          "Bytes": 187887,
+          "SHA256": "5E59D9FF3C803BBD9B01CC2B2369FC607B74A15E4EBCA378469A6EDA64B6442F",
+          "Records": 538,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.InventoryBalancingData",
+          "Bytes": 23547,
+          "SHA256": "A1A437C7FD34CCA649601B7ECFF4DDCB7DA4A63FD8595AEFB481F46A49660AF2",
+          "Records": 262,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.LoadingHintBalancingData",
+          "Bytes": 2989,
+          "SHA256": "3E4D43967328FBB347A59F4733F49D3BF742084FC2F46D3200A53D3F6547467C",
+          "Records": 51,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.LootTableBalancingData",
+          "Bytes": 296134,
+          "SHA256": "4EB0D1766EC8C12D808027B28DF3F1D5CC60143FC8AAE62067F7C31027023047",
+          "Records": 1401,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.MasteryItemBalancingData",
+          "Bytes": 4630,
+          "SHA256": "DA1994FB103C2FD369423710DE416C7F645FF2C7066D98135A07271B4B0236C7",
+          "Records": 47,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.MiniCampaignBalancingData",
+          "Bytes": 9459,
+          "SHA256": "CF6015ED279FE3D200436DBF6DEDA61B853A274DEA168BBC9B19CE704B73E92A",
+          "Records": 11,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.PigBalancingData",
+          "Bytes": 151685,
+          "SHA256": "E11015F50EB2F5C2A47AC5F2B5367BAE5517224F23644DEC1323EC31EB4BB6CF",
+          "Records": 471,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.PigTypePowerLevelBalancingData",
+          "Bytes": 334,
+          "SHA256": "19F8BD7F791B39DCDE5325B2C57C5182D5F3BCE63F35C11063A0408A25F0867D",
+          "Records": 19,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.PowerLevelBalancingData",
+          "Bytes": 2144,
+          "SHA256": "361C54BF2E3ADEF234E0D3AABC99D50F536AFCBD3BB605DD4DBB8BE36B9AC3C1",
+          "Records": 70,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.PremiumShopOfferBalancingData",
+          "Bytes": 6885,
+          "SHA256": "403361916E37E08934B0570A6B3009D88536B1418DC3BBE6EDAEC7F8AB685208",
+          "Records": 32,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.PvPAIBalancingData",
+          "Bytes": 71,
+          "SHA256": "F8FF64D768DD6156D0A4241BFF623EAFCD40D6C24ABC321C2CC894079C1EDE91",
+          "Records": 1,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.PvPObjectivesBalancingData",
+          "Bytes": 8547,
+          "SHA256": "61C422DE2B6D29626C2C5F9429A61AC0F3FBD8CAC254A5D2BDAF2948FCC226B1",
+          "Records": 111,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.ResourceCostPerLevelBalancingData",
+          "Bytes": 71852,
+          "SHA256": "4426C215F1D491EA2FC9422E15B91F9A89181FB6A00186707C7B914DC678633B",
+          "Records": 523,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.SalesManagerBalancingData",
+          "Bytes": 4912,
+          "SHA256": "ECF60C907246C8699A32073F01A12A6CFA93FEAF2FF7E4B63BC5ACB69EFBF2E0",
+          "Records": 20,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.ScoreBalancingData",
+          "Bytes": 77,
+          "SHA256": "C4B10DFF7534AAE4D3251BBBCE5DACE4CE4669905FF0013E61802E6E73D5C1B6",
+          "Records": 1,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.ShopBalancingData",
+          "Bytes": 5699,
+          "SHA256": "DA6BC79A9FFAB022CC43C734C5646F0C474C099EAE7CE0671FE1ADFB96E875E7",
+          "Records": 56,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.SkillBalancingData",
+          "Bytes": 140995,
+          "SHA256": "3956E069349C6B0BC9FCDAF6D3AA6A1E3A6C14A079CC920B8CCF23BC13009B88",
+          "Records": 687,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.SocialEnvironmentBalancingData",
+          "Bytes": 305,
+          "SHA256": "D34E290B924B8FFF8DF1A392F05D5C5863280EE360020550F4A56CFA0865E7D1",
+          "Records": 1,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.ThirdPartyIdBalancingData",
+          "Bytes": 5711,
+          "SHA256": "DE1A57CBCDDFBA7E50E5BDD6D1122F11F1507E54AFC67A4E01636EAB000A80D6",
+          "Records": 73,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.BalancingData.WorldBalancingData",
+          "Bytes": 1015,
+          "SHA256": "03D9EE5034AA528B8A919E01CEE17434DD491481920D102080462BC4BEDC4B0B",
+          "Records": 1,
+          "SchemaResolved": true,
+          "Error": null
+        }
+      ]
+    },
+    {
+      "File": "Assets\\StreamingAssets\\local\\live_SerializedEventBalancingDataContainer.bytes",
+      "CompressedBytes": 5467,
+      "PayloadBytes": 50614,
+      "GZip": true,
+      "SHA256": "EB99E19F76B5E6C2A6B1EFC086C389CF5DA06EDBCA8ADA5426F97E407B9F5287",
+      "Properties": [
+        {
+          "Name": "AllBalancingData",
+          "Type": "System.Collections.Generic.Dictionary\u00602[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Byte[], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+          "Count": 5
+        },
+        {
+          "Name": "Version",
+          "Type": "System.String",
+          "Count": null
+        }
+      ],
+      "Tables": [
+        {
+          "Name": "ABH.Shared.Events.BalancingData.BonusEventBalancingData",
+          "Bytes": 6199,
+          "SHA256": "44F0EFFF1F29FA1C621B43B07BB81D10DF68A60290AF53135C5303AC8B9604E7",
+          "Records": 61,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.Events.BalancingData.EventBalancingData",
+          "Bytes": 22605,
+          "SHA256": "33DEC3255305B33F7C92053427ABF490FC69088107A0A0D14421BA9BF740D5FE",
+          "Records": 25,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.Events.BalancingData.EventManagerBalancingData",
+          "Bytes": 3606,
+          "SHA256": "C27C214977EA9E59066285DDED0D5BE4D32AA0C8328F066FB65CD008A1E7AF02",
+          "Records": 52,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.Events.BalancingData.EventPlacementBalancingData",
+          "Bytes": 9225,
+          "SHA256": "5B9C4ED8DBE754E85205D9F6358C4B0CD25336161190C5AB35EB0BE92FFB318F",
+          "Records": 129,
+          "SchemaResolved": true,
+          "Error": null
+        },
+        {
+          "Name": "ABH.Shared.Events.BalancingData.PvPSeasonManagerBalancingData",
+          "Bytes": 8649,
+          "SHA256": "710481D51B528330908299A4F15789AB87C74BF32892BBE97C9C5A9820F0EC7D",
+          "Records": 11,
+          "SchemaResolved": true,
+          "Error": null
+        }
+      ]
+    }
+  ],
+  "Localizations": [
+    {
+      "File": "Assets\\Resources\\Loca\\Chinese__Simplified_.bytes",
+      "Entries": 5603,
+      "TextsSHA256": "81F67D818939F9D4FE6BB08290D8899976FB5932925F234DCBE2E8307B28D60F",
+      "GZip": true,
+      "SHA256": "BAC66EDC9570986B7522FAC2E7AB80B2FC51B467100CA6BB0765E7994E25BD78",
+      "Error": null
+    },
+    {
+      "File": "Assets\\Resources\\Loca\\Chinese__Traditional_.bytes",
+      "Entries": 5603,
+      "TextsSHA256": "D4116EFFC4351876B7EB19F6345FBA5DCD4D6A60254AB0069853499C76024D4C",
+      "GZip": true,
+      "SHA256": "D5318388118AD0A5DAF708BCCADB467EEA5CF3933134E210964B6871F57C12FF",
+      "Error": null
+    },
+    {
+      "File": "Assets\\Resources\\Loca\\English.bytes",
+      "Entries": 5603,
+      "TextsSHA256": "72A92D53698CEEECD22DF40CC54360F7FEB0517F2FC9BAAA488FC430EE1120CE",
+      "GZip": true,
+      "SHA256": "927C0100C6747D03295DE62467FBBD0E16C05D7A737EA0B36FB67C68B2CB1488",
+      "Error": null
+    },
+    {
+      "File": "Assets\\Resources\\Loca\\French.bytes",
+      "Entries": 5603,
+      "TextsSHA256": "DC294AEE5C8259C31DB1BA56A5CA8CEE623703ED4C0C1EA2E8A408BF81CCF499",
+      "GZip": true,
+      "SHA256": "3ED12FBC669739A34ABE6E473F5BD1DB4C3B23C23E9856D4F1F655CD0C092321",
+      "Error": null
+    },
+    {
+      "File": "Assets\\Resources\\Loca\\German.bytes",
+      "Entries": 5603,
+      "TextsSHA256": "BACC0BE698B7EFBB4387C013D37539A813D85C33C70F318A2EFF004DD9A897F7",
+      "GZip": true,
+      "SHA256": "DD262957D2CB41108D6A646F5ABA6888830D97DF24EE2C51F8564EA6EFB03242",
+      "Error": null
+    },
+    {
+      "File": "Assets\\Resources\\Loca\\Italian.bytes",
+      "Entries": 5603,
+      "TextsSHA256": "14B9879B1C609D50B0D77D2DD2E5F41DBFC118DBDD0397CAE985C950672925BB",
+      "GZip": true,
+      "SHA256": "28310AC6EF44A243FF809B44848DFD0A21F2887BC4E3FA1DF2003779CC7F4641",
+      "Error": null
+    },
+    {
+      "File": "Assets\\Resources\\Loca\\Japanese.bytes",
+      "Entries": 5603,
+      "TextsSHA256": "2E918D995704DA5B2015857A0005AA609BF1718C792C79B1C5D6430802CE2A3D",
+      "GZip": true,
+      "SHA256": "1B084A965D09A533B11950263A24D9EADC40389D4D9DCFC53CB875E62065924D",
+      "Error": null
+    },
+    {
+      "File": "Assets\\Resources\\Loca\\Korean.bytes",
+      "Entries": 5603,
+      "TextsSHA256": "F3665865EF4B9C2F9FA91230E4CC07D42A80EA673065CD9A84399D8CB773FEFA",
+      "GZip": true,
+      "SHA256": "5E3BEE0F9C968027D3EFDC70E8EB44B6E9B1A765ADD6DE5F50B149D43BBF4B0F",
+      "Error": null
+    },
+    {
+      "File": "Assets\\Resources\\Loca\\Portuguese__Brazil_.bytes",
+      "Entries": 5603,
+      "TextsSHA256": "43174EB160FD1FD6B067061BEEB1B4CDACADB7E0D1F7B5FCD8F98A7E076D4D6C",
+      "GZip": true,
+      "SHA256": "1B3C060B66DBCFA83160EFCD8C3A065E251C5C741697E91D2E7E7A77CE0968EB",
+      "Error": null
+    },
+    {
+      "File": "Assets\\Resources\\Loca\\Russian.bytes",
+      "Entries": 5603,
+      "TextsSHA256": "794CFF473CF22A8EDA03B2B6E8E649A47275B8C3249B42DFA2F2B5D194B6434F",
+      "GZip": true,
+      "SHA256": "CA5E4ADDAE558A2512A7A7E055545C132FE9A6CF1D8AE694CDF588CB53419373",
+      "Error": null
+    },
+    {
+      "File": "Assets\\Resources\\Loca\\Spanish.bytes",
+      "Entries": 5603,
+      "TextsSHA256": "3DC16454B173C8A763090F04B0B72E29D58EB63C78526B0FE88D55C8D260F782",
+      "GZip": true,
+      "SHA256": "DCD59724A3CBC9EC5B935280C9CED04F327AC18F9C29538223C589919D9ABECD",
+      "Error": null
+    },
+    {
+      "File": "Assets\\StreamingAssets\\local\\live_Chinese__Simplified_.bytes",
+      "Entries": 5662,
+      "TextsSHA256": "4192111D5F89DAAC34917F6C0F55C9B6807340DF453FB58C87AC4F054A0563D7",
+      "GZip": true,
+      "SHA256": "17070E5F06A3F896C61C58C1CC90184AA19D49DA59EEDE5975DD0F9B6CCF7F32",
+      "Error": null
+    },
+    {
+      "File": "Assets\\StreamingAssets\\local\\live_Chinese__Traditional_.bytes",
+      "Entries": 5662,
+      "TextsSHA256": "BA290475B3CA98F8CD41AF5CA91D01944C865404814F34FC8B06187F617E99C3",
+      "GZip": true,
+      "SHA256": "81D7AE7145F62DC9D05A51B5DF58E55622C043FF9B4571FA04D2742224A8DECC",
+      "Error": null
+    },
+    {
+      "File": "Assets\\StreamingAssets\\local\\live_English.bytes",
+      "Entries": 5662,
+      "TextsSHA256": "327CF6CB9A5E6744A5B57D81E323AD121E584352DB90C81F8EB1402F4AF4E0B5",
+      "GZip": true,
+      "SHA256": "FCC10EF41D687259AD653FCE1F167635235D88E35F2412903EDABBCBC45CF067",
+      "Error": null
+    },
+    {
+      "File": "Assets\\StreamingAssets\\local\\live_French.bytes",
+      "Entries": 5662,
+      "TextsSHA256": "514D8BF2139E9876B1F8EAFF25B84BCE828D73AD57933CAC4894C07979F94DF8",
+      "GZip": true,
+      "SHA256": "B6AB0EABBD14FCCE723384D8FFD82BEB2414B9481B584A9DE721F0C7D4D8B390",
+      "Error": null
+    },
+    {
+      "File": "Assets\\StreamingAssets\\local\\live_German.bytes",
+      "Entries": 5662,
+      "TextsSHA256": "454F0298D19F6C3BE3C66C8F9C4EC1FA42488ACBA05BB693A01939DB4882CFFD",
+      "GZip": true,
+      "SHA256": "E8B0B5DA0AAD47F49B7B6DB5BAC27FB40AA68479F59D156B3304D1025B760513",
+      "Error": null
+    },
+    {
+      "File": "Assets\\StreamingAssets\\local\\live_Italian.bytes",
+      "Entries": 5662,
+      "TextsSHA256": "4D4CC468ACA6712DEB042ADEBC0DB88FAB15EC22F592F5ACB9596606181825A8",
+      "GZip": true,
+      "SHA256": "54AF3780A9F23C98C9BDAA45AC4C9ACA4AF5E0FEE044E5E2D78B43E6E8998C43",
+      "Error": null
+    },
+    {
+      "File": "Assets\\StreamingAssets\\local\\live_Japanese.bytes",
+      "Entries": 5662,
+      "TextsSHA256": "7C543E3743EFB8ECF207EF9BA0538504381BC67E61888872C169F9F0DF940873",
+      "GZip": true,
+      "SHA256": "580CD85BC8733A836C95E8FF383AC85105F197604A184DF417619FF713F9FB2A",
+      "Error": null
+    },
+    {
+      "File": "Assets\\StreamingAssets\\local\\live_Korean.bytes",
+      "Entries": 5662,
+      "TextsSHA256": "450468FFAD50C13532D2F40D44287DD315C5D59217F8EFC47E0B9E1304311276",
+      "GZip": true,
+      "SHA256": "8BE68B182D3C6EE907CC8723B5543E5E8D34C3B066A61EE609F40D740E75A30D",
+      "Error": null
+    },
+    {
+      "File": "Assets\\StreamingAssets\\local\\live_Portuguese__Brazil_.bytes",
+      "Entries": 5662,
+      "TextsSHA256": "A534E106E1CD6CC0EBE7E70F9571F4456EEB52C67E887220DF6D9C3A06180FFD",
+      "GZip": true,
+      "SHA256": "6FFA87BB64A53775C5C981297E59E0DD14C6B0015E40E32BF37F86C5F594850A",
+      "Error": null
+    },
+    {
+      "File": "Assets\\StreamingAssets\\local\\live_Russian.bytes",
+      "Entries": 5662,
+      "TextsSHA256": "9A2E58C7A763AEE334FB211005443E7A3113FDDDD8F0B035962EBA3A23A18BCE",
+      "GZip": true,
+      "SHA256": "F0DC790453ED4A210D933ABF08EBF26399AF42D785229428D3E658FB749B03B3",
+      "Error": null
+    },
+    {
+      "File": "Assets\\StreamingAssets\\local\\live_Spanish.bytes",
+      "Entries": 5662,
+      "TextsSHA256": "193B5802A6F05B734F803F4CF276E746017028E9B5524AA54AC89EE8A57E35B0",
+      "GZip": true,
+      "SHA256": "979A297B34B6C6FF523E46B0885CEA1B15CA27F5A24CC82708724E25B2924A81",
+      "Error": null
+    }
+  ],
+  "Enums": [
+    {
+      "Type": "ABH.Shared.Generic.BattleEffectType",
+      "Values": [
+        {
+          "Name": "None",
+          "Value": 0
+        },
+        {
+          "Name": "Evade",
+          "Value": 1
+        },
+        {
+          "Name": "Miss",
+          "Value": 2
+        },
+        {
+          "Name": "DoDamage",
+          "Value": 3
+        },
+        {
+          "Name": "DoWeaponDamage",
+          "Value": 4
+        },
+        {
+          "Name": "DealFriendlyFireDamage",
+          "Value": 5
+        },
+        {
+          "Name": "IncreaseDamage",
+          "Value": 6
+        },
+        {
+          "Name": "IncreaseDamageSet",
+          "Value": 7
+        },
+        {
+          "Name": "DoHeal",
+          "Value": 8
+        },
+        {
+          "Name": "Taunt",
+          "Value": 9
+        },
+        {
+          "Name": "DebuffAttacker",
+          "Value": 10
+        },
+        {
+          "Name": "TemporaryHealthBuff",
+          "Value": 11
+        },
+        {
+          "Name": "ReduceDamageReceivedIfSheltering",
+          "Value": 12
+        },
+        {
+          "Name": "ReduceDamageReceived",
+          "Value": 13
+        },
+        {
+          "Name": "Tumble",
+          "Value": 14
+        },
+        {
+          "Name": "Protect",
+          "Value": 15
+        },
+        {
+          "Name": "Thorn",
+          "Value": 16
+        },
+        {
+          "Name": "ApplyStunDelayed",
+          "Value": 17
+        },
+        {
+          "Name": "Stun",
+          "Value": 18
+        },
+        {
+          "Name": "SlowMotionOnEnemies",
+          "Value": 19
+        },
+        {
+          "Name": "Charge",
+          "Value": 20
+        },
+        {
+          "Name": "ReduceDamageDealt",
+          "Value": 21
+        },
+        {
+          "Name": "StunAttacker",
+          "Value": 22
+        },
+        {
+          "Name": "Sheltered",
+          "Value": 23
+        },
+        {
+          "Name": "ShelterAndCounter",
+          "Value": 24
+        },
+        {
+          "Name": "Counter",
+          "Value": 25
+        },
+        {
+          "Name": "CounterWithSource",
+          "Value": 26
+        },
+        {
+          "Name": "ModifyDamageByRage",
+          "Value": 27
+        },
+        {
+          "Name": "RageBlocked",
+          "Value": 28
+        },
+        {
+          "Name": "ModifyDamageByHealth",
+          "Value": 29
+        },
+        {
+          "Name": "ModifyDamageByHealthTreshold",
+          "Value": 30
+        },
+        {
+          "Name": "HealCounter",
+          "Value": 31
+        },
+        {
+          "Name": "HealLink",
+          "Value": 32
+        },
+        {
+          "Name": "HealOnAttackTarget",
+          "Value": 33
+        },
+        {
+          "Name": "VolleyDamage",
+          "Value": 34
+        },
+        {
+          "Name": "SpreadDamage",
+          "Value": 35
+        },
+        {
+          "Name": "HealOnDOT",
+          "Value": 36
+        },
+        {
+          "Name": "StealHealing",
+          "Value": 37
+        },
+        {
+          "Name": "HealForTurnDamage",
+          "Value": 38
+        },
+        {
+          "Name": "IncreaseRage",
+          "Value": 39
+        },
+        {
+          "Name": "ReduceRage",
+          "Value": 40
+        },
+        {
+          "Name": "TriggerReviveSkill",
+          "Value": 41
+        },
+        {
+          "Name": "Reflect",
+          "Value": 42
+        },
+        {
+          "Name": "ReduceHealingReceived",
+          "Value": 43
+        },
+        {
+          "Name": "IncreaseHealingReceived",
+          "Value": 44
+        },
+        {
+          "Name": "IncreaseDamagePermanent",
+          "Value": 45
+        },
+        {
+          "Name": "IncreaseDamageVsRed",
+          "Value": 46
+        },
+        {
+          "Name": "IncreaseDamageVsYellow",
+          "Value": 47
+        },
+        {
+          "Name": "IncreaseDamageVsWhite",
+          "Value": 48
+        },
+        {
+          "Name": "IncreaseDamageVsBlack",
+          "Value": 49
+        },
+        {
+          "Name": "IncreaseDamageVsBlues",
+          "Value": 50
+        },
+        {
+          "Name": "IncreaseHealthPermanent",
+          "Value": 51
+        },
+        {
+          "Name": "IncreaseDamagePermanentOnce",
+          "Value": 52
+        },
+        {
+          "Name": "IncreaseHealthPermanentOnce",
+          "Value": 53
+        },
+        {
+          "Name": "IncreaseHealthPermanentOnceSet",
+          "Value": 54
+        },
+        {
+          "Name": "LeechHealth",
+          "Value": 55
+        },
+        {
+          "Name": "Crit",
+          "Value": 56
+        },
+        {
+          "Name": "ReviveOnDeath",
+          "Value": 57
+        },
+        {
+          "Name": "IncreaseDamageReceived",
+          "Value": 58
+        },
+        {
+          "Name": "IgnoreDamageIfLower",
+          "Value": 59
+        },
+        {
+          "Name": "IgnoreDamageIfHigher",
+          "Value": 60
+        },
+        {
+          "Name": "DropGold",
+          "Value": 61
+        },
+        {
+          "Name": "ModifyDamageByDefeatedPig",
+          "Value": 62
+        },
+        {
+          "Name": "ImmunityToCurses",
+          "Value": 63
+        },
+        {
+          "Name": "ImmunityToTaunt",
+          "Value": 64
+        },
+        {
+          "Name": "ImmunityToPurge",
+          "Value": 65
+        },
+        {
+          "Name": "DoFixedDamageDelayed",
+          "Value": 66
+        },
+        {
+          "Name": "DoFixedHealDelayed",
+          "Value": 67
+        },
+        {
+          "Name": "DoHealDelayed",
+          "Value": 68
+        },
+        {
+          "Name": "AddDamageWhenStunned",
+          "Value": 69
+        },
+        {
+          "Name": "AddDamageWhenStunnedFixed",
+          "Value": 70
+        },
+        {
+          "Name": "SummonCombatant",
+          "Value": 71
+        },
+        {
+          "Name": "IncreaseDamageDelayed",
+          "Value": 72
+        },
+        {
+          "Name": "ReduceDamageReceivedDelayed",
+          "Value": 73
+        },
+        {
+          "Name": "ReflectDelayed",
+          "Value": 74
+        },
+        {
+          "Name": "RefundConsumable",
+          "Value": 75
+        },
+        {
+          "Name": "DealDamageAndSelfDestruct",
+          "Value": 76
+        },
+        {
+          "Name": "DoNotGetKilledByBird",
+          "Value": 77
+        },
+        {
+          "Name": "AttackSameEnemy",
+          "Value": 78
+        },
+        {
+          "Name": "IncreaseRageOnAttacked",
+          "Value": 79
+        },
+        {
+          "Name": "ChanceToDispel",
+          "Value": 80
+        },
+        {
+          "Name": "ChanceToStun",
+          "Value": 81
+        },
+        {
+          "Name": "ChanceToStunSelf",
+          "Value": 82
+        },
+        {
+          "Name": "ChanceToChain",
+          "Value": 83
+        },
+        {
+          "Name": "HealBanner",
+          "Value": 84
+        },
+        {
+          "Name": "ReductionPerBirdAlive",
+          "Value": 85
+        },
+        {
+          "Name": "ReduceRageDamage",
+          "Value": 86
+        },
+        {
+          "Name": "RageblockAttacker",
+          "Value": 87
+        },
+        {
+          "Name": "ResistDispel",
+          "Value": 88
+        },
+        {
+          "Name": "Mocking",
+          "Value": 89
+        },
+        {
+          "Name": "DealDamageAndApplyStunDelayed",
+          "Value": 90
+        },
+        {
+          "Name": "ChangeAttackSkill",
+          "Value": 91
+        },
+        {
+          "Name": "BurnCurses",
+          "Value": 92
+        },
+        {
+          "Name": "Execute",
+          "Value": 93
+        },
+        {
+          "Name": "ChanceToReduceDamage",
+          "Value": 94
+        },
+        {
+          "Name": "LeechBlessingsForHealth",
+          "Value": 95
+        },
+        {
+          "Name": "ResistCurse",
+          "Value": 96
+        },
+        {
+          "Name": "ShareDamage",
+          "Value": 97
+        },
+        {
+          "Name": "ReduceRespawnDuration",
+          "Value": 98
+        },
+        {
+          "Name": "StealHeal",
+          "Value": 99
+        },
+        {
+          "Name": "DamageBanner",
+          "Value": 100
+        },
+        {
+          "Name": "ResetCharge",
+          "Value": 101
+        },
+        {
+          "Name": "IncreaseDamageToBanner",
+          "Value": 102
+        },
+        {
+          "Name": "ModifyHealingByHealthTreshold",
+          "Value": 103
+        },
+        {
+          "Name": "MirrorCurse",
+          "Value": 104
+        },
+        {
+          "Name": "ModifyDamageVsDebuff",
+          "Value": 105
+        },
+        {
+          "Name": "AttackRandomEnemy",
+          "Value": 106
+        },
+        {
+          "Name": "ReduceCharge",
+          "Value": 107
+        },
+        {
+          "Name": "TurnDamageIntoHealing",
+          "Value": 108
+        },
+        {
+          "Name": "TriggerEggSurprise",
+          "Value": 109
+        },
+        {
+          "Name": "Immunity",
+          "Value": 110
+        },
+        {
+          "Name": "TriggerShield",
+          "Value": 111
+        },
+        {
+          "Name": "ModifyCriticalStrike",
+          "Value": 112
+        },
+        {
+          "Name": "ModifyBedtime",
+          "Value": 113
+        },
+        {
+          "Name": "ModifyChainAttack",
+          "Value": 114
+        },
+        {
+          "Name": "ModifyHocusPokus",
+          "Value": 115
+        },
+        {
+          "Name": "ModifyDispel",
+          "Value": 116
+        },
+        {
+          "Name": "ModifyVigor",
+          "Value": 117
+        },
+        {
+          "Name": "ModifyMight",
+          "Value": 118
+        },
+        {
+          "Name": "ModifyVitality",
+          "Value": 119
+        },
+        {
+          "Name": "AddBonusTurn",
+          "Value": 120
+        },
+        {
+          "Name": "AddBonusTurnPvP",
+          "Value": 121
+        }
+      ]
+    },
+    {
+      "Type": "ABH.Shared.Generic.EffectTriggerType",
+      "Values": [
+        {
+          "Name": "None",
+          "Value": 0
+        },
+        {
+          "Name": "Instant",
+          "Value": 1
+        },
+        {
+          "Name": "OnReceiveDamage",
+          "Value": 2
+        },
+        {
+          "Name": "OnTarget",
+          "Value": 3
+        },
+        {
+          "Name": "OnDealDamagePerTurn",
+          "Value": 4
+        },
+        {
+          "Name": "BeforeStartOfTurn",
+          "Value": 5
+        },
+        {
+          "Name": "OnDealDamage",
+          "Value": 6
+        },
+        {
+          "Name": "BeforeReceiveDamage",
+          "Value": 7
+        },
+        {
+          "Name": "BeforeDealDamage",
+          "Value": 8
+        },
+        {
+          "Name": "AfterReceiveDamage",
+          "Value": 9
+        },
+        {
+          "Name": "OnReceiveHealing",
+          "Value": 10
+        },
+        {
+          "Name": "OnKnockedOutTurn",
+          "Value": 11
+        },
+        {
+          "Name": "OnBattleEnd",
+          "Value": 12
+        },
+        {
+          "Name": "OnReceiveRage",
+          "Value": 13
+        },
+        {
+          "Name": "AfterTargetSelection",
+          "Value": 14
+        },
+        {
+          "Name": "OnReceiveHealingConsumablesAlso",
+          "Value": 15
+        },
+        {
+          "Name": "OnCharge",
+          "Value": 16
+        },
+        {
+          "Name": "OnAddEffect",
+          "Value": 17
+        },
+        {
+          "Name": "AfterAttack",
+          "Value": 18
+        },
+        {
+          "Name": "OnApplyPerk",
+          "Value": 19
+        },
+        {
+          "Name": "OnCombatantIsStunned",
+          "Value": 20
+        },
+        {
+          "Name": "OnAllHealthLost",
+          "Value": 21
+        },
+        {
+          "Name": "FirstTriggerBeforeTurn",
+          "Value": 22
+        },
+        {
+          "Name": "OnConsumableUsed",
+          "Value": 23
+        },
+        {
+          "Name": "OnReceiveDamageImmediately",
+          "Value": 24
+        },
+        {
+          "Name": "OnProduceRageByAttacked",
+          "Value": 25
+        },
+        {
+          "Name": "AfterChargeEval",
+          "Value": 26
+        },
+        {
+          "Name": "AfterSkillUse",
+          "Value": 27
+        },
+        {
+          "Name": "OnCalculatePerkChance",
+          "Value": 28
+        },
+        {
+          "Name": "OnRemoveBlessing",
+          "Value": 29
+        },
+        {
+          "Name": "OnRemoveCurse",
+          "Value": 30
+        },
+        {
+          "Name": "OnSupportSkillReceived",
+          "Value": 31
+        },
+        {
+          "Name": "OnEndOfTurn",
+          "Value": 32
+        },
+        {
+          "Name": "OnHealPerTurn",
+          "Value": 33
+        },
+        {
+          "Name": "BeforeAttack",
+          "Value": 34
+        },
+        {
+          "Name": "OnSupportHealUsed",
+          "Value": 35
+        },
+        {
+          "Name": "OnAllyDeath",
+          "Value": 36
+        },
+        {
+          "Name": "AfterEnemyRageUsed",
+          "Value": 37
+        },
+        {
+          "Name": "OnEnemyKnockedOut",
+          "Value": 38
+        },
+        {
+          "Name": "AfterOwnRageUsed",
+          "Value": 39
+        },
+        {
+          "Name": "OnRevive",
+          "Value": 40
+        },
+        {
+          "Name": "AfterCoinloss",
+          "Value": 41
+        }
+      ]
+    },
+    {
+      "Type": "ABH.Shared.Generic.PigTargetingBehavior",
+      "Values": [
+        {
+          "Name": "None",
+          "Value": 0
+        },
+        {
+          "Name": "Weakest",
+          "Value": 1
+        },
+        {
+          "Name": "WeakestNoOwnBuff",
+          "Value": 2
+        },
+        {
+          "Name": "Strongest",
+          "Value": 3
+        },
+        {
+          "Name": "StrongestNoOwnDebuff",
+          "Value": 4
+        },
+        {
+          "Name": "Cursed",
+          "Value": 5
+        },
+        {
+          "Name": "Blessed",
+          "Value": 6
+        },
+        {
+          "Name": "Taunting",
+          "Value": 7
+        },
+        {
+          "Name": "TauntingNoOwnBuff",
+          "Value": 8
+        },
+        {
+          "Name": "ChargeTarget",
+          "Value": 9
+        },
+        {
+          "Name": "MostDebuffWeakest",
+          "Value": 10
+        },
+        {
+          "Name": "RedBird",
+          "Value": 11
+        },
+        {
+          "Name": "YellowBird",
+          "Value": 12
+        },
+        {
+          "Name": "WhiteBird",
+          "Value": 13
+        },
+        {
+          "Name": "BlackBird",
+          "Value": 14
+        },
+        {
+          "Name": "BlueBirds",
+          "Value": 15
+        }
+      ]
+    },
+    {
+      "Type": "ABH.Shared.Generic.SkillEffectTypes",
+      "Values": [
+        {
+          "Name": "None",
+          "Value": 0
+        },
+        {
+          "Name": "Blessing",
+          "Value": 1
+        },
+        {
+          "Name": "Curse",
+          "Value": 2
+        },
+        {
+          "Name": "Passive",
+          "Value": 3
+        },
+        {
+          "Name": "Environmental",
+          "Value": 4
+        },
+        {
+          "Name": "SetPassive",
+          "Value": 5
+        },
+        {
+          "Name": "SetHit",
+          "Value": 6
+        }
+      ]
+    },
+    {
+      "Type": "ABH.Shared.Generic.SkillTargetTypes",
+      "Values": [
+        {
+          "Name": "Attack",
+          "Value": 1
+        },
+        {
+          "Name": "Support",
+          "Value": 2
+        },
+        {
+          "Name": "Passive",
+          "Value": 3
+        },
+        {
+          "Name": "Environmental",
+          "Value": 4
+        },
+        {
+          "Name": "SetPassive",
+          "Value": 5
+        },
+        {
+          "Name": "SetHit",
+          "Value": 6
+        }
+      ]
+    },
+    {
+      "Type": "ABH.Shared.Generic.SkillTypes",
+      "Values": [
+        {
+          "Name": "UserActiveSkill",
+          "Value": 0
+        },
+        {
+          "Name": "UserSupportSkill",
+          "Value": 1
+        },
+        {
+          "Name": "AiAutoSkill",
+          "Value": 2
+        },
+        {
+          "Name": "Potion",
+          "Value": 3
+        }
+      ]
+    }
+  ],
+  "Failures": 0
+}

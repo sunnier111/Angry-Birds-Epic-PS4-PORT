@@ -1,0 +1,134 @@
+[
+  {
+    "SourcePrefab": "Assets/Prefab/Japanese_Small_lite.prefab",
+    "SourcePrefabSHA256": "3D0644D2D91BAA9F3D7A05E0ED718936D04332DA0A3094E9E3E6140CA09EFC4C",
+    "FullFont": "Assets/Font/HGSoeiKakupoptai.ttf",
+    "FullFontSHA256": "D012BC26E4797E8258ABD229F7202BA23E0F8D0F17F1810743EB119200B9E755",
+    "FullFontGUID": "5d393103612d383479aa10282816fec7",
+    "Path": "Assets/Resources/IBundles/live_japanesefontassetprovider.assetbundle/Prefab/japanese_small.prefab",
+    "SHA256": "38628CA602EC0B60C68CCDBA55665CC84695164B8D7F9FE0E713497831B3C094",
+    "MetaSHA256": "8A7C50551B66C319ADEC87B8DE0291C41823130DD6696B4C54CBF8CEF110AAEA",
+    "GUID": "1fd8cb0adeb2557ea01725d8d7616594"
+  },
+  {
+    "SourcePrefab": "Assets/Prefab/Japanese_Medium_lite.prefab",
+    "SourcePrefabSHA256": "E8D8F04CE656FECC6DEA2775257E53D7ED3090FB7302B51A7C4BBF22160F8123",
+    "FullFont": "Assets/Font/HGSoeiKakupoptai.ttf",
+    "FullFontSHA256": "D012BC26E4797E8258ABD229F7202BA23E0F8D0F17F1810743EB119200B9E755",
+    "FullFontGUID": "5d393103612d383479aa10282816fec7",
+    "Path": "Assets/Resources/IBundles/live_japanesefontassetprovider.assetbundle/Prefab/japanese_medium.prefab",
+    "SHA256": "DDF436DAC495B1C643E2B212622B3378EB7D5983F1BF7193EDD28F389240E872",
+    "MetaSHA256": "4AB50FA5C821EB79EE7DFFE36AED58AF1518BBA6861199BE6298DEC700A96E5F",
+    "GUID": "d06534a26705538fbe447bedb755339a"
+  },
+  {
+    "SourcePrefab": "Assets/Prefab/Japanese_Large_lite.prefab",
+    "SourcePrefabSHA256": "F5B539F394496BD8994AEA8D4D93F3F5C969C131D2529E6F86BBB772ABAEA131",
+    "FullFont": "Assets/Font/HGSoeiKakupoptai.ttf",
+    "FullFontSHA256": "D012BC26E4797E8258ABD229F7202BA23E0F8D0F17F1810743EB119200B9E755",
+    "FullFontGUID": "5d393103612d383479aa10282816fec7",
+    "Path": "Assets/Resources/IBundles/live_japanesefontassetprovider.assetbundle/Prefab/japanese_large.prefab",
+    "SHA256": "B2DC22E661AB860C6B82334CBF5FF88576C0183115C39B65FE9678BB9864E3F4",
+    "MetaSHA256": "3F434C5B28F2EF0A7B1E4D3C7162831266BD159DBCFE749F2D44DE7C7AB7E19B",
+    "GUID": "79b2df2931df5ceab9c4625acfcaab37"
+  },
+  {
+    "SourcePrefab": "Assets/Prefab/Korean_Small_lite.prefab",
+    "SourcePrefabSHA256": "CB7698AEC290FCEAA2096EE23EDF71B6413C0F9C30E716D946AFC2EACE833883",
+    "FullFont": "Assets/Font/HoonSomsatang Regular.ttf",
+    "FullFontSHA256": "A89BEAFD510368354FD345DDAD899D27BB7B32C932DF258D2F1AF67DF7E776DC",
+    "FullFontGUID": "6f15f5f179ed87947a598f386f6644ad",
+    "Path": "Assets/Resources/IBundles/live_koreanfontassetprovider.assetbundle/Prefab/korean_small.prefab",
+    "SHA256": "53FC24A825B3A0AAFB8760189E683A827ED1FAFDADD7B24CF329AB63CDC22D5C",
+    "MetaSHA256": "A062734C557D71D6860D38CEDDEA288443E50FC621A94F4F4FAC1ECE53DE6357",
+    "GUID": "0ff679ab866d5d9a85552c6f75bd975f"
+  },
+  {
+    "SourcePrefab": "Assets/Prefab/Korean_Medium_lite.prefab",
+    "SourcePrefabSHA256": "C601655E1FE9A87D9A77EBDEC35E9A0A8E9E3544BCCC987CF87C3017D184E88B",
+    "FullFont": "Assets/Font/HoonSomsatang Regular.ttf",
+    "FullFontSHA256": "A89BEAFD510368354FD345DDAD899D27BB7B32C932DF258D2F1AF67DF7E776DC",
+    "FullFontGUID": "6f15f5f179ed87947a598f386f6644ad",
+    "Path": "Assets/Resources/IBundles/live_koreanfontassetprovider.assetbundle/Prefab/korean_medium.prefab",
+    "SHA256": "E6CB0F977A2465275511E99A4D57730BB462CBE19379F05932AD84C9E41075BF",
+    "MetaSHA256": "D8096F286D13EDCCDDF425B7911E5DE2362789059B7BD6ACF3D68564EB7A4562",
+    "GUID": "0242d0a34eca547eaea10caad46cf04e"
+  },
+  {
+    "SourcePrefab": "Assets/Prefab/Korean_Large_lite.prefab",
+    "SourcePrefabSHA256": "07AC6057460E2844889D50ADB3B7C7196A5C1926775E5F6C6AC50A7ABED0176E",
+    "FullFont": "Assets/Font/HoonSomsatang Regular.ttf",
+    "FullFontSHA256": "A89BEAFD510368354FD345DDAD899D27BB7B32C932DF258D2F1AF67DF7E776DC",
+    "FullFontGUID": "6f15f5f179ed87947a598f386f6644ad",
+    "Path": "Assets/Resources/IBundles/live_koreanfontassetprovider.assetbundle/Prefab/korean_large.prefab",
+    "SHA256": "3EE19DAC4C969F612673B692C6A739367732C3B42CEABB64AE9C345079B5FF29",
+    "MetaSHA256": "CD39136269931281F5DEDE95A7C48F25DD9552A08F0F451BFDE15A23929D7ADC",
+    "GUID": "11e13f0ae97a55b6a7a104b508ea1d9f"
+  },
+  {
+    "SourcePrefab": "Assets/Prefab/Chinese_Simplified_Small_lite.prefab",
+    "SourcePrefabSHA256": "9DA0F45FC923AA23E0107613BD68752F87DF05F1482B259153848F9E25CE254B",
+    "FullFont": "Assets/Font/FangYuan_Simplified.ttf",
+    "FullFontSHA256": "8A2DCBBC67BA868AECA5E6D22D84931878971529AE618AAC4C93647ADE6E1826",
+    "FullFontGUID": "47ac3972a1bbf8843ba5417d07e3374d",
+    "Path": "Assets/Resources/IBundles/live_simplifiedchinesefontassetprovider.assetbundle/Prefab/chinese_simplified_small.prefab",
+    "SHA256": "38094EF35AC2E408263E2E770146D0427961D337D1ED02697AAD58F9A4AF9CAF",
+    "MetaSHA256": "28B751968B3C18D24E22E3C9E7DC23BF094AD2C4F993C2718737B674668C3371",
+    "GUID": "80e3cb53911459f4822428d46224b120"
+  },
+  {
+    "SourcePrefab": "Assets/Prefab/Chinese_Simplified_Medium_lite.prefab",
+    "SourcePrefabSHA256": "1822820FBE9658A59B07DD5EDED8157BA2BAF4D51E73FAD8078267F495393043",
+    "FullFont": "Assets/Font/FangYuan_Simplified.ttf",
+    "FullFontSHA256": "8A2DCBBC67BA868AECA5E6D22D84931878971529AE618AAC4C93647ADE6E1826",
+    "FullFontGUID": "47ac3972a1bbf8843ba5417d07e3374d",
+    "Path": "Assets/Resources/IBundles/live_simplifiedchinesefontassetprovider.assetbundle/Prefab/chinese_simplified_medium.prefab",
+    "SHA256": "EB171F04CF11C20763C9B69FCED8657881001FF4780A2A1EF5DCDAF89B687D95",
+    "MetaSHA256": "E0A9E821757188095F624C240FFA7EF8452C108715B2795F2A10532509A4D64D",
+    "GUID": "5c3049d8c7415793a6b169e9f40ea14b"
+  },
+  {
+    "SourcePrefab": "Assets/Prefab/Chinese_Simplified_Large_lite.prefab",
+    "SourcePrefabSHA256": "A1B9C0C784F2CCAD7D63C299D72ADE0B80A951433C8B0C13071779D523DFA9FC",
+    "FullFont": "Assets/Font/FangYuan_Simplified.ttf",
+    "FullFontSHA256": "8A2DCBBC67BA868AECA5E6D22D84931878971529AE618AAC4C93647ADE6E1826",
+    "FullFontGUID": "47ac3972a1bbf8843ba5417d07e3374d",
+    "Path": "Assets/Resources/IBundles/live_simplifiedchinesefontassetprovider.assetbundle/Prefab/chinese_simplified_large.prefab",
+    "SHA256": "CFDAE78B36561D2100E577E30BC27D67FBC462212E00FE71FEB26775037737A6",
+    "MetaSHA256": "CD04C04967E7FA0F675CFAFB5E1B87392B214D5FCD2891689F0D9BD28C842751",
+    "GUID": "684d304d7091572db81926e94b07d4bb"
+  },
+  {
+    "SourcePrefab": "Assets/Prefab/Chinese_Traditional_Small_lite.prefab",
+    "SourcePrefabSHA256": "379BBD4E81D98145BC736E1B78C772B754B2B6BDC466B32321036E7A17C84CC3",
+    "FullFont": "Assets/Font/FangYuan_Traditional.ttf",
+    "FullFontSHA256": "6BE20AD68421AB6C151A4258F15D5A5F2B07354ED296359A46A0B912D3563BA4",
+    "FullFontGUID": "565e32c5a6ba17e43af138f1dfb10b59",
+    "Path": "Assets/Resources/IBundles/live_traditionalchinesefontassetprovider.assetbundle/Prefab/chinese_traditional_small.prefab",
+    "SHA256": "B07951126D390E7E97906BA93EDEE297A3003D2E969BAFBD7234808BA1288F36",
+    "MetaSHA256": "5EEAB8ACEE671B43FC6C02EF2251A9A3F7C2BD057F21C2B6729B1D6589D07AD4",
+    "GUID": "54ff4222e6705152ad047521054c50b9"
+  },
+  {
+    "SourcePrefab": "Assets/Prefab/Chinese_Traditional_Medium_lite.prefab",
+    "SourcePrefabSHA256": "7C433CF1BE128D1CC1326C211F896402B44EC98B7914B0DB8B7102221F7639A4",
+    "FullFont": "Assets/Font/FangYuan_Traditional.ttf",
+    "FullFontSHA256": "6BE20AD68421AB6C151A4258F15D5A5F2B07354ED296359A46A0B912D3563BA4",
+    "FullFontGUID": "565e32c5a6ba17e43af138f1dfb10b59",
+    "Path": "Assets/Resources/IBundles/live_traditionalchinesefontassetprovider.assetbundle/Prefab/chinese_traditional_medium.prefab",
+    "SHA256": "948D667136F5F895DA789938BAEAFE536A0BC3C5F562D90354E5875303BE485F",
+    "MetaSHA256": "2222F99BB45A13861999149C363AEDB5DA84F8BF48493F746BE5A8F855B386EC",
+    "GUID": "e99ca5d204b7520188d1c6bf891298ff"
+  },
+  {
+    "SourcePrefab": "Assets/Prefab/Chinese_Traditional_Large_lite.prefab",
+    "SourcePrefabSHA256": "4716338CBEDA8B54E972FC6C95D184CD34465F36535DC01C87E316535429BF29",
+    "FullFont": "Assets/Font/FangYuan_Traditional.ttf",
+    "FullFontSHA256": "6BE20AD68421AB6C151A4258F15D5A5F2B07354ED296359A46A0B912D3563BA4",
+    "FullFontGUID": "565e32c5a6ba17e43af138f1dfb10b59",
+    "Path": "Assets/Resources/IBundles/live_traditionalchinesefontassetprovider.assetbundle/Prefab/chinese_traditional_large.prefab",
+    "SHA256": "4DDC87866E04E0419B29AF029D71A17F51E2BF863EC901D37337F2248BB7EE54",
+    "MetaSHA256": "453EC1F0571150EF9CA32C4FCB86B880FC0060D87D4DB6DFCB18C9D633FA506D",
+    "GUID": "87548592dea65fe5a79cdf6982d289de"
+  }
+]

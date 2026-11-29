@@ -1,0 +1,660 @@
+{
+  "GeneratedUtc": "2026-11-22T11:31:42.4330243+00:00",
+  "UnityApiDirectory": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.9f1\\Editor\\Data\\Managed",
+  "Limitation": "Diagnostic comparison using installed Unity APIs and .NET 8 reference assemblies. Does not import assets, reproduce Unity assembly boundaries/package resolution, execute gameplay, or compile for PS4. Not a substitute for a build in Unity 2021.3.6f1.",
+  "Baseline": {
+    "SourceFiles": 1354,
+    "Errors": [
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 541,
+        "Message": "\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|541|\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 541,
+        "Message": "\u0027Element \u201EAssetDatabase.GetAssetPath(int)\u201D jest przestarza\u0142y: \u201EPlease use GetAssetPath(EntityId) with the EntityId parameter type instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|541|\u0027Element \u201EAssetDatabase.GetAssetPath(int)\u201D jest przestarza\u0142y: \u201EPlease use GetAssetPath(EntityId) with the EntityId parameter type instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 559,
+        "Message": "\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|559|\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 559,
+        "Message": "\u0027Element \u201EAssetDatabase.GetAssetPath(int)\u201D jest przestarza\u0142y: \u201EPlease use GetAssetPath(EntityId) with the EntityId parameter type instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|559|\u0027Element \u201EAssetDatabase.GetAssetPath(int)\u201D jest przestarza\u0142y: \u201EPlease use GetAssetPath(EntityId) with the EntityId parameter type instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 569,
+        "Message": "\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|569|\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 569,
+        "Message": "\u0027Element \u201EAssetDatabase.GetAssetPath(int)\u201D jest przestarza\u0142y: \u201EPlease use GetAssetPath(EntityId) with the EntityId parameter type instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|569|\u0027Element \u201EAssetDatabase.GetAssetPath(int)\u201D jest przestarza\u0142y: \u201EPlease use GetAssetPath(EntityId) with the EntityId parameter type instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 582,
+        "Message": "\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|582|\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 582,
+        "Message": "\u0027Element \u201EAssetDatabase.GetAssetPath(int)\u201D jest przestarza\u0142y: \u201EPlease use GetAssetPath(EntityId) with the EntityId parameter type instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|582|\u0027Element \u201EAssetDatabase.GetAssetPath(int)\u201D jest przestarza\u0142y: \u201EPlease use GetAssetPath(EntityId) with the EntityId parameter type instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 1786,
+        "Message": "\u0027Element \u201ESerializedProperty.objectReferenceInstanceIDValue\u201D jest przestarza\u0142y: \u201EobjectReferenceInstanceIDValue is obsolete. Use objectReferenceEntityIdValue instead\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|1786|\u0027Element \u201ESerializedProperty.objectReferenceInstanceIDValue\u201D jest przestarza\u0142y: \u201EobjectReferenceInstanceIDValue is obsolete. Use objectReferenceEntityIdValue instead\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 1806,
+        "Message": "\u0027Element \u201ESerializedProperty.objectReferenceInstanceIDValue\u201D jest przestarza\u0142y: \u201EobjectReferenceInstanceIDValue is obsolete. Use objectReferenceEntityIdValue instead\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|1806|\u0027Element \u201ESerializedProperty.objectReferenceInstanceIDValue\u201D jest przestarza\u0142y: \u201EobjectReferenceInstanceIDValue is obsolete. Use objectReferenceEntityIdValue instead\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 1820,
+        "Message": "\u0027Element \u201ESerializedProperty.objectReferenceInstanceIDValue\u201D jest przestarza\u0142y: \u201EobjectReferenceInstanceIDValue is obsolete. Use objectReferenceEntityIdValue instead\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|1820|\u0027Element \u201ESerializedProperty.objectReferenceInstanceIDValue\u201D jest przestarza\u0142y: \u201EobjectReferenceInstanceIDValue is obsolete. Use objectReferenceEntityIdValue instead\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 1832,
+        "Message": "\u0027Element \u201ESerializedProperty.objectReferenceInstanceIDValue\u201D jest przestarza\u0142y: \u201EobjectReferenceInstanceIDValue is obsolete. Use objectReferenceEntityIdValue instead\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|1832|\u0027Element \u201ESerializedProperty.objectReferenceInstanceIDValue\u201D jest przestarza\u0142y: \u201EobjectReferenceInstanceIDValue is obsolete. Use objectReferenceEntityIdValue instead\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 1843,
+        "Message": "\u0027Element \u201ESerializedProperty.objectReferenceInstanceIDValue\u201D jest przestarza\u0142y: \u201EobjectReferenceInstanceIDValue is obsolete. Use objectReferenceEntityIdValue instead\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|1843|\u0027Element \u201ESerializedProperty.objectReferenceInstanceIDValue\u201D jest przestarza\u0142y: \u201EobjectReferenceInstanceIDValue is obsolete. Use objectReferenceEntityIdValue instead\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 2045,
+        "Message": "\u0027Element \u201EEditorUtility.InstanceIDToObject(int)\u201D jest przestarza\u0142y: \u201EInstanceIDToObject(int) is obsolete. Use EditorUtility.EntityIdToObject instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|2045|\u0027Element \u201EEditorUtility.InstanceIDToObject(int)\u201D jest przestarza\u0142y: \u201EInstanceIDToObject(int) is obsolete. Use EditorUtility.EntityIdToObject instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 2268,
+        "Message": "\u0027Element \u201ETextureImporterType.Image\u201D jest przestarza\u0142y: \u201EUse Default (UnityUpgradable) -\u003E Default\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|2268|\u0027Element \u201ETextureImporterType.Image\u201D jest przestarza\u0142y: \u201EUse Default (UnityUpgradable) -\u003E Default\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUISettings.cs",
+        "Line": 83,
+        "Message": "\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUISettings.cs|83|\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUISettings.cs",
+        "Line": 166,
+        "Message": "\u0027Element \u201EEditorUtility.InstanceIDToObject(int)\u201D jest przestarza\u0142y: \u201EInstanceIDToObject(int) is obsolete. Use EditorUtility.EntityIdToObject instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUISettings.cs|166|\u0027Element \u201EEditorUtility.InstanceIDToObject(int)\u201D jest przestarza\u0142y: \u201EInstanceIDToObject(int) is obsolete. Use EditorUtility.EntityIdToObject instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\UIAtlasMaker.cs",
+        "Line": 567,
+        "Message": "\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\UIAtlasMaker.cs|567|\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\UIAtlasMaker.cs",
+        "Line": 567,
+        "Message": "\u0027Element \u201EAssetDatabase.GetAssetPath(int)\u201D jest przestarza\u0142y: \u201EPlease use GetAssetPath(EntityId) with the EntityId parameter type instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\UIAtlasMaker.cs|567|\u0027Element \u201EAssetDatabase.GetAssetPath(int)\u201D jest przestarza\u0142y: \u201EPlease use GetAssetPath(EntityId) with the EntityId parameter type instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\UIPanelTool.cs",
+        "Line": 44,
+        "Message": "\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\UIPanelTool.cs|44|\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\UIPanelTool.cs",
+        "Line": 44,
+        "Message": "\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\UIPanelTool.cs|44|\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D"
+      },
+      {
+        "Id": "CS0592",
+        "File": "Scripts\\Assembly-CSharp\\BattleResultWon.cs",
+        "Line": 198,
+        "Message": "W tej deklaracji typu atrybut \u201ESerializeField\u201D jest nieprawid\u0142owy. Jest on prawid\u0142owy tylko w deklaracjach \u201Epole\u201D.",
+        "Key": "CS0592|Scripts\\Assembly-CSharp\\BattleResultWon.cs|198|W tej deklaracji typu atrybut \u201ESerializeField\u201D jest nieprawid\u0142owy. Jest on prawid\u0142owy tylko w deklaracjach \u201Epole\u201D."
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\IRageSpline.cs",
+        "Line": 243,
+        "Message": "\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\IRageSpline.cs|243|\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\IRageSpline.cs",
+        "Line": 245,
+        "Message": "\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\IRageSpline.cs|245|\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D"
+      },
+      {
+        "Id": "CS0103",
+        "File": "Scripts\\Assembly-CSharp\\NGUITools.cs",
+        "Line": 589,
+        "Message": "Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie",
+        "Key": "CS0103|Scripts\\Assembly-CSharp\\NGUITools.cs|589|Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie"
+      },
+      {
+        "Id": "CS0103",
+        "File": "Scripts\\Assembly-CSharp\\NGUITools.cs",
+        "Line": 598,
+        "Message": "Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie",
+        "Key": "CS0103|Scripts\\Assembly-CSharp\\NGUITools.cs|598|Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie"
+      },
+      {
+        "Id": "CS0103",
+        "File": "Scripts\\Assembly-CSharp\\NGUITools.cs",
+        "Line": 607,
+        "Message": "Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie",
+        "Key": "CS0103|Scripts\\Assembly-CSharp\\NGUITools.cs|607|Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie"
+      },
+      {
+        "Id": "CS0103",
+        "File": "Scripts\\Assembly-CSharp\\NGUITools.cs",
+        "Line": 1116,
+        "Message": "Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie",
+        "Key": "CS0103|Scripts\\Assembly-CSharp\\NGUITools.cs|1116|Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie"
+      },
+      {
+        "Id": "CS0103",
+        "File": "Scripts\\Assembly-CSharp\\NGUITools.cs",
+        "Line": 1118,
+        "Message": "Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie",
+        "Key": "CS0103|Scripts\\Assembly-CSharp\\NGUITools.cs|1118|Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie"
+      },
+      {
+        "Id": "CS0103",
+        "File": "Scripts\\Assembly-CSharp\\NGUITools.cs",
+        "Line": 1141,
+        "Message": "Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie",
+        "Key": "CS0103|Scripts\\Assembly-CSharp\\NGUITools.cs|1141|Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie"
+      },
+      {
+        "Id": "CS0103",
+        "File": "Scripts\\Assembly-CSharp\\NGUITools.cs",
+        "Line": 1143,
+        "Message": "Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie",
+        "Key": "CS0103|Scripts\\Assembly-CSharp\\NGUITools.cs|1143|Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie"
+      },
+      {
+        "Id": "CS0103",
+        "File": "Scripts\\Assembly-CSharp\\NGUITools.cs",
+        "Line": 1959,
+        "Message": "Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie",
+        "Key": "CS0103|Scripts\\Assembly-CSharp\\NGUITools.cs|1959|Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie"
+      },
+      {
+        "Id": "CS0103",
+        "File": "Scripts\\Assembly-CSharp\\NGUITools.cs",
+        "Line": 2002,
+        "Message": "Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie",
+        "Key": "CS0103|Scripts\\Assembly-CSharp\\NGUITools.cs|2002|Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie"
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\RageSpline.cs",
+        "Line": 153,
+        "Message": "\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\RageSpline.cs|153|\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D"
+      },
+      {
+        "Id": "CS0029",
+        "File": "Scripts\\Assembly-CSharp\\RageSpline.cs",
+        "Line": 1868,
+        "Message": "Nie mo\u017Cna niejawnie przekonwertowa\u0107 typu \u201EUnityEngine.PhysicMaterial\u201D na \u201EUnityEngine.PhysicsMaterial\u201D.",
+        "Key": "CS0029|Scripts\\Assembly-CSharp\\RageSpline.cs|1868|Nie mo\u017Cna niejawnie przekonwertowa\u0107 typu \u201EUnityEngine.PhysicMaterial\u201D na \u201EUnityEngine.PhysicsMaterial\u201D."
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\RageSpline.cs",
+        "Line": 1883,
+        "Message": "\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\RageSpline.cs|1883|\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D"
+      },
+      {
+        "Id": "CS0029",
+        "File": "Scripts\\Assembly-CSharp\\RageSpline.cs",
+        "Line": 1894,
+        "Message": "Nie mo\u017Cna niejawnie przekonwertowa\u0107 typu \u201EUnityEngine.PhysicMaterial\u201D na \u201EUnityEngine.PhysicsMaterial\u201D.",
+        "Key": "CS0029|Scripts\\Assembly-CSharp\\RageSpline.cs|1894|Nie mo\u017Cna niejawnie przekonwertowa\u0107 typu \u201EUnityEngine.PhysicMaterial\u201D na \u201EUnityEngine.PhysicsMaterial\u201D."
+      },
+      {
+        "Id": "CS0029",
+        "File": "Scripts\\Assembly-CSharp\\RageSpline.cs",
+        "Line": 2030,
+        "Message": "Nie mo\u017Cna niejawnie przekonwertowa\u0107 typu \u201EUnityEngine.PhysicMaterial\u201D na \u201EUnityEngine.PhysicsMaterial\u201D.",
+        "Key": "CS0029|Scripts\\Assembly-CSharp\\RageSpline.cs|2030|Nie mo\u017Cna niejawnie przekonwertowa\u0107 typu \u201EUnityEngine.PhysicMaterial\u201D na \u201EUnityEngine.PhysicsMaterial\u201D."
+      },
+      {
+        "Id": "CS0029",
+        "File": "Scripts\\Assembly-CSharp\\RageSpline.cs",
+        "Line": 2099,
+        "Message": "Nie mo\u017Cna niejawnie przekonwertowa\u0107 typu \u201EUnityEngine.PhysicMaterial\u201D na \u201EUnityEngine.PhysicsMaterial\u201D.",
+        "Key": "CS0029|Scripts\\Assembly-CSharp\\RageSpline.cs|2099|Nie mo\u017Cna niejawnie przekonwertowa\u0107 typu \u201EUnityEngine.PhysicMaterial\u201D na \u201EUnityEngine.PhysicsMaterial\u201D."
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\RageSpline.cs",
+        "Line": 3366,
+        "Message": "\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\RageSpline.cs|3366|\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\RageSpline.cs",
+        "Line": 3375,
+        "Message": "\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\RageSpline.cs|3375|\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\RageSplineStyle.cs",
+        "Line": 69,
+        "Message": "\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\RageSplineStyle.cs|69|\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\RageSplineStyle.cs",
+        "Line": 588,
+        "Message": "\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\RageSplineStyle.cs|588|\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\RageSplineStyle.cs",
+        "Line": 597,
+        "Message": "\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\RageSplineStyle.cs|597|\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D"
+      },
+      {
+        "Id": "CS1061",
+        "File": "Scripts\\Assembly-CSharp\\SalesManagerService.cs",
+        "Line": 298,
+        "Message": "Element \u201EDateTime\u201D nie zawiera definicji \u201ETotalSeconds\u201D i nie odnaleziono dost\u0119pnej metody rozszerzenia \u201ETotalSeconds\u201D, kt\u00F3ra przyjmuje pierwszy argument typu \u201EDateTime\u201D (czy nie brakuje dyrektywy using lub odwo\u0142ania do zestawu?).",
+        "Key": "CS1061|Scripts\\Assembly-CSharp\\SalesManagerService.cs|298|Element \u201EDateTime\u201D nie zawiera definicji \u201ETotalSeconds\u201D i nie odnaleziono dost\u0119pnej metody rozszerzenia \u201ETotalSeconds\u201D, kt\u00F3ra przyjmuje pierwszy argument typu \u201EDateTime\u201D (czy nie brakuje dyrektywy using lub odwo\u0142ania do zestawu?)."
+      },
+      {
+        "Id": "CS1061",
+        "File": "Scripts\\Assembly-CSharp\\SalesManagerService.cs",
+        "Line": 312,
+        "Message": "Element \u201EDateTime\u201D nie zawiera definicji \u201ETotalSeconds\u201D i nie odnaleziono dost\u0119pnej metody rozszerzenia \u201ETotalSeconds\u201D, kt\u00F3ra przyjmuje pierwszy argument typu \u201EDateTime\u201D (czy nie brakuje dyrektywy using lub odwo\u0142ania do zestawu?).",
+        "Key": "CS1061|Scripts\\Assembly-CSharp\\SalesManagerService.cs|312|Element \u201EDateTime\u201D nie zawiera definicji \u201ETotalSeconds\u201D i nie odnaleziono dost\u0119pnej metody rozszerzenia \u201ETotalSeconds\u201D, kt\u00F3ra przyjmuje pierwszy argument typu \u201EDateTime\u201D (czy nie brakuje dyrektywy using lub odwo\u0142ania do zestawu?)."
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\UIInputTrigger.cs",
+        "Line": 52,
+        "Message": "\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\UIInputTrigger.cs|52|\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\UIPanel.cs",
+        "Line": 329,
+        "Message": "\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\UIPanel.cs|329|\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\UIPanel.cs",
+        "Line": 329,
+        "Message": "\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\UIPanel.cs|329|\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\UIPanel.cs",
+        "Line": 979,
+        "Message": "\u0027Element \u201ERuntimePlatform.WindowsWebPlayer\u201D jest przestarza\u0142y: \u201EWebPlayer export is no longer supported in Unity 5.4\u002B.\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\UIPanel.cs|979|\u0027Element \u201ERuntimePlatform.WindowsWebPlayer\u201D jest przestarza\u0142y: \u201EWebPlayer export is no longer supported in Unity 5.4\u002B.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\UIWidget.cs",
+        "Line": 839,
+        "Message": "\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\UIWidget.cs|839|\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\UIWidget.cs",
+        "Line": 839,
+        "Message": "\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\UIWidget.cs|839|\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D"
+      }
+    ]
+  },
+  "Port": {
+    "SourceFiles": 1359,
+    "Errors": [
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 541,
+        "Message": "\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|541|\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 541,
+        "Message": "\u0027Element \u201EAssetDatabase.GetAssetPath(int)\u201D jest przestarza\u0142y: \u201EPlease use GetAssetPath(EntityId) with the EntityId parameter type instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|541|\u0027Element \u201EAssetDatabase.GetAssetPath(int)\u201D jest przestarza\u0142y: \u201EPlease use GetAssetPath(EntityId) with the EntityId parameter type instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 559,
+        "Message": "\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|559|\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 559,
+        "Message": "\u0027Element \u201EAssetDatabase.GetAssetPath(int)\u201D jest przestarza\u0142y: \u201EPlease use GetAssetPath(EntityId) with the EntityId parameter type instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|559|\u0027Element \u201EAssetDatabase.GetAssetPath(int)\u201D jest przestarza\u0142y: \u201EPlease use GetAssetPath(EntityId) with the EntityId parameter type instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 569,
+        "Message": "\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|569|\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 569,
+        "Message": "\u0027Element \u201EAssetDatabase.GetAssetPath(int)\u201D jest przestarza\u0142y: \u201EPlease use GetAssetPath(EntityId) with the EntityId parameter type instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|569|\u0027Element \u201EAssetDatabase.GetAssetPath(int)\u201D jest przestarza\u0142y: \u201EPlease use GetAssetPath(EntityId) with the EntityId parameter type instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 582,
+        "Message": "\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|582|\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 582,
+        "Message": "\u0027Element \u201EAssetDatabase.GetAssetPath(int)\u201D jest przestarza\u0142y: \u201EPlease use GetAssetPath(EntityId) with the EntityId parameter type instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|582|\u0027Element \u201EAssetDatabase.GetAssetPath(int)\u201D jest przestarza\u0142y: \u201EPlease use GetAssetPath(EntityId) with the EntityId parameter type instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 1786,
+        "Message": "\u0027Element \u201ESerializedProperty.objectReferenceInstanceIDValue\u201D jest przestarza\u0142y: \u201EobjectReferenceInstanceIDValue is obsolete. Use objectReferenceEntityIdValue instead\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|1786|\u0027Element \u201ESerializedProperty.objectReferenceInstanceIDValue\u201D jest przestarza\u0142y: \u201EobjectReferenceInstanceIDValue is obsolete. Use objectReferenceEntityIdValue instead\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 1806,
+        "Message": "\u0027Element \u201ESerializedProperty.objectReferenceInstanceIDValue\u201D jest przestarza\u0142y: \u201EobjectReferenceInstanceIDValue is obsolete. Use objectReferenceEntityIdValue instead\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|1806|\u0027Element \u201ESerializedProperty.objectReferenceInstanceIDValue\u201D jest przestarza\u0142y: \u201EobjectReferenceInstanceIDValue is obsolete. Use objectReferenceEntityIdValue instead\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 1820,
+        "Message": "\u0027Element \u201ESerializedProperty.objectReferenceInstanceIDValue\u201D jest przestarza\u0142y: \u201EobjectReferenceInstanceIDValue is obsolete. Use objectReferenceEntityIdValue instead\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|1820|\u0027Element \u201ESerializedProperty.objectReferenceInstanceIDValue\u201D jest przestarza\u0142y: \u201EobjectReferenceInstanceIDValue is obsolete. Use objectReferenceEntityIdValue instead\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 1832,
+        "Message": "\u0027Element \u201ESerializedProperty.objectReferenceInstanceIDValue\u201D jest przestarza\u0142y: \u201EobjectReferenceInstanceIDValue is obsolete. Use objectReferenceEntityIdValue instead\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|1832|\u0027Element \u201ESerializedProperty.objectReferenceInstanceIDValue\u201D jest przestarza\u0142y: \u201EobjectReferenceInstanceIDValue is obsolete. Use objectReferenceEntityIdValue instead\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 1843,
+        "Message": "\u0027Element \u201ESerializedProperty.objectReferenceInstanceIDValue\u201D jest przestarza\u0142y: \u201EobjectReferenceInstanceIDValue is obsolete. Use objectReferenceEntityIdValue instead\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|1843|\u0027Element \u201ESerializedProperty.objectReferenceInstanceIDValue\u201D jest przestarza\u0142y: \u201EobjectReferenceInstanceIDValue is obsolete. Use objectReferenceEntityIdValue instead\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 2045,
+        "Message": "\u0027Element \u201EEditorUtility.InstanceIDToObject(int)\u201D jest przestarza\u0142y: \u201EInstanceIDToObject(int) is obsolete. Use EditorUtility.EntityIdToObject instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|2045|\u0027Element \u201EEditorUtility.InstanceIDToObject(int)\u201D jest przestarza\u0142y: \u201EInstanceIDToObject(int) is obsolete. Use EditorUtility.EntityIdToObject instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 2268,
+        "Message": "\u0027Element \u201ETextureImporterType.Image\u201D jest przestarza\u0142y: \u201EUse Default (UnityUpgradable) -\u003E Default\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|2268|\u0027Element \u201ETextureImporterType.Image\u201D jest przestarza\u0142y: \u201EUse Default (UnityUpgradable) -\u003E Default\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUISettings.cs",
+        "Line": 83,
+        "Message": "\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUISettings.cs|83|\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUISettings.cs",
+        "Line": 166,
+        "Message": "\u0027Element \u201EEditorUtility.InstanceIDToObject(int)\u201D jest przestarza\u0142y: \u201EInstanceIDToObject(int) is obsolete. Use EditorUtility.EntityIdToObject instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUISettings.cs|166|\u0027Element \u201EEditorUtility.InstanceIDToObject(int)\u201D jest przestarza\u0142y: \u201EInstanceIDToObject(int) is obsolete. Use EditorUtility.EntityIdToObject instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\UIAtlasMaker.cs",
+        "Line": 567,
+        "Message": "\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\UIAtlasMaker.cs|567|\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\UIAtlasMaker.cs",
+        "Line": 567,
+        "Message": "\u0027Element \u201EAssetDatabase.GetAssetPath(int)\u201D jest przestarza\u0142y: \u201EPlease use GetAssetPath(EntityId) with the EntityId parameter type instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\UIAtlasMaker.cs|567|\u0027Element \u201EAssetDatabase.GetAssetPath(int)\u201D jest przestarza\u0142y: \u201EPlease use GetAssetPath(EntityId) with the EntityId parameter type instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\UIPanelTool.cs",
+        "Line": 44,
+        "Message": "\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\UIPanelTool.cs|44|\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\UIPanelTool.cs",
+        "Line": 44,
+        "Message": "\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D",
+        "Key": "CS0619|NGUI\\Editor\\UIPanelTool.cs|44|\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\IRageSpline.cs",
+        "Line": 243,
+        "Message": "\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\IRageSpline.cs|243|\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\IRageSpline.cs",
+        "Line": 245,
+        "Message": "\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\IRageSpline.cs|245|\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\RageSpline.cs",
+        "Line": 153,
+        "Message": "\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\RageSpline.cs|153|\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D"
+      },
+      {
+        "Id": "CS0029",
+        "File": "Scripts\\Assembly-CSharp\\RageSpline.cs",
+        "Line": 1868,
+        "Message": "Nie mo\u017Cna niejawnie przekonwertowa\u0107 typu \u201EUnityEngine.PhysicMaterial\u201D na \u201EUnityEngine.PhysicsMaterial\u201D.",
+        "Key": "CS0029|Scripts\\Assembly-CSharp\\RageSpline.cs|1868|Nie mo\u017Cna niejawnie przekonwertowa\u0107 typu \u201EUnityEngine.PhysicMaterial\u201D na \u201EUnityEngine.PhysicsMaterial\u201D."
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\RageSpline.cs",
+        "Line": 1883,
+        "Message": "\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\RageSpline.cs|1883|\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D"
+      },
+      {
+        "Id": "CS0029",
+        "File": "Scripts\\Assembly-CSharp\\RageSpline.cs",
+        "Line": 1894,
+        "Message": "Nie mo\u017Cna niejawnie przekonwertowa\u0107 typu \u201EUnityEngine.PhysicMaterial\u201D na \u201EUnityEngine.PhysicsMaterial\u201D.",
+        "Key": "CS0029|Scripts\\Assembly-CSharp\\RageSpline.cs|1894|Nie mo\u017Cna niejawnie przekonwertowa\u0107 typu \u201EUnityEngine.PhysicMaterial\u201D na \u201EUnityEngine.PhysicsMaterial\u201D."
+      },
+      {
+        "Id": "CS0029",
+        "File": "Scripts\\Assembly-CSharp\\RageSpline.cs",
+        "Line": 2030,
+        "Message": "Nie mo\u017Cna niejawnie przekonwertowa\u0107 typu \u201EUnityEngine.PhysicMaterial\u201D na \u201EUnityEngine.PhysicsMaterial\u201D.",
+        "Key": "CS0029|Scripts\\Assembly-CSharp\\RageSpline.cs|2030|Nie mo\u017Cna niejawnie przekonwertowa\u0107 typu \u201EUnityEngine.PhysicMaterial\u201D na \u201EUnityEngine.PhysicsMaterial\u201D."
+      },
+      {
+        "Id": "CS0029",
+        "File": "Scripts\\Assembly-CSharp\\RageSpline.cs",
+        "Line": 2099,
+        "Message": "Nie mo\u017Cna niejawnie przekonwertowa\u0107 typu \u201EUnityEngine.PhysicMaterial\u201D na \u201EUnityEngine.PhysicsMaterial\u201D.",
+        "Key": "CS0029|Scripts\\Assembly-CSharp\\RageSpline.cs|2099|Nie mo\u017Cna niejawnie przekonwertowa\u0107 typu \u201EUnityEngine.PhysicMaterial\u201D na \u201EUnityEngine.PhysicsMaterial\u201D."
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\RageSpline.cs",
+        "Line": 3366,
+        "Message": "\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\RageSpline.cs|3366|\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\RageSpline.cs",
+        "Line": 3375,
+        "Message": "\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\RageSpline.cs|3375|\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\RageSplineStyle.cs",
+        "Line": 69,
+        "Message": "\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\RageSplineStyle.cs|69|\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\RageSplineStyle.cs",
+        "Line": 588,
+        "Message": "\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\RageSplineStyle.cs|588|\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\RageSplineStyle.cs",
+        "Line": 597,
+        "Message": "\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\RageSplineStyle.cs|597|\u0027Element \u201EPhysicMaterial\u201D jest przestarza\u0142y: \u201EPhysicMaterial has been renamed to PhysicsMaterial. Please use PhysicsMaterial instead. (UnityUpgradable) -\u003E PhysicsMaterial\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\UIInputTrigger.cs",
+        "Line": 52,
+        "Message": "\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\UIInputTrigger.cs|52|\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\UIPanel.cs",
+        "Line": 329,
+        "Message": "\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\UIPanel.cs|329|\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\UIPanel.cs",
+        "Line": 329,
+        "Message": "\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\UIPanel.cs|329|\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\UIPanel.cs",
+        "Line": 979,
+        "Message": "\u0027Element \u201ERuntimePlatform.WindowsWebPlayer\u201D jest przestarza\u0142y: \u201EWebPlayer export is no longer supported in Unity 5.4\u002B.\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\UIPanel.cs|979|\u0027Element \u201ERuntimePlatform.WindowsWebPlayer\u201D jest przestarza\u0142y: \u201EWebPlayer export is no longer supported in Unity 5.4\u002B.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\UIWidget.cs",
+        "Line": 839,
+        "Message": "\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\UIWidget.cs|839|\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\UIWidget.cs",
+        "Line": 839,
+        "Message": "\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\UIWidget.cs|839|\u0027Element \u201EObject.GetInstanceID()\u201D jest przestarza\u0142y: \u201EUse GetEntityId instead.\u201D"
+      }
+    ]
+  },
+  "IntroducedErrors": []
+}

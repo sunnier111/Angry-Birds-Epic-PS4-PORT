@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GameDir Condition="'$(GameDir)' == ''">../../Game</GameDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(GameDir)/Assets/Scripts/Assembly-CSharp/StorageUnityImpl.cs" Link="StorageUnityImpl.cs" />
+    <Compile Include="../../PortOverlay/Assets/EpicPort/Runtime/LocalSaveFiles.cs" Link="LocalSaveFiles.cs" />
+    <Reference Include="ABH.Chimera.Library.Components">
+      <HintPath>$(GameDir)/Assets/Plugins/ABH.Chimera.Library.Components.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

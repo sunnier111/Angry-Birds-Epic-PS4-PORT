@@ -1,0 +1,22 @@
+{
+  "GeneratedUtc": "2026-11-26T20:05:00Z",
+  "Status": "cause-found-fixed-uploaded-gameplay-unverified",
+  "UserReport": "Angry Birds Epic did not start immediately from the XMB tile (video C:\\Users\\brun1\\Videos\\2026-11-26 20-55-14.mp4).",
+  "Evidence": [
+    "Console session logs at 20:53/20:55: 'PW_WINE64 profile refused file=epic-port-bundled.profile status=unsupported', 'args argc=1 mode=launcher profile=- cycle=0 refused=1'",
+    "The runtime therefore stayed in launcher mode instead of starting the bundled game.",
+    "Cause: v10 profile contained 'show_fps = 0', a key the Orbis-Win 0.0.9 profile parser rejects."
+  ],
+  "Fix": "Removed the unsupported show_fps key from Tools/Build-StandaloneLauncherPkg.ps1; restored the known-good profile (SHA AF6D474F69EBD6D15C5E5894672E3686F6E7336D9DA23E6DF54901D25CC6A786).",
+  "Package": {
+    "Path": "Artifacts\\AngryBirdsEpic-PS4-OnePkg-11.pkg",
+    "SHA256": "B025BFAE152280B112250E2020E6C3C42BA71BDCCF7CABD26EADCBA0BC9CFB62",
+    "Bytes": 2143879168,
+    "ConsoleFileSizeConfirmed": true,
+    "ProfileSHAReadback": "AF6D474F69EBD6D15C5E5894672E3686F6E7336D9DA23E6DF54901D25CC6A786"
+  },
+  "StaticChecks": "Unity build unchanged from v10 (Reports/build-WindowsLab-a2f494fa5aa34563aa7f1532360ac98a.log, ExitCode 0); PkgTool validation passed; 792 player files.",
+  "DesktopPlayTesting": "Not performed",
+  "PS4HardwareObservation": "Not performed for v11; needs install and launch check.",
+  "Note": "FPS overlay removal is reverted; the runtime's FPS display cannot be disabled via that profile key. Earlier session-1 also showed 'failed to open Z:\\app0\\EpicPortLab\\EpicPortLab.exe' during an intermediate install, but sessions 4-6 subsequently ran the game normally."
+}

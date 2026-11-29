@@ -1,0 +1,10 @@
+{
+  "Status": "single-variable-profile-test-staged",
+  "Change": "Added -force-gfx-direct only",
+  "ProfileSHA256": "3f4a52ec15cc5c797d166b229bc85e518152a9ccada99cdc72a2b8192fc8067c",
+  "BaselineSHA256": "82d497bb7dd0661cc15dea40d25c6d9bdd252070d2894fb54dd2ae306bad8d08",
+  "RemoteBaselineBackup": "epic-port-lab.before-gfx-direct.profile.bak",
+  "GameFilesChanged": false,
+  "SavesChanged": false,
+  "HardwareRetest": "pending"
+}

@@ -1,0 +1,8 @@
+{
+  "corpus_words_estimate": 6500,
+  "naive_tokens_estimate": 8666,
+  "average_query_tokens_estimate": 2213,
+  "reduction_estimate": 3.9,
+  "observed_billing": false,
+  "queries": 3
+}

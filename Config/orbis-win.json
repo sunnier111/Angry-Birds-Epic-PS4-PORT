@@ -1,0 +1,14 @@
+{
+  "route": "WindowsLab through orbis-win on PS4; experimental",
+  "profileId": "epic-port-lab",
+  "repository": "https://github.com/plastikman/orbis-win",
+  "release": "v0.0.9",
+  "appVersion": "02.99",
+  "runtimePackage": "IV0000-GLDS10043_00-GLDS100430000000.pkg",
+  "runtimeSHA256": "09ffdd35ec8bd1e318651e4c655ed63fd695b216bf35a99b7b22b3bcd33efdae",
+  "releaseSource": "https://github.com/plastikman/orbis-win/releases/tag/v0.0.9",
+  "gameExecutable": "EpicPortLab.exe",
+  "gameDirectoryInPrefix": "drive_c/Games/EpicPortLab",
+  "compatibilityVerified": false,
+  "runtimeDownloaded": true
+}

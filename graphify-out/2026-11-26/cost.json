@@ -1,0 +1,23 @@
+{
+  "runs": [
+    {
+      "date": "2026-11-22T02:55:58.506838+00:00",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "usage_available": false,
+      "note": "Host-agent token usage not exposed; zero counters are placeholders.",
+      "files": 27
+    },
+    {
+      "date": "2026-11-22T15:54:38.638838+00:00",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "usage_available": false,
+      "note": "Host-agent usage not exposed; placeholder counters.",
+      "files": 59
+    }
+  ],
+  "total_input_tokens": 0,
+  "total_output_tokens": 0,
+  "usage_available": false
+}

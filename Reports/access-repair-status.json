@@ -1,0 +1,23 @@
+{
+  "GeneratedUtc": "2026-11-22T22:54:01.3264622Z",
+  "Status": "blocked-by-session-permissions",
+  "Implementation": "Launcher now classifies WMI, licensing IPC timeout and fallback machine binding failure as explicit blockers; host access not repaired",
+  "StaticChecks": {
+    "Report": "Reports/build-launcher-checks.json",
+    "Checks": 9,
+    "Failures": 0,
+    "PreviouslyExecuted": true
+  },
+  "UnityImportCompilation": "Latest attempt interrupted during environment disconnect; no final build receipt or launcher report",
+  "DesktopPlayTesting": "not performed",
+  "PS4Build": "not produced",
+  "PS4Installation": "not performed",
+  "PS4HardwareObservation": "not performed",
+  "WMI": "Current session: CIM client access denied",
+  "FTP": "Current session: socket access forbidden by assigned permissions",
+  "ApprovalPolicy": "Sandbox and rule approvals disabled; no escalation requested in this continuation",
+  "NecessaryNextStep": "Permit approved execution outside the sandbox in the session configuration, then repeat WMI/FTP probes before another Unity build",
+  "LicensesModified": false,
+  "ReferenceModified": false,
+  "ConsoleModified": false
+}

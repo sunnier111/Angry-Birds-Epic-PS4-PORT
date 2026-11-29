@@ -1,0 +1,45 @@
+{
+  "GeneratedUtc": "2026-11-19T22:23:07.4021974Z",
+  "Tools": {
+    "SdkRoot": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Toolchains\\OpenOrbis-llvm18\\OpenOrbis\\PS4Toolchain",
+    "SdkComplete": true,
+    "MissingSdkFiles": [],
+    "Clang": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.9f1\\Editor\\Data\\PlaybackEngines\\WebGLSupport\\BuildTools\\Emscripten\\llvm\\clang.exe",
+    "Linker": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.9f1\\Editor\\Data\\PlaybackEngines\\WebGLSupport\\BuildTools\\Emscripten\\llvm\\lld.exe",
+    "ReadObj": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.9f1\\Editor\\Data\\PlaybackEngines\\WebGLSupport\\BuildTools\\Emscripten\\llvm\\llvm-readobj.exe",
+    "LinkerFlavor": "gnu",
+    "GlobalEnvironmentModified": false
+  },
+  "CompilerVersion": [
+    "clang version 22.0.0git (https://github-com-cache.bf.unity3d.com/Unity-Technologies/llvm-project e5071069e879dbf97a239cda009f8a3e3a4a7365)",
+    "Target: x86_64-pc-windows-msvc",
+    "Thread model: posix",
+    "InstalledDir: C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.9f1\\Editor\\Data\\PlaybackEngines\\WebGLSupport\\BuildTools\\Emscripten\\llvm"
+  ],
+  "LinkerVersion": [
+    "LLD 22.0.0 (https://github-com-cache.bf.unity3d.com/Unity-Technologies/llvm-project e5071069e879dbf97a239cda009f8a3e3a4a7365) (compatible with GNU linkers)"
+  ],
+  "Target": "x86_64-pc-freebsd12-elf",
+  "SourceSHA256": "36A0D28396609857F1AB33E598F0DABAC12A3F1F14202C84960DD454B874AA2A",
+  "Compiled": false,
+  "Linked": false,
+  "Elf64X86": false,
+  "RunOnTarget": false,
+  "UnityGameBuild": false,
+  "Packaged": false,
+  "CompileExitCode": 1,
+  "CompileLog": [
+    "In file included from C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\OpenOrbisAbi\\probe.cpp:4:",
+    "In file included from C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Toolchains\\OpenOrbis-llvm18\\OpenOrbis\\PS4Toolchain\\include\\c++\\v1\\string:506:",
+    "In file included from C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Toolchains\\OpenOrbis-llvm18\\OpenOrbis\\PS4Toolchain\\include\\c++\\v1\\string_view:175:",
+    "In file included from C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Toolchains\\OpenOrbis-llvm18\\OpenOrbis\\PS4Toolchain\\include\\c++\\v1\\__string:57:",
+    "In file included from C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Toolchains\\OpenOrbis-llvm18\\OpenOrbis\\PS4Toolchain\\include\\c++\\v1\\algorithm:643:",
+    "In file included from C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Toolchains\\OpenOrbis-llvm18\\OpenOrbis\\PS4Toolchain\\include\\c++\\v1\\memory:681:",
+    "In file included from C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Toolchains\\OpenOrbis-llvm18\\OpenOrbis\\PS4Toolchain\\include\\c++\\v1\\atomic:571:",
+    "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Toolchains\\OpenOrbis-llvm18\\OpenOrbis\\PS4Toolchain\\include\\c++\\v1\\__threading_support:539:11: error: use of undeclared identifier 'nanosleep'",
+    "  539 |    while (nanosleep(&__ts, &__ts) == -1 && errno == EINTR);",
+    "      |           ^~~~~~~~~",
+    "1 error generated."
+  ],
+  "Failure": "Cross-compilation failed; see native-toolchain-check.json."
+}

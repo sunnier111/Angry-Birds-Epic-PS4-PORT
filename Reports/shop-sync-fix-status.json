@@ -1,0 +1,33 @@
+{
+  "GeneratedUtc": "2026-11-26T17:15:00Z",
+  "Status": "implemented-built-package-upload-in-progress-gameplay-unverified",
+  "UserObservation": "OnePkg-6 launched but shop showed no change (Lucky Coin packs and elite availability unchanged).",
+  "LikelyCause": {
+    "Finding": "Tools/Prepare-Port.ps1 injected ApplyPortShopOfferFixes() inside the GetTrustedTimeEx(delegate(DateTime trustedTime)) callback that sets up the birdday sale. That callback is asynchronous and may not run offline, so the shop overrides never executed.",
+    "Evidence": "DIContainerBalancing.cs line ~2035 placed the call inside the trusted-time callback; the synchronous path ends at balancingDataList23.Add(buyableShopOfferBalancingData22); on line ~2032.",
+    "Confidence": "Inferred from code structure and the user's observation; not directly logged on hardware."
+  },
+  "Fix": [
+    "The call is now inserted synchronously right after the last offer record is added, before the trusted-time callback.",
+    "Added DebugLog.Log(\"[EpicPort] Applying shop overrides\") to the method so the next console session log can confirm execution.",
+    "Price/currency mappings and record metadata remain the same as the All Stars 1.2.8 reference."
+  ],
+  "StaticChecks": {
+    "PreparationGuard": "6/6 pass (run before this change; tool patch text consistency verified)",
+    "UnityBuildReceipt": "Reports/build-WindowsLab-43810179b42149319645452b8b2e68eb.log: Status built, ExitCode 0, Unity 2021.3.6f1",
+    "LogMarkerInDll": true,
+    "PlayerFiles": 792,
+    "PackageValidation": "PkgTool digest and outer metadata checks passed"
+  },
+  "Package": {
+    "Path": "Artifacts\\AngryBirdsEpic-PS4-OnePkg-7.pkg",
+    "Bytes": 2143879168,
+    "SHA256": "F077EA1D80D8C27CB647F9631DCE9ED517DD3FCD5C28C7459138C6C010342231",
+    "HardwareLaunchVerified": false
+  },
+  "Deployment": "Upload to /data/pkg/AngryBirdsEpic-PS4-OnePkg-7.pkg in progress; no readback hash (user previously cancelled that step).",
+  "DesktopPlayTesting": "Not performed",
+  "PS4HardwareObservation": "Not yet: after installing v7, check the shop and confirm the new session log contains '[EpicPort] Applying shop overrides'.",
+  "PreviousBuildPreserved": "Artifacts\\WindowsLab-before-shop-sync-fix-20261126",
+  "Supersedes": "Reports/elite-shop-fix-status.json"
+}

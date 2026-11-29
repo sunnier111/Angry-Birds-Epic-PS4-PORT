@@ -1,0 +1,58 @@
+{
+  "GeneratedUtc": "2026-11-24T15:18:43.8669155Z",
+  "Checks": 10,
+  "Failures": 0,
+  "Scope": "Build launcher rejection paths on a temporary project; no Unity process or game build",
+  "Results": [
+    {
+      "Name": "receipt freshness accepts UTC JSON dates and rejects stale output",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "captured licensing failure reports IPC, WMI and machine binding separately",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "client launch alone is not classified as a licensing failure",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "installed pinned editor with revision suffix passes inspection without launch",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "missing editor produces a blocked report without invoking Unity",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "engine mismatch is reported independently",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "unlocked leftover project lock is preserved without blocking",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "held project lock blocks without starting Unity",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "existing build output is blocked and preserved",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "PS4 build requires hardware input evidence",
+      "Passed": true,
+      "Error": null
+    }
+  ]
+}

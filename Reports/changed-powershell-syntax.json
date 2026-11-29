@@ -1,0 +1,18 @@
+[
+  {
+    "File": "Tools/Prepare-Port.ps1",
+    "Errors": 0
+  },
+  {
+    "File": "Tools/Verify-Reference.ps1",
+    "Errors": 0
+  },
+  {
+    "File": "Tools/Invoke-Preflight.ps1",
+    "Errors": 0
+  },
+  {
+    "File": "Tools/Package-Foundation.ps1",
+    "Errors": 0
+  }
+]

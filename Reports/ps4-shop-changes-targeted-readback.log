@@ -1,0 +1,20 @@
+{
+  "GeneratedUtc": "2026-11-24T19:49:09.629759+00:00",
+  "Status": "changed-files-profile-and-saved-user-data-verified",
+  "VerifiedBytes": 18680637,
+  "BackupUserFiles": 8,
+  "BackupSHA256": "0a956534dccbd31c7cebe2c12779891bb864239c2e98f25633020a4ce9fc274e",
+  "ChangedFiles": [
+    "drive_c/Games/EpicPortLab/EpicPortLab_Data/Managed/Assembly-CSharp.dll",
+    "drive_c/Games/EpicPortLab/EpicPortLab_Data/Managed/Assembly-CSharp.pdb",
+    "drive_c/Games/EpicPortLab/EpicPortLab_Data/boot.config",
+    "drive_c/users/prospero/AppData/LocalLow/PS4PortLab/EpicPortLab/Player-prev.log",
+    "drive_c/users/prospero/AppData/LocalLow/PS4PortLab/EpicPortLab/Player.log",
+    "drive_c/users/prospero/AppData/LocalLow/PS4PortLab/EpicPortLab/prefs/player",
+    "system.reg",
+    "user.reg"
+  ],
+  "RemovedFiles": 0,
+  "HardwareGameplayVerified": false,
+  "ProfileSHA256": "666d332489c7d906211be7f541f6101af207a555db749b77cf1b0905909fe865"
+}

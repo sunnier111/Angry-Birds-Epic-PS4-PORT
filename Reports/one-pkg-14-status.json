@@ -1,0 +1,23 @@
+{
+  "GeneratedUtc": "2026-11-26T21:30:00Z",
+  "Status": "implemented-built-uploaded-gameplay-unverified",
+  "EvidenceFromVideo": "20261126_221052_00969318.mp4: dark bottom strip persists; R3 no effect; double R1 toggles mode but right stick does not move the cursor and the crosshair graphic remains.",
+  "Fixes": [
+    "User-provided hand cursor image recovered from the session attachment and added as Resources/EpicConsole/CursorHands.png (normal pointing hand, grabbed hand when button held). Free mode now draws it instead of the crosshair.",
+    "Free cursor now reads right-stick axes 2/3 AND D-pad/arrow keys as fallback; the axes were changed to joyNum 0 (all joysticks) in the generated InputManager.",
+    "Map pan remains on the left stick (Horizontal/Vertical).",
+    "Hint styles in console and free mode now derive from GUIStyle.none, which cannot inherit a skin background."
+  ],
+  "KnownFromUser": "Double-tap of R1 is confirmed to toggle the mode; R3 itself is not mapped by this controller bridge.",
+  "StaticChecks": {
+    "UnityBuild": "Reports/build-WindowsLab-74fbae65a49e4cc4b634d6688a3e2f13.log: built, ExitCode 0, Unity 2021.3.6f1",
+    "PackageValidation": "PkgTool digest and metadata passed; 792 player files"
+  },
+  "Package": {
+    "Path": "Artifacts\\AngryBirdsEpic-PS4-OnePkg-14.pkg",
+    "SHA256": "1EAE0E9F8A4DC0BEE77CEE926854E9ABB0B3D4972751F59538B98F528BBE4BB0",
+    "Bytes": 2144010240,
+    "ConsoleFileSizeConfirmed": true
+  },
+  "Honesty": "100% elimination cannot be claimed without a hardware test of v14. The dark strip may also be a game/Orbis UI element rather than the hint style; no runtime hierarchy dump was available."
+}

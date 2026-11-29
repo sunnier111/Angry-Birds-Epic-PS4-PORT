@@ -1,0 +1,356 @@
+{
+  "Config/target.json": {
+    "mtime": 1795348458.1488752,
+    "seen": 1795362878.6108084,
+    "ast_hash": "061ea8fae7c27fe389e5510d1d2428c2",
+    "semantic_hash": "061ea8fae7c27fe389e5510d1d2428c2"
+  },
+  "Config/toolchain.json": {
+    "mtime": 1795127080.360853,
+    "seen": 1795316158.4927979,
+    "ast_hash": "ce0f450d45299a8b3e6af04d659ee981",
+    "semantic_hash": "ce0f450d45299a8b3e6af04d659ee981"
+  },
+  "PortOverlay/Assets/EpicPort/Editor/PortBuild.cs": {
+    "mtime": 1795347893.1552224,
+    "seen": 1795362878.6108084,
+    "ast_hash": "4fde4206c0877c35af714d50b4c93bd0",
+    "semantic_hash": "4fde4206c0877c35af714d50b4c93bd0"
+  },
+  "PortOverlay/Assets/EpicPort/Runtime/PointerState.cs": {
+    "mtime": 1795125558.480301,
+    "seen": 1795316158.4927979,
+    "ast_hash": "3fa31bc02a6e1a03a070e70160382a87",
+    "semantic_hash": "3fa31bc02a6e1a03a070e70160382a87"
+  },
+  "PortOverlay/Assets/EpicPort/Runtime/PortInput.cs": {
+    "mtime": 1795342915.4428198,
+    "seen": 1795362878.6108084,
+    "ast_hash": "934faabf732388d5ae6dc4a73552ccc8",
+    "semantic_hash": "934faabf732388d5ae6dc4a73552ccc8"
+  },
+  "PortOverlay/Assets/EpicPort/Runtime/PortInputDriver.cs": {
+    "mtime": 1795125559.1439488,
+    "seen": 1795316158.4927979,
+    "ast_hash": "9b71ebe03c5372c6c1eb02cb700d3da7",
+    "semantic_hash": "9b71ebe03c5372c6c1eb02cb700d3da7"
+  },
+  "Tests/OpenOrbisAbi/probe.cpp": {
+    "mtime": 1795126985.2851253,
+    "seen": 1795316158.4927979,
+    "ast_hash": "0b03623844c9eaec7d07eec3b0c6bbd6",
+    "semantic_hash": "0b03623844c9eaec7d07eec3b0c6bbd6"
+  },
+  "Tests/PointerTests/PointerTests.csproj": {
+    "mtime": 1795125559.9352796,
+    "seen": 1795316158.4927979,
+    "ast_hash": "be3632eca7a5076d08db5b30accaa4ff",
+    "semantic_hash": "be3632eca7a5076d08db5b30accaa4ff"
+  },
+  "Tests/PointerTests/Program.cs": {
+    "mtime": 1795125560.2734897,
+    "seen": 1795316158.4927979,
+    "ast_hash": "9adf9d9e20f8b5ac01ab64459e45adc7",
+    "semantic_hash": "9adf9d9e20f8b5ac01ab64459e45adc7"
+  },
+  "Tests/UnityApiCompile/UnityApiCompile.csproj": {
+    "mtime": 1795125750.078236,
+    "seen": 1795316158.4927979,
+    "ast_hash": "f7438d47acdf1a0a73b7c01ef682af2b",
+    "semantic_hash": "f7438d47acdf1a0a73b7c01ef682af2b"
+  },
+  "Tools/EpicDataAudit/EpicDataAudit.csproj": {
+    "mtime": 1795125452.5648148,
+    "seen": 1795316158.4927979,
+    "ast_hash": "098dce6910ff6c8ca5d52406c82cdd7f",
+    "semantic_hash": "098dce6910ff6c8ca5d52406c82cdd7f"
+  },
+  "Tools/EpicDataAudit/Program.cs": {
+    "mtime": 1795341163.4843373,
+    "seen": 1795362878.6108084,
+    "ast_hash": "fb0a1d011a8df887086f1b9bc3daf41d",
+    "semantic_hash": "fb0a1d011a8df887086f1b9bc3daf41d"
+  },
+  "Tools/Get-OpenOrbisTools.ps1": {
+    "mtime": 1795126984.4273856,
+    "seen": 1795316158.4927979,
+    "ast_hash": "214818654a12d974516b6fa0fe3d0bc9",
+    "semantic_hash": "214818654a12d974516b6fa0fe3d0bc9"
+  },
+  "Tools/Install-OpenOrbis.py": {
+    "mtime": 1795126912.7700224,
+    "seen": 1795316158.4927979,
+    "ast_hash": "e795bd92fe9804d6e4d048f24419d69b",
+    "semantic_hash": "e795bd92fe9804d6e4d048f24419d69b"
+  },
+  "Tools/Invoke-Preflight.ps1": {
+    "mtime": 1795348458.5135744,
+    "seen": 1795362878.6108084,
+    "ast_hash": "20f356806fa5720f2a9c3db3536f49a9",
+    "semantic_hash": "20f356806fa5720f2a9c3db3536f49a9"
+  },
+  "Tools/Package-Foundation.ps1": {
+    "mtime": 1795347835.5602276,
+    "seen": 1795362878.6108084,
+    "ast_hash": "93cc982789f2e43458680c0bc34f5c26",
+    "semantic_hash": "93cc982789f2e43458680c0bc34f5c26"
+  },
+  "Tools/Prepare-Port.ps1": {
+    "mtime": 1795346906.427034,
+    "seen": 1795362878.6108084,
+    "ast_hash": "7debc90ac6490d7e252f66b9e64aa5d3",
+    "semantic_hash": "7debc90ac6490d7e252f66b9e64aa5d3"
+  },
+  "Tools/SourceCompileAudit/Program.cs": {
+    "mtime": 1795125785.454358,
+    "seen": 1795316158.4927979,
+    "ast_hash": "8c786397a7ce044726d9557e5148ebb0",
+    "semantic_hash": "8c786397a7ce044726d9557e5148ebb0"
+  },
+  "Tools/SourceCompileAudit/SourceCompileAudit.csproj": {
+    "mtime": 1795125751.2916207,
+    "seen": 1795316158.4927979,
+    "ast_hash": "f85767e571503ecc387b5c2bdb05395d",
+    "semantic_hash": "f85767e571503ecc387b5c2bdb05395d"
+  },
+  "Tools/Test-Console.ps1": {
+    "mtime": 1795126280.860712,
+    "seen": 1795316158.4927979,
+    "ast_hash": "290fe3e148afa48b272a27beca0c431c",
+    "semantic_hash": "290fe3e148afa48b272a27beca0c431c"
+  },
+  "Tools/Test-OpenOrbis.ps1": {
+    "mtime": 1795127026.7558877,
+    "seen": 1795316158.4927979,
+    "ast_hash": "6c3998c58376abf05e4bad16f0b3f18e",
+    "semantic_hash": "6c3998c58376abf05e4bad16f0b3f18e"
+  },
+  "Tools/Verify-Reference.ps1": {
+    "mtime": 1795344585.033048,
+    "seen": 1795362878.6108084,
+    "ast_hash": "84912a5a147a1f33f4fd620f8e1cc4ec",
+    "semantic_hash": "84912a5a147a1f33f4fd620f8e1cc4ec"
+  },
+  "AGENTS.md": {
+    "mtime": 1795126281.9253414,
+    "seen": 1795316158.4927979,
+    "ast_hash": "7d5858054412e19461a219d06027e58d",
+    "semantic_hash": "7d5858054412e19461a219d06027e58d"
+  },
+  "README.md": {
+    "mtime": 1795348516.5229316,
+    "seen": 1795362878.6108084,
+    "ast_hash": "c719a3c97fcb50b90c337ba390d6e484",
+    "semantic_hash": "c719a3c97fcb50b90c337ba390d6e484"
+  },
+  "docs/HANDOFF.md": {
+    "mtime": 1795348515.7735589,
+    "seen": 1795362878.6108084,
+    "ast_hash": "0790f99af7beb7bf386e90fbf59dd3e6",
+    "semantic_hash": "0790f99af7beb7bf386e90fbf59dd3e6"
+  },
+  "docs/MIGRATION_STATUS.md": {
+    "mtime": 1795348516.168064,
+    "seen": 1795362878.6108084,
+    "ast_hash": "8a45ec72651079deea06d50a7c9dc56a",
+    "semantic_hash": "8a45ec72651079deea06d50a7c9dc56a"
+  },
+  "docs/UNITY_FPKG_ROUTE.md": {
+    "mtime": 1795127678.6648502,
+    "seen": 1795316158.4927979,
+    "ast_hash": "6cb19f424df5407a4c80dd7119bd1a42",
+    "semantic_hash": "6cb19f424df5407a4c80dd7119bd1a42"
+  },
+  "Config/orbis-win.json": {
+    "mtime": 1795348399.5113533,
+    "seen": 1795362878.6108084,
+    "ast_hash": "de84f31c60dd7fb7e7e0a8c09e79e534",
+    "semantic_hash": "de84f31c60dd7fb7e7e0a8c09e79e534"
+  },
+  "PortOverlay/Assets/EpicPort/Runtime/LocalSaveFiles.cs": {
+    "mtime": 1795342744.047781,
+    "seen": 1795362878.6108084,
+    "ast_hash": "8084fc743dc6f322caea51bb0373c83b",
+    "semantic_hash": "8084fc743dc6f322caea51bb0373c83b"
+  },
+  "Tests/BuildLauncher/Test-Launcher.ps1": {
+    "mtime": 1795347835.2047026,
+    "seen": 1795362878.6108084,
+    "ast_hash": "56cf1eba6a52a4c832ff4e583b405ef6",
+    "semantic_hash": "56cf1eba6a52a4c832ff4e583b405ef6"
+  },
+  "Tests/FontResources/test_prepare.py": {
+    "mtime": 1795345006.2922325,
+    "seen": 1795362878.6108084,
+    "ast_hash": "35c1b8b9b72a31e960a98fb4c9f88e90",
+    "semantic_hash": "35c1b8b9b72a31e960a98fb4c9f88e90"
+  },
+  "Tests/InputBridgeTests/InputBridgeTests.csproj": {
+    "mtime": 1795342888.3701792,
+    "seen": 1795362878.6108084,
+    "ast_hash": "1fabdc2261124faec524c5356f6db99a",
+    "semantic_hash": "1fabdc2261124faec524c5356f6db99a"
+  },
+  "Tests/InputBridgeTests/Program.cs": {
+    "mtime": 1795342889.0840464,
+    "seen": 1795362878.6108084,
+    "ast_hash": "1ca96042ef491838c70eff06b2ec268c",
+    "semantic_hash": "1ca96042ef491838c70eff06b2ec268c"
+  },
+  "Tests/InputBridgeTests/UnityInputStub.cs": {
+    "mtime": 1795342888.7201436,
+    "seen": 1795362878.6108084,
+    "ast_hash": "7af881b7dceb4c162fe3092d4d469c12",
+    "semantic_hash": "7af881b7dceb4c162fe3092d4d469c12"
+  },
+  "Tests/LocalAssetsTests/HostBoundary.cs": {
+    "mtime": 1795343195.226629,
+    "seen": 1795362878.6108084,
+    "ast_hash": "d08d270e858372096d7fa8f9559de48c",
+    "semantic_hash": "d08d270e858372096d7fa8f9559de48c"
+  },
+  "Tests/LocalAssetsTests/LocalAssetsTests.csproj": {
+    "mtime": 1795343136.1078699,
+    "seen": 1795362878.6108084,
+    "ast_hash": "a5bc8a3a627bd369e53c710ccfe391ec",
+    "semantic_hash": "a5bc8a3a627bd369e53c710ccfe391ec"
+  },
+  "Tests/LocalAssetsTests/Program.cs": {
+    "mtime": 1795343136.8371124,
+    "seen": 1795362878.6108084,
+    "ast_hash": "4666a1ef1e6cd3b2aeaf6bec74cf5d60",
+    "semantic_hash": "4666a1ef1e6cd3b2aeaf6bec74cf5d60"
+  },
+  "Tests/LocalizationFlowTests/HostBoundary.cs": {
+    "mtime": 1795344447.9747963,
+    "seen": 1795362878.6108084,
+    "ast_hash": "201b98ec8eda6e4a09c2c8d4bf54413b",
+    "semantic_hash": "201b98ec8eda6e4a09c2c8d4bf54413b"
+  },
+  "Tests/LocalizationFlowTests/LocalizationFlowTests.csproj": {
+    "mtime": 1795344533.1320913,
+    "seen": 1795362878.6108084,
+    "ast_hash": "6c2a4303c62159b6dc76cb9a2e7cf571",
+    "semantic_hash": "6c2a4303c62159b6dc76cb9a2e7cf571"
+  },
+  "Tests/LocalizationFlowTests/Program.cs": {
+    "mtime": 1795344448.346055,
+    "seen": 1795362878.6108084,
+    "ast_hash": "74533fce0f4c024821fb57471af76ad9",
+    "semantic_hash": "74533fce0f4c024821fb57471af76ad9"
+  },
+  "Tests/LocalizationFraming/test_repair.py": {
+    "mtime": 1795341233.4712946,
+    "seen": 1795362878.6108084,
+    "ast_hash": "26bf339ee06ae1a5cdf85323c22dc557",
+    "semantic_hash": "26bf339ee06ae1a5cdf85323c22dc557"
+  },
+  "Tests/OrbisWin/test_prepare.py": {
+    "mtime": 1795348459.3528552,
+    "seen": 1795362878.6108084,
+    "ast_hash": "8950b4aa9f0f1a3e6f899d9f52d0b0e1",
+    "semantic_hash": "8950b4aa9f0f1a3e6f899d9f52d0b0e1"
+  },
+  "Tests/PreparationGuard/Test-Guard.ps1": {
+    "mtime": 1795346971.7227461,
+    "seen": 1795362878.6108084,
+    "ast_hash": "a54cf2d4ff8291d76607eca4f5a93c7d",
+    "semantic_hash": "a54cf2d4ff8291d76607eca4f5a93c7d"
+  },
+  "Tests/ProfileLifecycleTests/HostBoundary.cs": {
+    "mtime": 1795346060.032982,
+    "seen": 1795362878.6108084,
+    "ast_hash": "53f077f5f009d83528074714b0f25197",
+    "semantic_hash": "53f077f5f009d83528074714b0f25197"
+  },
+  "Tests/ProfileLifecycleTests/ProfileLifecycleTests.csproj": {
+    "mtime": 1795346906.9509664,
+    "seen": 1795362878.6108084,
+    "ast_hash": "b75fb4c43691f5db596a5d54770e39a5",
+    "semantic_hash": "b75fb4c43691f5db596a5d54770e39a5"
+  },
+  "Tests/ProfileLifecycleTests/Program.cs": {
+    "mtime": 1795346907.3334105,
+    "seen": 1795362878.6108084,
+    "ast_hash": "249d9af1c39be189a3d2caac774f05cc",
+    "semantic_hash": "249d9af1c39be189a3d2caac774f05cc"
+  },
+  "Tests/ResourceProviders/test_audit.py": {
+    "mtime": 1795346507.8710487,
+    "seen": 1795362878.6108084,
+    "ast_hash": "233e8487879b697f8d7e7b9be61c071e",
+    "semantic_hash": "233e8487879b697f8d7e7b9be61c071e"
+  },
+  "Tests/StorageTests/Program.cs": {
+    "mtime": 1795342747.006472,
+    "seen": 1795362878.6108084,
+    "ast_hash": "8096a1f0023e1d9ae51c813613775a43",
+    "semantic_hash": "8096a1f0023e1d9ae51c813613775a43"
+  },
+  "Tests/StorageTests/StorageTests.csproj": {
+    "mtime": 1795342745.9362385,
+    "seen": 1795362878.6108084,
+    "ast_hash": "458524ec148cb1e81cf9977f097cd306",
+    "semantic_hash": "458524ec148cb1e81cf9977f097cd306"
+  },
+  "Tests/StorageTests/UnityStorageStub.cs": {
+    "mtime": 1795346058.0360727,
+    "seen": 1795362878.6108084,
+    "ast_hash": "a4a63297108707b39680640a392b4bb8",
+    "semantic_hash": "a4a63297108707b39680640a392b4bb8"
+  },
+  "Tools/Audit-ResourceProviders.py": {
+    "mtime": 1795346506.9345534,
+    "seen": 1795362878.6108084,
+    "ast_hash": "21144c56824886e636b3832fb047c819",
+    "semantic_hash": "21144c56824886e636b3832fb047c819"
+  },
+  "Tools/Build-Port.ps1": {
+    "mtime": 1795347914.252661,
+    "seen": 1795362878.6108084,
+    "ast_hash": "4bb57131ee8d15846f389af6593ea493",
+    "semantic_hash": "4bb57131ee8d15846f389af6593ea493"
+  },
+  "Tools/Fetch-OrbisPrerequisites.ps1": {
+    "mtime": 1795362659.9104512,
+    "seen": 1795362878.6108084,
+    "ast_hash": "75e5d7a3c52abce149777b845ded57df",
+    "semantic_hash": "75e5d7a3c52abce149777b845ded57df"
+  },
+  "Tools/Prepare-FontResources.py": {
+    "mtime": 1795344930.997275,
+    "seen": 1795362878.6108084,
+    "ast_hash": "e0dd27f263c99543841b0ee7a2203de7",
+    "semantic_hash": "e0dd27f263c99543841b0ee7a2203de7"
+  },
+  "Tools/Prepare-OrbisWin.py": {
+    "mtime": 1795348399.8534787,
+    "seen": 1795362878.6108084,
+    "ast_hash": "a0e68a1d108dfc646334c59135cf7acc",
+    "semantic_hash": "a0e68a1d108dfc646334c59135cf7acc"
+  },
+  "Tools/Repair-LocalizationFraming.py": {
+    "mtime": 1795341162.6419952,
+    "seen": 1795362878.6108084,
+    "ast_hash": "64e48887c59be7fa059bf9db73b689f6",
+    "semantic_hash": "64e48887c59be7fa059bf9db73b689f6"
+  },
+  "docs/BACKEND_OPTIONS.md": {
+    "mtime": 1795348116.977291,
+    "seen": 1795362878.6108084,
+    "ast_hash": "fbec71307a716ed14a7cfd698f018e58",
+    "semantic_hash": "fbec71307a716ed14a7cfd698f018e58"
+  },
+  "docs/CONSOLE_RUN.md": {
+    "mtime": 1795347893.5060372,
+    "seen": 1795362878.6108084,
+    "ast_hash": "52d0ebdfb1e558395ea23368c2df7cc1",
+    "semantic_hash": "52d0ebdfb1e558395ea23368c2df7cc1"
+  },
+  "docs/ORBIS_WIN_RUN.md": {
+    "mtime": 1795348515.376322,
+    "seen": 1795362878.6108084,
+    "ast_hash": "821966fb0afac800f3899cb74ac2d7c1",
+    "semantic_hash": "821966fb0afac800f3899cb74ac2d7c1"
+  }
+}

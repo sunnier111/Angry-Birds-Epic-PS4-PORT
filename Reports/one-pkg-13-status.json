@@ -1,0 +1,29 @@
+{
+  "GeneratedUtc": "2026-11-26T21:00:00Z",
+  "Status": "implemented-built-uploaded-gameplay-unverified",
+  "Video": {
+    "Path": "C:\\Users\\brun1\\Downloads\\20261126_214410_00344958.mp4",
+    "Analysis": "Video decodes correctly (1920x1080 h264, 26.7 s, frames extracted). The local BlueStacks ffmpeg lacks an AAC decoder, so a full decode check fails on audio only; this is a tooling limitation, not a corrupt file.",
+    "Findings": [
+      "At 14 s the bottom hint strip is still dark while 'STICK: CHOOSE BIRD X: APPLY ELIXIR O: CANCEL' is shown.",
+      "The selected elixir is visible but birds have no outline while an elixir is pending."
+    ]
+  },
+  "Fixes": [
+    "ConsoleControls.Draw: removed the early return when an elixir is pending; the selected bird is now outlined in cyan alongside the selected elixir.",
+    "Hint styles in ConsoleControls and PortInputDriver are created with 'new GUIStyle()' instead of inheriting GUI.skin.label, so no skin background can draw a dark bar.",
+    "Mode toggle now debounced (0.6 s) and accepts a double-tap of R1/Tab as a guaranteed fallback when the pad does not expose R3 as a joystick button; hints show 'R3/R1x2: Free'."
+  ],
+  "StaticChecks": {
+    "UnityBuild": "Reports/build-WindowsLab-14866f540848434d8496fe3cb1a9a23f.log: built, ExitCode 0, Unity 2021.3.6f1",
+    "PackageValidation": "PkgTool digest and metadata passed; 792 player files",
+    "PreparationGuard": "6/6 pass (earlier this session)"
+  },
+  "Package": {
+    "Path": "Artifacts\\AngryBirdsEpic-PS4-OnePkg-13.pkg",
+    "SHA256": "3D03FCF18AA00F27FA0CC64C85E658B9C47C759B548391F6EAD8C6BA52BBEABB",
+    "Bytes": 2143879168,
+    "ConsoleFileSizeConfirmed": true
+  },
+  "Honesty": "Cannot guarantee 100% elimination without a hardware test of v13. The three fixes are derived from source-level causes; hardware confirmation is still required."
+}

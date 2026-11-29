@@ -1,0 +1,108 @@
+PW_REPORT/1 build=GLDS10043-02.99-profile-parser-fix profile=epic-port-lab cycle=0 pid=4391 time=1795461390
+REC seq=13948 t=70.099970257 WINE 0050:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=13949 t=70.108074503 PW_WINE64 alive tick=4140 sink_calls=13760 frames_put=3 shown=0 rejected=0 last=1920x1080 inputs=2 refused=0 vk_shown=9 vk_busy=0 cpu_ms=70064 audio=11660 audible=1256
+REC seq=13950 t=70.116860942 WINE 0064:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=13951 t=70.116871769 WINE 0064:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=13952 t=70.116883077 WINE 0064:fixme:ole:CoCreateInstanceEx no instance created for interface {bb420aa4-765b-4a1f-91fe-d6a8a143924c} of class {271c3902-6095-4c45-a22f-20091816ee9e}, hr 0x80040154.
+REC seq=13953 t=70.118275305 WINE 0064:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=13954 t=70.118284016 WINE 0064:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=13955 t=70.131710663 WINE 006c:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=13956 t=70.131721872 WINE 006c:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=13957 t=70.131733835 WINE 006c:fixme:ole:CoCreateInstanceEx no instance created for interface {bb420aa4-765b-4a1f-91fe-d6a8a143924c} of class {271c3902-6095-4c45-a22f-20091816ee9e}, hr 0x80040154.
+REC seq=13958 t=70.133107549 WINE 006c:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=13959 t=70.133116225 WINE 006c:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=13960 t=70.145693892 WINE 0078:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=13961 t=70.145706011 WINE 0078:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=13962 t=70.145718714 WINE 0078:fixme:ole:CoCreateInstanceEx no instance created for interface {bb420aa4-765b-4a1f-91fe-d6a8a143924c} of class {271c3902-6095-4c45-a22f-20091816ee9e}, hr 0x80040154.
+REC seq=13963 t=70.147182726 WINE 0078:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=13964 t=70.147192379 WINE 0078:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=13965 t=70.166636921 WINE 0080:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=13966 t=70.166647968 WINE 0080:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=13967 t=70.166659783 WINE 0080:fixme:ole:CoCreateInstanceEx no instance created for interface {bb420aa4-765b-4a1f-91fe-d6a8a143924c} of class {271c3902-6095-4c45-a22f-20091816ee9e}, hr 0x80040154.
+REC seq=13968 t=70.167836005 WINE 0080:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=13969 t=70.167845366 WINE 0080:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=13970 t=70.181048005 WINE 0088:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=13971 t=70.181059609 WINE 0088:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=13972 t=70.181071976 WINE 0088:fixme:ole:CoCreateInstanceEx no instance created for interface {bb420aa4-765b-4a1f-91fe-d6a8a143924c} of class {271c3902-6095-4c45-a22f-20091816ee9e}, hr 0x80040154.
+REC seq=13973 t=70.182477465 WINE 0088:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=13974 t=70.182485999 WINE 0088:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=13975 t=70.199223053 WINE 0058:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=13976 t=70.199234320 WINE 0058:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=13977 t=70.199246230 WINE 0058:fixme:ole:CoCreateInstanceEx no instance created for interface {bb420aa4-765b-4a1f-91fe-d6a8a143924c} of class {271c3902-6095-4c45-a22f-20091816ee9e}, hr 0x80040154.
+REC seq=13978 t=70.200806880 WINE 0058:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=13979 t=70.200815045 WINE 0058:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=13980 t=70.215491611 WINE 005c:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=13981 t=70.215502670 WINE 005c:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=13982 t=70.215514216 WINE 005c:fixme:ole:CoCreateInstanceEx no instance created for interface {bb420aa4-765b-4a1f-91fe-d6a8a143924c} of class {271c3902-6095-4c45-a22f-20091816ee9e}, hr 0x80040154.
+REC seq=13983 t=70.217007787 WINE 005c:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=13984 t=70.217015625 WINE 005c:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=13985 t=70.232023491 WINE 0060:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=13986 t=70.232035148 WINE 0060:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=13987 t=70.232047297 WINE 0060:fixme:ole:CoCreateInstanceEx no instance created for interface {bb420aa4-765b-4a1f-91fe-d6a8a143924c} of class {271c3902-6095-4c45-a22f-20091816ee9e}, hr 0x80040154.
+REC seq=13988 t=70.234005098 WINE 0060:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=13989 t=70.234013486 WINE 0060:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=13990 t=70.246019481 WINE 0068:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=13991 t=70.246033787 WINE 0068:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=13992 t=70.246072911 WINE 0068:fixme:ole:CoCreateInstanceEx no instance created for interface {bb420aa4-765b-4a1f-91fe-d6a8a143924c} of class {271c3902-6095-4c45-a22f-20091816ee9e}, hr 0x80040154.
+REC seq=13993 t=70.247478657 WINE 0068:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=13994 t=70.247489642 WINE 0068:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=13995 t=70.264392717 WINE 0070:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=13996 t=70.264403855 WINE 0070:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=13997 t=70.264415720 WINE 0070:fixme:ole:CoCreateInstanceEx no instance created for interface {bb420aa4-765b-4a1f-91fe-d6a8a143924c} of class {271c3902-6095-4c45-a22f-20091816ee9e}, hr 0x80040154.
+REC seq=13998 t=70.265630793 WINE 0070:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=13999 t=70.265639662 WINE 0070:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=14000 t=70.280990663 WINE 0074:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=14001 t=70.281004069 WINE 0074:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=14002 t=70.281017978 WINE 0074:fixme:ole:CoCreateInstanceEx no instance created for interface {bb420aa4-765b-4a1f-91fe-d6a8a143924c} of class {271c3902-6095-4c45-a22f-20091816ee9e}, hr 0x80040154.
+REC seq=14003 t=70.282428687 WINE 0074:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=14004 t=70.282440707 WINE 0074:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=14005 t=70.298244755 WINE 007c:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=14006 t=70.298256143 WINE 007c:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=14007 t=70.298268670 WINE 007c:fixme:ole:CoCreateInstanceEx no instance created for interface {bb420aa4-765b-4a1f-91fe-d6a8a143924c} of class {271c3902-6095-4c45-a22f-20091816ee9e}, hr 0x80040154.
+REC seq=14008 t=70.299468847 WINE 007c:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=14009 t=70.299477046 WINE 007c:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=14010 t=70.316157336 WINE 0084:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=14011 t=70.316168478 WINE 0084:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=14012 t=70.316180145 WINE 0084:fixme:ole:CoCreateInstanceEx no instance created for interface {bb420aa4-765b-4a1f-91fe-d6a8a143924c} of class {271c3902-6095-4c45-a22f-20091816ee9e}, hr 0x80040154.
+REC seq=14013 t=70.317255247 WINE 0084:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=14014 t=70.317264523 WINE 0084:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=14015 t=70.331000422 WINE 0054:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=14016 t=70.331011034 WINE 0054:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=14017 t=70.331022576 WINE 0054:fixme:ole:CoCreateInstanceEx no instance created for interface {bb420aa4-765b-4a1f-91fe-d6a8a143924c} of class {271c3902-6095-4c45-a22f-20091816ee9e}, hr 0x80040154.
+REC seq=14018 t=70.332660026 WINE 0054:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=14019 t=70.332669628 WINE 0054:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=14020 t=70.345360464 WINE 004c:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=14021 t=70.345371932 WINE 004c:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=14022 t=70.345384144 WINE 004c:fixme:ole:CoCreateInstanceEx no instance created for interface {bb420aa4-765b-4a1f-91fe-d6a8a143924c} of class {271c3902-6095-4c45-a22f-20091816ee9e}, hr 0x80040154.
+REC seq=14023 t=70.346828302 WINE 004c:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=14024 t=70.346837339 WINE 004c:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=14025 t=70.365537974 WINE 0050:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=14026 t=70.365548924 WINE 0050:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=14027 t=70.365560750 WINE 0050:fixme:ole:CoCreateInstanceEx no instance created for interface {bb420aa4-765b-4a1f-91fe-d6a8a143924c} of class {271c3902-6095-4c45-a22f-20091816ee9e}, hr 0x80040154.
+REC seq=14028 t=70.366800265 WINE 0050:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=14029 t=70.366809084 WINE 0050:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=14030 t=70.382426323 WINE 0064:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=14031 t=70.382437377 WINE 0064:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=14032 t=70.382449135 WINE 0064:fixme:ole:CoCreateInstanceEx no instance created for interface {bb420aa4-765b-4a1f-91fe-d6a8a143924c} of class {271c3902-6095-4c45-a22f-20091816ee9e}, hr 0x80040154.
+REC seq=14033 t=70.383626061 WINE 0064:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=14034 t=70.383636514 WINE 0064:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=14035 t=70.398426794 WINE 006c:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=14036 t=70.398437473 WINE 006c:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=14037 t=70.398449165 WINE 006c:fixme:ole:CoCreateInstanceEx no instance created for interface {bb420aa4-765b-4a1f-91fe-d6a8a143924c} of class {271c3902-6095-4c45-a22f-20091816ee9e}, hr 0x80040154.
+REC seq=14038 t=70.399646218 WINE 006c:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=14039 t=70.399654339 WINE 006c:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=14040 t=70.416018058 WINE 0078:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=14041 t=70.416029039 WINE 0078:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=14042 t=70.416040484 WINE 0078:fixme:ole:CoCreateInstanceEx no instance created for interface {bb420aa4-765b-4a1f-91fe-d6a8a143924c} of class {271c3902-6095-4c45-a22f-20091816ee9e}, hr 0x80040154.
+REC seq=14043 t=70.417678085 WINE 0078:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=14044 t=70.417686133 WINE 0078:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=14045 t=70.431860735 WINE 0080:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=14046 t=70.431870931 WINE 0080:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=14047 t=70.431881949 WINE 0080:fixme:ole:CoCreateInstanceEx no instance created for interface {bb420aa4-765b-4a1f-91fe-d6a8a143924c} of class {271c3902-6095-4c45-a22f-20091816ee9e}, hr 0x80040154.
+REC seq=14048 t=70.433071274 WINE 0080:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=14049 t=70.433080732 WINE 0080:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=14050 t=70.445697528 WINE 0088:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=14051 t=70.445708396 WINE 0088:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1
+REC seq=14052 t=70.445719891 WINE 0088:fixme:ole:CoCreateInstanceEx no instance created for interface {bb420aa4-765b-4a1f-91fe-d6a8a143924c} of class {271c3902-6095-4c45-a22f-20091816ee9e}, hr 0x80040154.
+REC seq=14053 t=70.447056169 WINE 0088:err:ole:com_get_class_object class {317df618-5e5a-468a-9f15-d827a9a08162} not registered
+REC seq=14054 t=70.447066116 WINE 0088:err:ole:com_get_class_object no class object {317df618-5e5a-468a-9f15-d827a9a08162} could be created for context 0x1

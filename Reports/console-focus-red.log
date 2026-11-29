@@ -1,0 +1,14 @@
+PASS initial focus prefers a playable bird and does not activate it
+PASS stick selects the bird above instead of moving a free cursor
+PASS held stick has a repeat delay
+PASS first confirm selects the acting bird
+PASS target selection follows direction and ignores menu controls
+PASS moving or confirming a target never silently replaces the actor
+PASS circle cancels target selection and returns to the bird
+PASS neutral stick rearms a new directional press
+PASS a removed or unavailable actor cancels a pending action
+PASS an enemy cannot become the acting bird
+PASS loading or empty screens retain no stale selection
+PASS directional level selection can reach an offscreen unlocked level
+PASS a modal replaces world selection without committing a world action
+PASS focus loss clears selection before resume

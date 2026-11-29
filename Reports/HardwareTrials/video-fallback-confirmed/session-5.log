@@ -1,0 +1,536 @@
+PW_REPORT/1 build=GLDS10043-02.99-profile-parser-fix profile=epic-port-lab cycle=0 pid=4395 time=1795462902
+REC seq=1 t=0.002130245 PW_WINE64 hid preload libSceKeyboard id=0x106 status=0 handle=129
+REC seq=2 t=0.004076184 PW_WINE64 osk preload libSceImeDialog id=0x96 status=0 handle=130 flexible_free=449536K->449536K
+REC seq=3 t=0.004236153 PW_WINE64 settings status=0 log=0 server=-:9300 wine_log=0 wait_watchdog=0 gpu_hang_report=1 update_check=1
+REC seq=4 t=0.004242410 PW_WINE64 data_mount data_before=1 elevated_before=1 helper_completed=0 helper_errno=0 data_after=1 elevated_after=1 waited_ms=0 settled_ms=0 root=/data/prospero-win
+REC seq=5 t=0.004477647 PW_WINE64 library status=ok listed_by=1 scan_errno=0 entries=1 games=1 root=/data/prospero-win
+REC seq=6 t=0.005877622 PW_WINE64 build_marker=GLDS10043-02.99-profile-parser-fix
+REC seq=7 t=0.005881900 PW_WINE64 title=GLDS10043 from=appinfo root=/data/prospero-win
+REC seq=8 t=0.005886164 PW_WINE64 args argc=3 mode=game profile=epic-port-lab cycle=0 refused=0
+REC seq=9 t=0.006074467 PW_WINE64 input status=ok keyboard_stick=0 stick_deadzone=25 stick_keys=0x57,0x53,0x41,0x44 keys_set=0 mouse=0 mode=1 set=0x3
+REC seq=10 t=0.006098475 PW_WINE64 mprotect_trust_cache=1 (default)
+REC seq=11 t=0.006102360 PW_WINE64 runtime thread_scheduling=0 shared_input=0
+REC seq=12 t=0.006106132 PW_WINE64 cpu=n/a backend=prefix prefix_cpu=-2
+REC seq=13 t=0.006109361 PW_WINE64 pe64 memory default PW_PS4_EXEC_MIGRATE_RANGE_MAX=262144
+REC seq=14 t=0.006112918 PW_WINE64 profile_features=environment,audio-volume,steam-library-path
+REC seq=15 t=0.006115313 PW_WINE64 profile_features=launcher-touchpad-switch
+REC seq=16 t=0.006121760 PW_WINE64 profile id=epic-port-lab prefix=/data/prospero-win/prefixes/epic-port-lab desktop=1920x1080 scaling=0 view=window show_fps=1 framegen=0 input=ok preset=- mode=xinput mouse=0 rumble=100 dll_overrides=d3d8,d3d9,d3d10core,d3d11,dxgi=n
+REC seq=17 t=0.006183330 PW_WINE64 cpus online=6
+REC seq=18 t=0.006807837 PW_WINE64 prefix temp folders=2 last=users/prospero/AppData/Local/Temp
+REC seq=19 t=0.007055316 PW_WINE64 netcfg status=0 config=192.168.100.212,255.255.255.0,192.168.100.1,62.210.38.117,0.0.0.0,1500
+REC seq=20 t=0.007058284 PW_WINE64 exec_chain=off chain=0
+REC seq=21 t=0.007062185 PW_WINE64 arguments words=9 line=-force-d3d11 -job-worker-count 1 -screen-fullscreen 0 -screen-width 1920 -screen-height 1080
+REC seq=22 t=0.025608771 PW_WINE64 ntdll=/app0/win/wine/lib/wine/x86_64-unix/ntdll.prx prefix=/data/prospero-win/prefixes/epic-port-lab exe=C:\Games\EpicPortLab\EpicPortLab.exe
+REC seq=23 t=0.025611636 PW_WINE64 fd_capture=skipped reason=dup2-onto-1-or-2-is-EPERM
+REC seq=24 t=0.060126675 PW_WINE64 load status=0 stage=6 module=0x83 segments=3 module_start=0 adopted=1 stats=1
+REC seq=25 t=0.060152889 PW_WINE64 output_sink=1
+REC seq=26 t=0.065063386 PW_WINE64 hid keyboard module=0x81 init=0 open=0x1860700 user=360473878
+REC seq=27 t=0.065070912 PW_WINE64 hid mouse module=0xffffffff init=0xffffffff open=0xffffffff merged=0 user=360473878
+REC seq=28 t=0.065106222 PW_WINE64 osk keyboard module=0x82 ready=1 user=360473878
+REC seq=29 t=0.068621768 PW_WINE64 display present_sink=1 frames=1 post_input=1 xinput=1 video=ok pad=ok hid=ok osk=ok
+REC seq=30 t=0.069307664 PW_WINE64 audio sink=1 port=536870919 volume=100 status=ok
+REC seq=31 t=0.069317766 PW_WINE64 cwd=C:\Games\EpicPortLab host=/data/prospero-win/prefixes/epic-port-lab/drive_c/Games/EpicPortLab status=0
+REC seq=32 t=0.192189083 PW_WINE64 environment status=0
+REC seq=33 t=0.208165623 PW_WINE64 relocatable eboot release status=0
+REC seq=34 t=0.211390175 PW_WINE64 run status=0
+REC seq=35 t=0.211406330 PW_WINE64 thread entered, calling __wine_main
+REC seq=36 t=0.211416401 WINE wine startup: init_paths
+REC seq=37 t=0.211446885 WINE wine startup: virtual_init
+REC seq=38 t=0.211459064 PW_WINE64 pad state=connected
+REC seq=39 t=0.211503543 PW_WINE64 stick n=1 setting=0 x=0x80 y=0x80 dead=25 held=0 events=0
+REC seq=40 t=0.227788131 PW_WINE64 gnm submit_done rc=0
+REC seq=41 t=0.227813490 PW_WINE64 stick n=2 setting=0 x=0x80 y=0x80 dead=25 held=0 events=0
+REC seq=42 t=0.244795719 PW_WINE64 stick n=3 setting=0 x=0x80 y=0x80 dead=25 held=0 events=0
+REC seq=43 t=0.261806935 PW_WINE64 stick n=4 setting=0 x=0x80 y=0x80 dead=25 held=0 events=0
+REC seq=44 t=0.274517649 WINE wine startup: init_environment
+REC seq=45 t=0.278828363 PW_WINE64 stick n=5 setting=0 x=0x80 y=0x80 dead=25 held=0 events=0
+REC seq=46 t=0.295825262 PW_WINE64 stick n=6 setting=0 x=0x80 y=0x80 dead=25 held=0 events=0
+REC seq=47 t=0.312824770 PW_WINE64 stick n=7 setting=0 x=0x80 y=0x80 dead=25 held=0 events=0
+REC seq=48 t=0.329828478 PW_WINE64 stick n=8 setting=0 x=0x80 y=0x80 dead=25 held=0 events=0
+REC seq=49 t=0.332695565 WINE wine startup: start_main_thread
+REC seq=50 t=0.332701592 WINE wine startup: virtual_alloc_first_teb
+REC seq=51 t=0.346829568 PW_WINE64 stick n=9 setting=0 x=0x80 y=0x80 dead=25 held=0 events=0
+REC seq=52 t=0.348609500 WINE err:virtual:virtual_alloc_first_teb PW_INITIAL_THREAD_STACK data=1000000000 teb=7ffd8000 pthread=880f4dbc0 rsp=7ee9c3dc0 stack=1000010000-1000110000
+REC seq=53 t=0.348616132 WINE wine startup: dbg_init
+REC seq=54 t=0.348629104 WINE wine startup: server_init_process
+REC seq=55 t=0.363879641 PW_WINE64 stick n=10 setting=0 x=0x80 y=0x80 dead=25 held=0 events=0
+REC seq=56 t=0.388808635 WINE wine-ps5: anonymous mappings in shared memory
+REC seq=57 t=0.564272646 WINE wine startup: server connected
+REC seq=58 t=0.698105808 WINE wine-ps5: image-view fd release: on
+REC seq=59 t=0.698125952 WINE wine-ps5: released image-view fd 40 (views 1)
+REC seq=60 t=0.698218140 WINE 0024:err:environ:get_initial_console PW_STD_HANDLES fd=0 mode=20666 tty=0: not given to Windows
+REC seq=61 t=0.698229593 WINE 0024:err:environ:get_initial_console PW_STD_HANDLES fd=1 mode=20666 tty=0: not given to Windows
+REC seq=62 t=0.698239578 WINE 0024:err:environ:get_initial_console PW_STD_HANDLES fd=2 mode=20666 tty=0: not given to Windows
+REC seq=63 t=0.929020951 WINE wine-ps5: released image-view fd 40 (views 1)
+REC seq=64 t=0.935324145 WINE 0024:err:seh:pw_native_resolve_kernel PW_NATIVE_RESOLVE module=libkernel.sprx segments=3 getppid=800000870 sysarch=800000f70 pid=4395 ppid=38 result=1 reason=0 syscall=80000087a
+REC seq=65 t=0.936637113 WINE 0024:trace:process:NtQueryInformationProcess (ffffffffffffffff,0x00000025,100021fa30,0x00000040,0)
+REC seq=66 t=0.936696487 WINE 0024:trace:loaddll:build_module Loaded L"C:\\Games\\EpicPortLab\\EpicPortLab.exe" at 0000000140000000: native
+REC seq=67 t=0.936710986 WINE 0024:trace:loaddll:build_ntdll_module Loaded L"C:\\windows\\system32\\ntdll.dll" at 00006FFFFFF30000: builtin
+REC seq=68 t=0.954027375 WINE wine-ps5: released image-view fd 42 (views 1)
+REC seq=69 t=1.009544071 WINE wine-ps5: released image-view fd 43 (views 1)
+REC seq=70 t=1.009666328 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\kernelbase.dll" at 00006FFFFFBE0000: builtin
+REC seq=71 t=1.009858451 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\kernel32.dll" at 00006FFFFFEB0000: builtin
+REC seq=72 t=1.180862818 PW_WINE64 alive tick=60 sink_calls=24 frames_put=0 shown=0 rejected=0 last=0x0 inputs=0 refused=0 vk_shown=0 vk_busy=0 cpu_ms=1219 audio=0 audible=0
+REC seq=73 t=1.334208228 WINE wine-ps5: released image-view fd 46 (views 1)
+REC seq=74 t=1.387645145 WINE wine-ps5: released image-view fd 47 (views 1)
+REC seq=75 t=1.480991365 WINE wine-ps5: released image-view fd 48 (views 1)
+REC seq=76 t=1.481132274 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\msvcrt.dll" at 00006FFFFC950000: builtin
+REC seq=77 t=1.536702866 WINE wine-ps5: released image-view fd 48 (views 1)
+REC seq=78 t=1.621116092 WINE wine-ps5: released image-view fd 49 (views 1)
+REC seq=79 t=1.621260441 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\ucrtbase.dll" at 00006FFFFC820000: builtin
+REC seq=80 t=1.621330462 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\sechost.dll" at 00006FFFFC910000: builtin
+REC seq=81 t=1.621408202 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\advapi32.dll" at 00006FFFFCA10000: builtin
+REC seq=82 t=1.684860139 WINE wine-ps5: released image-view fd 47 (views 1)
+REC seq=83 t=1.747925127 WINE wine-ps5: released image-view fd 48 (views 1)
+REC seq=84 t=1.747990754 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\win32u.dll" at 00006FFFFC730000: builtin
+REC seq=85 t=1.748073645 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\gdi32.dll" at 00006FFFFC780000: builtin
+REC seq=86 t=1.748307374 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\USER32.dll" at 00006FFFFCA70000: builtin
+REC seq=87 t=1.801593315 WINE wine-ps5: released image-view fd 46 (views 1)
+REC seq=88 t=1.801701640 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\VERSION.dll" at 00006FFFFC710000: builtin
+REC seq=89 t=1.873107609 WINE wine-ps5: released image-view fd 46 (views 1)
+REC seq=90 t=1.930919666 WINE wine-ps5: released image-view fd 47 (views 1)
+REC seq=91 t=2.004719336 WINE wine-ps5: released image-view fd 48 (views 1)
+REC seq=92 t=2.052388345 WINE wine-ps5: released image-view fd 49 (views 1)
+REC seq=93 t=2.052525483 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\cryptbase.dll" at 00006FFFFC510000: builtin
+REC seq=94 t=2.052667036 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\rpcrt4.dll" at 00006FFFFC530000: builtin
+REC seq=95 t=2.052800950 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\combase.dll" at 00006FFFFC5D0000: builtin
+REC seq=96 t=2.101080491 WINE wine-ps5: released image-view fd 47 (views 1)
+REC seq=97 t=2.101146354 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\coml2.dll" at 00006FFFFC4E0000: builtin
+REC seq=98 t=2.101378417 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\ole32.dll" at 00006FFFFC640000: builtin
+REC seq=99 t=2.127808607 PW_WINE64 alive tick=120 sink_calls=50 frames_put=0 shown=0 rejected=0 last=0x0 inputs=0 refused=0 vk_shown=0 vk_busy=0 cpu_ms=1416 audio=0 audible=0
+REC seq=100 t=2.127852596 PW_WINE64 stick n=11 setting=0 x=0x80 y=0x80 dead=25 held=0 events=0
+REC seq=101 t=2.158007071 WINE wine-ps5: released image-view fd 46 (views 1)
+REC seq=102 t=2.208288699 WINE wine-ps5: released image-view fd 47 (views 1)
+REC seq=103 t=2.208421710 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\shcore.dll" at 00006FFFFC440000: builtin
+REC seq=104 t=2.208538862 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\SHLWAPI.dll" at 00006FFFFC470000: builtin
+REC seq=105 t=2.273068722 WINE wine-ps5: released image-view fd 46 (views 1)
+REC seq=106 t=2.289283655 WINE wine-ps5: released image-view fd 47 (views 1)
+REC seq=107 t=2.289447656 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\cfgmgr32.dll" at 00006FFFFC370000: builtin
+REC seq=108 t=2.289640053 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\SETUPAPI.dll" at 00006FFFFC3B0000: builtin
+REC seq=109 t=2.424426091 WINE wine-ps5: released image-view fd 46 (views 1)
+REC seq=110 t=2.424736627 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\SHELL32.dll" at 00006FFFFBA10000: builtin
+REC seq=111 t=3.075858023 PW_WINE64 alive tick=180 sink_calls=60 frames_put=0 shown=0 rejected=0 last=0x0 inputs=0 refused=0 vk_shown=0 vk_busy=0 cpu_ms=1573 audio=0 audible=0
+REC seq=112 t=3.305843115 WINE wine-ps5: released image-view fd 46 (views 1)
+REC seq=113 t=3.306063915 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\OPENGL32.dll" at 000000007BE80000: builtin
+REC seq=114 t=3.377507153 WINE wine-ps5: released image-view fd 46 (views 1)
+REC seq=115 t=3.391233653 WINE wine-ps5: released image-view fd 47 (views 1)
+REC seq=116 t=3.391337304 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\msacm32.dll" at 00006FFFFB8F0000: builtin
+REC seq=117 t=3.391500812 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\WINMM.dll" at 00006FFFFB930000: builtin
+REC seq=118 t=3.423475614 WINE wine-ps5: released image-view fd 46 (views 1)
+REC seq=119 t=3.423794030 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\OLEAUT32.dll" at 00006FFFFB800000: builtin
+REC seq=120 t=3.476510949 WINE wine-ps5: released image-view fd 46 (views 1)
+REC seq=121 t=3.476795876 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\IMM32.dll" at 00006FFFFB7D0000: builtin
+REC seq=122 t=3.531279617 WINE wine-ps5: released image-view fd 46 (views 1)
+REC seq=123 t=3.580899095 WINE wine-ps5: released image-view fd 47 (views 1)
+REC seq=124 t=3.581043822 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\dnsapi.dll" at 00006FFFFB750000: builtin
+REC seq=125 t=3.638081903 WINE wine-ps5: released image-view fd 47 (views 1)
+REC seq=126 t=3.638175095 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\nsi.dll" at 00006FFFFB730000: builtin
+REC seq=127 t=3.682861942 WINE wine-ps5: released image-view fd 47 (views 1)
+REC seq=128 t=3.683011518 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\ws2_32.dll" at 00006FFFFB6F0000: builtin
+REC seq=129 t=3.683084937 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\IPHLPAPI.DLL" at 00006FFFFB780000: builtin
+REC seq=130 t=3.742212095 WINE wine-ps5: released image-view fd 46 (views 1)
+REC seq=131 t=3.791632580 WINE wine-ps5: released image-view fd 47 (views 1)
+REC seq=132 t=3.791773888 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\jsproxy.dll" at 00006FFFFB660000: builtin
+REC seq=133 t=3.791910850 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\WINHTTP.dll" at 00006FFFFB690000: builtin
+REC seq=134 t=3.861559209 WINE wine-ps5: released image-view fd 46 (views 1)
+REC seq=135 t=3.861727621 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\bcrypt.dll" at 00006FFFFB5E0000: builtin
+REC seq=136 t=3.908839726 WINE wine-ps5: released image-view fd 46 (views 1)
+REC seq=137 t=3.908905387 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\HID.DLL" at 00006FFFFB5B0000: builtin
+REC seq=138 t=4.003434229 WINE wine-ps5: released image-view fd 46 (views 1)
+REC seq=139 t=4.021815704 PW_WINE64 alive tick=240 sink_calls=87 frames_put=0 shown=0 rejected=0 last=0x0 inputs=0 refused=0 vk_shown=0 vk_busy=0 cpu_ms=2549 audio=0 audible=0
+REC seq=140 t=4.021892255 PW_WINE64 stick n=12 setting=0 x=0x80 y=0x80 dead=25 held=0 events=0
+REC seq=141 t=4.055174193 WINE wine-ps5: released image-view fd 47 (views 1)
+REC seq=142 t=4.055282035 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\ncrypt.dll" at 00006FFFFB490000: builtin
+REC seq=143 t=4.055412468 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\CRYPT32.dll" at 00006FFFFB4C0000: builtin
+REC seq=144 t=4.112800267 WINE wine-ps5: released image-view fd 46 (views 1)
+REC seq=145 t=4.112912855 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\dwmapi.dll" at 00006FFFFB470000: builtin
+REC seq=146 t=4.112983632 WINE 0024:trace:loaddll:build_module Loaded L"C:\\Games\\EpicPortLab\\UnityPlayer.dll" at 00006FFFFCC50000: native
+REC seq=147 t=4.113017089 WINE wine-ps5: released image-view fd 44 (views 1)
+REC seq=148 t=4.113164632 WINE 0024:trace:process:NtQueryInformationProcess (ffffffffffffffff,0x0000001a,100021f5b8,0x00000008,0)
+REC seq=149 t=4.161647012 WINE 0024:trace:process:GetEnvironmentVariableW (L"WINEUNIXCP" 000000100021F350 85)
+REC seq=150 t=4.202550668 WINE 0024:trace:process:ExpandEnvironmentStringsW (L"@tzres.dll,-64976" 0000000000000000 0)
+REC seq=151 t=4.202558987 WINE 0024:trace:process:ExpandEnvironmentStringsW (L"@tzres.dll,-64976" 000000100024C240 18)
+REC seq=152 t=4.235219110 WINE wine-ps5: released image-view fd 48 (views 1)
+REC seq=153 t=4.235496199 WINE 0024:trace:process:ExpandEnvironmentStringsW (L"@tzres.dll,-64977" 0000000000000000 0)
+REC seq=154 t=4.235504564 WINE 0024:trace:process:ExpandEnvironmentStringsW (L"@tzres.dll,-64977" 000000100024C270 18)
+REC seq=155 t=4.237541393 WINE wine-ps5: released image-view fd 48 (views 1)
+REC seq=156 t=4.238043498 WINE 0024:trace:process:GetEnvironmentVariableW (L"WINE_PS5_NTDLL_DIR" 0000000000000000 0)
+REC seq=157 t=4.489324302 WINE 0024:trace:process:GetEnvironmentVariableW (L"oanocache" 0000000000000000 0)
+REC seq=158 t=4.503958173 WINE 0024:err:dnsapi:DllMain No libresolv support, expect problems
+REC seq=159 t=4.565537167 WINE 0024:trace:process:NtQueryInformationProcess (ffffffffffffffff,0x50575101,100021f550,0x00000030,0)
+REC seq=160 t=4.565620499 WINE 0024:trace:process:NtQueryInformationProcess (ffffffffffffffff,0x00000024,100021f52c,0x00000004,0)
+REC seq=161 t=4.565685870 WINE 0024:fixme:thread:get_thread_times not implemented on this platform
+REC seq=162 t=4.569366560 WINE 0024:trace:process:NtQueryInformationProcess (ffffffffffffffff,0x00000007,100021f9e0,0x00000008,0)
+REC seq=163 t=4.620388639 WINE 0024:trace:process:InitializeProcThreadAttributeList (0000000000000000 1 0 000000100020FBE0)
+REC seq=164 t=4.620405843 WINE 0024:trace:process:InitializeProcThreadAttributeList (0000001010000480 1 0 000000100020FBE0)
+REC seq=165 t=4.620413739 WINE 0024:trace:process:UpdateProcThreadAttribute (0000001010000480 0 00020002 000000100020FBE8 8 0000000000000000 0000000000000000)
+REC seq=166 t=4.620422400 WINE 0024:trace:process:CreateProcessInternalW app (null) cmdline L"\"C:\\Games\\EpicPortLab\\UnityCrashHandler64.exe\" --attach 32 69269065728"
+REC seq=167 t=4.620447321 WINE 0024:trace:process:find_exe_file looking for L"C:\\Games\\EpicPortLab\\UnityCrashHandler64.exe" in L"C:\\Games\\EpicPortLab;.;C:\\windows\\system32;C:\\windows\\system;C:\\windows;C:\\windows\\system32;C:\\windows;C:\\windows\\system32\\wbem;C:\\windows\\system32\\WindowsPowershell\\v1.0"
+REC seq=168 t=4.623056772 WINE 0024:trace:process:CreateProcessInternalW PROC_THREAD_ATTRIBUTE_HANDLE_LIST handle count 1.
+REC seq=169 t=4.623291835 WINE 0024:trace:process:NtCreateUserProcess process creation is not supported on PS5
+REC seq=170 t=4.623311640 WINE 0024:trace:process:NtQueryInformationProcess (ffffffffffffffff,0x0000000c,100020fbcc,0x00000004,0)
+REC seq=171 t=4.971802515 PW_WINE64 alive tick=300 sink_calls=117 frames_put=0 shown=0 rejected=0 last=0x0 inputs=0 refused=0 vk_shown=0 vk_busy=0 cpu_ms=3018 audio=0 audible=0
+REC seq=172 t=4.971810448 PW_WINE64 mmap=116 munmap=6 mprotect=859 skipped=629 faults=2 images=41
+REC seq=173 t=4.971817942 PW_WINE64 fault_top rank=1 count=1 page=0x1000210000 pc=0x6ffffff41119 kind=1 vprot=0x23 host_vprot=0x3 result=1
+REC seq=174 t=4.971823046 PW_WINE64 fault_top rank=2 count=1 page=0x100020f000 pc=0x6ffffef51a38 kind=1 vprot=0x23 host_vprot=0x33 result=1
+REC seq=175 t=5.018241505 PW_WINE64 memory flexible_free=355328K dmem=77696K dmem_peak=77968K runs=237 dmem_failures=0 heap=21408K heap_peak=21408K dmem_low=608K dmem_low_peak=1472K heap_dmem=0K heap_spill=0K
+REC seq=176 t=5.523988029 WINE 0024:err:wgl:internal_context_create Failed to create internal thread context
+REC seq=177 t=5.590983269 WINE wine-ps5: released image-view fd 50 (views 1)
+REC seq=178 t=5.591219069 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\uxtheme.dll" at 00006FFFFB420000: builtin
+REC seq=179 t=5.611042454 WINE 0024:fixme:win:create_window_handle DPI context 0x22 not implemented
+REC seq=180 t=5.722840159 PW_WINE64 pad state=system
+REC seq=181 t=5.905591981 WINE wine-ps5: released image-view fd 88 (views 1)
+REC seq=182 t=5.944224420 WINE wine-ps5: released image-view fd 89 (views 1)
+REC seq=183 t=5.944307936 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\vcruntime140.dll" at 00006FFFFB300000: builtin
+REC seq=184 t=5.944398493 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\MSVCP140.dll" at 00006FFFFB320000: builtin
+REC seq=185 t=5.944608601 WINE 0024:trace:loaddll:build_module Loaded L"C:\\Games\\EpicPortLab\\WinPixEventRuntime.dll" at 00006FFFFB400000: native
+REC seq=186 t=5.944659574 WINE wine-ps5: released image-view fd 86 (views 1)
+REC seq=187 t=5.959324430 WINE wine-ps5: released image-view fd 87 (views 1)
+REC seq=188 t=5.959447827 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\concrt140.dll" at 00006FFFFB2C0000: builtin
+REC seq=189 t=5.963816990 PW_WINE64 alive tick=360 sink_calls=129 frames_put=0 shown=0 rejected=0 last=0x0 inputs=0 refused=0 vk_shown=0 vk_busy=0 cpu_ms=3624 audio=0 audible=0
+REC seq=190 t=5.963891812 PW_WINE64 stick n=13 setting=0 x=0x80 y=0x80 dead=25 held=0 events=0
+REC seq=191 t=5.982760111 WINE 0024:trace:process:GetEnvironmentVariableW (L"WINEUSERNAME" 000000100020E830 260)
+REC seq=192 t=5.988567452 WINE 0024:trace:process:GetEnvironmentVariableW (L"TMP" 000000100020F630 260)
+REC seq=193 t=6.089278098 WINE 0024:trace:loaddll:build_module Loaded L"C:\\Games\\EpicPortLab\\MonoBleedingEdge\\EmbedRuntime\\mono-2.0-bdwgc.dll" at 00006FFFFA890000: native
+REC seq=194 t=6.089341505 WINE wine-ps5: released image-view fd 87 (views 1)
+REC seq=195 t=6.090932657 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_CFG_DIR" 0000001000825C00 1024)
+REC seq=196 t=6.090950741 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_DEBUG" 0000001000825C00 1024)
+REC seq=197 t=6.090977320 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_VERBOSE_HWCAP" 0000001000825C00 1024)
+REC seq=198 t=6.090989210 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_CONSERVATIVE_HWCAP" 0000001000825C00 1024)
+REC seq=199 t=6.091005926 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_VERBOSE_HWCAP" 0000001000825C00 1024)
+REC seq=200 t=6.091017349 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_CONSERVATIVE_HWCAP" 0000001000825C00 1024)
+REC seq=201 t=6.091031508 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_VERBOSE_HWCAP" 0000001000825C00 1024)
+REC seq=202 t=6.091042548 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_CONSERVATIVE_HWCAP" 0000001000825C00 1024)
+REC seq=203 t=6.091054095 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_VERBOSE_HWCAP" 0000001000825C00 1024)
+REC seq=204 t=6.091064717 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_CONSERVATIVE_HWCAP" 0000001000825C00 1024)
+REC seq=205 t=6.092942783 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_VERBOSE_HWCAP" 0000001000825C00 1024)
+REC seq=206 t=6.092955778 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_CONSERVATIVE_HWCAP" 0000001000825C00 1024)
+REC seq=207 t=6.092976643 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_EXTERNAL_ENCODINGS" 0000001000825C00 1024)
+REC seq=208 t=6.092990628 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_EXTERNAL_ENCODINGS" 0000001000825C00 1024)
+REC seq=209 t=6.093002487 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_EXTERNAL_ENCODINGS" 0000001000825C00 1024)
+REC seq=210 t=6.093014416 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_EXTERNAL_ENCODINGS" 0000001000825C00 1024)
+REC seq=211 t=6.093027128 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_EXTERNAL_ENCODINGS" 00000010008261F0 1024)
+REC seq=212 t=6.093038920 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_EXTERNAL_ENCODINGS" 00000010008261F0 1024)
+REC seq=213 t=6.093050407 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_EXTERNAL_ENCODINGS" 00000010008261F0 1024)
+REC seq=214 t=6.093061919 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_EXTERNAL_ENCODINGS" 00000010008261F0 1024)
+REC seq=215 t=6.093073284 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_EXTERNAL_ENCODINGS" 00000010008261F0 1024)
+REC seq=216 t=6.093084775 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_EXTERNAL_ENCODINGS" 00000010008261F0 1024)
+REC seq=217 t=6.093107517 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_SDB_ENV_OPTIONS" 0000001000826410 1024)
+REC seq=218 t=6.093130630 WINE 0024:trace:process:GetEnvironmentVariableW (L"DUMP_CROSS_OFFSETS" 0000001000826410 1024)
+REC seq=219 t=6.093186537 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_DEBUG" 00000010008281C0 1024)
+REC seq=220 t=6.093202722 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_VERBOSE_HWCAP" 00000010008281C0 1024)
+REC seq=221 t=6.093213367 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_CONSERVATIVE_HWCAP" 00000010008281C0 1024)
+REC seq=222 t=6.093706079 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_LLDB" 0000001000829FD0 1024)
+REC seq=223 t=6.093719819 WINE 0024:trace:process:GetEnvironmentVariableW (L"UNITY_MIXED_CALLSTACK" 000000100082A7B0 1024)
+REC seq=224 t=6.093880597 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_LASTAOT" 000000100082E100 1024)
+REC seq=225 t=6.093903342 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_GC_DEBUG" 0000001000831E60 1024)
+REC seq=226 t=6.093914564 WINE 0024:trace:process:GetEnvironmentVariableW (L"GC_DONT_GC" 0000001000831E60 1024)
+REC seq=227 t=6.094954612 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_GC_PARAMS" 0000001000831E60 1024)
+REC seq=228 t=6.095386934 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_THREADS_SUSPEND" 0000001000831E60 1024)
+REC seq=229 t=6.095398876 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_ENABLE_COOP" 0000001000831E60 1024)
+REC seq=230 t=6.095409505 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_ENABLE_COOP_SUSPEND" 0000001000831E60 1024)
+REC seq=231 t=6.095420029 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_ENABLE_HYBRID_SUSPEND" 0000001000831E60 1024)
+REC seq=232 t=6.095435505 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_SLEEP_ABORT_LIMIT" 0000001000831E60 1024)
+REC seq=233 t=6.096431302 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_PROFILE" 00000010008338C0 1024)
+REC seq=234 t=6.096469434 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_DEBUG_ASSEMBLY_UNLOAD" 0000001000834EC0 1024)
+REC seq=235 t=6.096481544 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_GAC_PREFIX" 0000001000834EC0 1024)
+REC seq=236 t=6.096682465 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_LOG_MASK" 000000100083E640 1024)
+REC seq=237 t=6.096693384 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_LOG_LEVEL" 000000100083E640 1024)
+REC seq=238 t=6.096703657 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_LOG_HEADER" 000000100083E640 1024)
+REC seq=239 t=6.096713842 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_LOG_DEST" 000000100083E640 1024)
+REC seq=240 t=6.105460907 WINE 0024:trace:process:GetEnvironmentVariableW (L"WINEUSERNAME" 000000100020E750 260)
+REC seq=241 t=6.108210322 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_COM" 000000100087ADE0 1024)
+REC seq=242 t=6.108440542 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_DISABLE_WCF_HACK" 000000100087F620 1024)
+REC seq=243 t=6.113817137 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_VERBOSE_METHOD" 00000010008AF530 1024)
+REC seq=244 t=6.161210998 WINE 0024:trace:process:GetEnvironmentVariableW (L"MONO_CONFIG" 000000116269FD50 1024)
+REC seq=245 t=6.161228737 WINE 0044:trace:process:GetEnvironmentVariableW (L"MONO_DEBUGGER_LOG_AFTER_COMMAND" 00000011626A0560 1024)
+REC seq=246 t=6.436100760 WINE wine: memory 4608 MiB, 3296 MiB free, page file the same (sysctl 0 MiB, 0 MiB free)
+REC seq=247 t=6.436110370 WINE 0024:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_PERFORMANCE_INFORMATION
+REC seq=248 t=6.436120585 WINE 0024:trace:process:NtQueryInformationProcess (ffffffffffffffff,0x00000003,100020f850,0x00000060,0)
+REC seq=249 t=6.471882609 WINE 0024:fixme:win:create_window_handle DPI context 0x22 not implemented
+REC seq=250 t=6.628922902 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\dxgi.dll" at 00006FFFFA160000: native
+REC seq=251 t=6.629014788 WINE wine-ps5: released image-view fd 215 (views 1)
+REC seq=252 t=6.629238695 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\d3d11.dll" at 00006FFFFA440000: native
+REC seq=253 t=6.629290294 WINE wine-ps5: released image-view fd 214 (views 1)
+REC seq=254 t=6.630589248 WINE 0024:trace:process:GetEnvironmentVariableW (L"DXVK_NO_VR" 000000116269B9D0 260)
+REC seq=255 t=6.630619005 WINE 0024:trace:process:GetEnvironmentVariableW (L"DXVK_LOG_LEVEL" 000000116269B9D0 260)
+REC seq=256 t=6.632025632 WINE 0024:trace:process:GetEnvironmentVariableW (L"DXVK_NO_VR" 000000116269B9D0 260)
+REC seq=257 t=6.632059964 WINE 0024:trace:process:GetEnvironmentVariableW (L"DXVK_LOG_LEVEL" 000000116269B9D0 260)
+REC seq=258 t=6.632341318 WINE 0024:trace:process:GetEnvironmentVariableW (L"DXVK_LOG_PATH" 000000116269B9D0 260)
+REC seq=259 t=6.632365262 WINE warn:  CreateDXGIFactory2: Ignoring flags
+REC seq=260 t=6.632391992 WINE info:  Game: EpicPortLab.exe
+REC seq=261 t=6.632400617 WINE info:  DXVK: v2.6.2
+REC seq=262 t=6.632409912 WINE info:  Build: x86_64 gcc 15.1.0
+REC seq=263 t=6.632419060 WINE 0024:trace:process:GetEnvironmentVariableW (L"DXVK_WSI_DRIVER" 000000116269B9D0 260)
+REC seq=264 t=6.632431666 WINE 0024:trace:process:GetEnvironmentVariableW (L"DXVK_CONFIG_FILE" 000000116269B9D0 260)
+REC seq=265 t=6.632442375 WINE 0024:trace:process:GetEnvironmentVariableW (L"DXVK_CONFIG" 000000116269B9D0 260)
+REC seq=266 t=6.633017182 WINE 0024:trace:process:GetEnvironmentVariableW (L"SteamDeck" 000000116269B9D0 260)
+REC seq=267 t=6.721711486 WINE wine-ps5: released image-view fd 215 (views 1)
+REC seq=268 t=6.721895277 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\winevulkan.dll" at 00006FFFFA0B0000: builtin
+REC seq=269 t=6.722008621 WINE info:  Vulkan: Found vkGetInstanceProcAddr in winevulkan.dll @ 0x6ffffa11e4d0
+REC seq=270 t=6.722022613 WINE info:  Built-in extension providers:
+REC seq=271 t=6.722032003 WINE info:    Platform WSI
+REC seq=272 t=6.722039737 WINE info:    OpenVR
+REC seq=273 t=6.722047176 WINE info:    OpenXR
+REC seq=274 t=6.722114423 WINE info:  OpenVR: could not open registry key, status 2
+REC seq=275 t=6.725684497 WINE info:  OpenVR: Failed to locate module
+REC seq=276 t=6.728963837 WINE 0024:trace:process:GetEnvironmentVariableW (L"DXVK_DEBUG" 00000010008ADAB0 260)
+REC seq=277 t=6.798834009 WINE info:  Enabled instance extensions:
+REC seq=278 t=6.798849285 WINE info:    VK_EXT_surface_maintenance1
+REC seq=279 t=6.798858653 WINE info:    VK_KHR_get_surface_capabilities2
+REC seq=280 t=6.798867227 WINE info:    VK_KHR_surface
+REC seq=281 t=6.798875521 WINE info:    VK_KHR_win32_surface
+REC seq=282 t=6.854189022 WINE 0024:trace:process:GetEnvironmentVariableW (L"DXVK_FILTER_DEVICE_NAME" 00000010008ADAB0 260)
+REC seq=283 t=6.854207614 WINE 0024:trace:process:GetEnvironmentVariableW (L"DXVK_FILTER_DEVICE_UUID" 00000010008ADAB0 260)
+REC seq=284 t=6.855863000 WINE 0024:trace:process:GetEnvironmentVariableW (L"DXVK_ENABLE_NVAPI" 00000010008ADAB0 260)
+REC seq=285 t=6.855886563 WINE 0024:trace:process:GetEnvironmentVariableW (L"DXVK_HDR" 00000010008ADAB0 260)
+REC seq=286 t=6.855926657 WINE info:  PS5:
+REC seq=287 t=6.855932822 WINE info:    Driver : radv 26.2.99
+REC seq=288 t=6.855942994 WINE info:    Memory Heap[0]: 
+REC seq=289 t=6.855953066 WINE info:      Size: 671 MiB
+REC seq=290 t=6.855961001 WINE info:      Flags: 0x0
+REC seq=291 t=6.855970449 WINE info:      Memory Type[2]: Property Flags = 0x6
+REC seq=292 t=6.855979761 WINE info:      Memory Type[5]: Property Flags = 0xe
+REC seq=293 t=6.855988755 WINE info:      Memory Type[6]: Property Flags = 0xe
+REC seq=294 t=6.855997250 WINE info:    Memory Heap[1]: 
+REC seq=295 t=6.856006087 WINE info:      Size: 1344 MiB
+REC seq=296 t=6.856013243 WINE info:      Flags: 0x1
+REC seq=297 t=6.856021956 WINE info:      Memory Type[0]: Property Flags = 0x1
+REC seq=298 t=6.856030621 WINE info:      Memory Type[1]: Property Flags = 0x1
+REC seq=299 t=6.856039041 WINE info:      Memory Type[3]: Property Flags = 0x7
+REC seq=300 t=6.856047465 WINE info:      Memory Type[4]: Property Flags = 0x7
+REC seq=301 t=6.856166994 WINE 0024:trace:process:GetEnvironmentVariableW (L"DXVK_SHADER_DUMP_PATH" 00000010008ADAB0 260)
+REC seq=302 t=6.856293692 WINE 0024:trace:process:GetEnvironmentVariableW (L"DXVK_LOG_PATH" 00000010008ADAB0 260)
+REC seq=303 t=6.856308838 WINE info:  D3D11InternalCreateDevice: Maximum supported feature level: D3D_FEATURE_LEVEL_11_1
+REC seq=304 t=6.856321421 WINE info:  D3D11InternalCreateDevice: Using feature level D3D_FEATURE_LEVEL_11_1
+REC seq=305 t=6.856398509 WINE info:  Device properties:
+REC seq=306 t=6.856404229 WINE info:    Device : PS5
+REC seq=307 t=6.856409720 WINE info:    Driver : radv 26.2.99
+REC seq=308 t=6.856416618 WINE info:  Enabled device extensions:
+REC seq=309 t=6.856425638 WINE info:    VK_AMD_memory_overallocation_behavior
+REC seq=310 t=6.856433951 WINE info:    VK_AMD_shader_fragment_mask
+REC seq=311 t=6.856442392 WINE info:    VK_EXT_attachment_feedback_loop_layout
+REC seq=312 t=6.856450542 WINE info:    VK_EXT_custom_border_color
+REC seq=313 t=6.856458822 WINE info:    VK_EXT_depth_bias_control
+REC seq=314 t=6.856466873 WINE info:    VK_EXT_depth_clip_enable
+REC seq=315 t=6.856474863 WINE info:    VK_EXT_extended_dynamic_state3
+REC seq=316 t=6.856482942 WINE info:    VK_EXT_graphics_pipeline_library
+REC seq=317 t=6.856490934 WINE info:    VK_EXT_hdr_metadata
+REC seq=318 t=6.856498987 WINE info:    VK_EXT_line_rasterization
+REC seq=319 t=6.856507065 WINE info:    VK_EXT_memory_priority
+REC seq=320 t=6.856514904 WINE info:    VK_EXT_multi_draw
+REC seq=321 t=6.856522972 WINE info:    VK_EXT_non_seamless_cube_map
+REC seq=322 t=6.856530971 WINE info:    VK_EXT_robustness2
+REC seq=323 t=6.856539234 WINE info:    VK_EXT_shader_module_identifier
+REC seq=324 t=6.856547178 WINE info:    VK_EXT_shader_stencil_export
+REC seq=325 t=6.856555171 WINE info:    VK_EXT_swapchain_maintenance1
+REC seq=326 t=6.856563035 WINE info:    VK_EXT_transform_feedback
+REC seq=327 t=6.856571027 WINE info:    VK_EXT_vertex_attribute_divisor
+REC seq=328 t=6.856578987 WINE info:    VK_KHR_external_memory_win32
+REC seq=329 t=6.856586844 WINE info:    VK_KHR_external_semaphore_win32
+REC seq=330 t=6.856594639 WINE info:    VK_KHR_load_store_op_none
+REC seq=331 t=6.856602610 WINE info:    VK_KHR_maintenance5
+REC seq=332 t=6.856610373 WINE info:    VK_KHR_maintenance7
+REC seq=333 t=6.856618253 WINE info:    VK_KHR_pipeline_library
+REC seq=334 t=6.856625979 WINE info:    VK_KHR_present_id
+REC seq=335 t=6.856633685 WINE info:    VK_KHR_swapchain
+REC seq=336 t=6.856641624 WINE info:    VK_KHR_swapchain_mutable_format
+REC seq=337 t=6.856649482 WINE info:    VK_KHR_win32_keyed_mutex
+REC seq=338 t=6.856690030 WINE info:  Device features:
+REC seq=339 t=6.856696249 WINE info:    robustBufferAccess                     : 1
+REC seq=340 t=6.856702066 WINE info:    fullDrawIndexUint32                    : 1
+REC seq=341 t=6.856707797 WINE info:    imageCubeArray                         : 1
+REC seq=342 t=6.856713489 WINE info:    independentBlend                       : 1
+REC seq=343 t=6.856719013 WINE info:    geometryShader                         : 1
+REC seq=344 t=6.856724512 WINE info:    tessellationShader                     : 1
+REC seq=345 t=6.856730003 WINE info:    sampleRateShading                      : 1
+REC seq=346 t=6.856735421 WINE info:    dualSrcBlend                           : 1
+REC seq=347 t=6.856740726 WINE info:    logicOp                                : 1
+REC seq=348 t=6.856749783 WINE info:    multiDrawIndirect                      : 1
+REC seq=349 t=6.856755835 WINE info:    drawIndirectFirstInstance              : 1
+REC seq=350 t=6.856761177 WINE info:    depthClamp                             : 1
+REC seq=351 t=6.856766563 WINE info:    depthBiasClamp                         : 1
+REC seq=352 t=6.856771855 WINE info:    fillModeNonSolid                       : 1
+REC seq=353 t=6.856777217 WINE info:    depthBounds                            : 1
+REC seq=354 t=6.856782537 WINE info:    wideLines                              : 1
+REC seq=355 t=6.856787831 WINE info:    multiViewport                          : 1
+REC seq=356 t=6.856793187 WINE info:    samplerAnisotropy                      : 1
+REC seq=357 t=6.856798541 WINE info:    textureCompressionBC                   : 1
+REC seq=358 t=6.856803879 WINE info:    occlusionQueryPrecise                  : 1
+REC seq=359 t=6.856809188 WINE info:    pipelineStatisticsQuery                : 1
+REC seq=360 t=6.856814509 WINE info:    vertexPipelineStoresAndAtomics         : 1
+REC seq=361 t=6.856819834 WINE info:    fragmentStoresAndAtomics               : 1
+REC seq=362 t=6.856825152 WINE info:    shaderImageGatherExtended              : 1
+REC seq=363 t=6.856830459 WINE info:    shaderClipDistance                     : 1
+REC seq=364 t=6.856835744 WINE info:    shaderCullDistance                     : 1
+REC seq=365 t=6.856841046 WINE info:    shaderFloat64                          : 1
+REC seq=366 t=6.856846320 WINE info:    shaderInt64                            : 1
+REC seq=367 t=6.856851596 WINE info:    variableMultisampleRate                : 1
+REC seq=368 t=6.856856873 WINE info:    shaderResourceResidency                : 0
+REC seq=369 t=6.856862173 WINE info:    shaderResourceMinLod                   : 0
+REC seq=370 t=6.856867440 WINE info:    sparseBinding                          : 0
+REC seq=371 t=6.856872708 WINE info:    sparseResidencyBuffer                  : 0
+REC seq=372 t=6.856877981 WINE info:    sparseResidencyImage2D                 : 0
+REC seq=373 t=6.856883259 WINE info:    sparseResidencyImage3D                 : 0
+REC seq=374 t=6.856888518 WINE info:    sparseResidency2Samples                : 0
+REC seq=375 t=6.856893780 WINE info:    sparseResidency4Samples                : 0
+REC seq=376 t=6.856899056 WINE info:    sparseResidency8Samples                : 0
+REC seq=377 t=6.856904323 WINE info:    sparseResidency16Samples               : 0
+REC seq=378 t=6.856909596 WINE info:    sparseResidencyAliased                 : 0
+REC seq=379 t=6.856914868 WINE info:  Vulkan 1.1
+REC seq=380 t=6.856920205 WINE info:    shaderDrawParameters                   : 1
+REC seq=381 t=6.856925350 WINE info:  Vulkan 1.2
+REC seq=382 t=6.856930688 WINE info:    samplerMirrorClampToEdge               : 1
+REC seq=383 t=6.856935953 WINE info:    drawIndirectCount                      : 1
+REC seq=384 t=6.856941224 WINE info:    samplerFilterMinmax                    : 1
+REC seq=385 t=6.856946455 WINE info:    hostQueryReset                         : 1
+REC seq=386 t=6.856951709 WINE info:    timelineSemaphore                      : 1
+REC seq=387 t=6.856956968 WINE info:    bufferDeviceAddress                    : 0
+REC seq=388 t=6.856962237 WINE info:    shaderOutputViewportIndex              : 1
+REC seq=389 t=6.856967470 WINE info:    shaderOutputLayer                      : 1
+REC seq=390 t=6.856972731 WINE info:    vulkanMemoryModel                      : 1
+REC seq=391 t=6.856977784 WINE info:  Vulkan 1.3
+REC seq=392 t=6.856983059 WINE info:    robustImageAccess                      : 0
+REC seq=393 t=6.856988292 WINE info:    pipelineCreationCacheControl           : 1
+REC seq=394 t=6.856993553 WINE info:    shaderDemoteToHelperInvocation         : 1
+REC seq=395 t=6.856998782 WINE info:    shaderZeroInitializeWorkgroupMemory    : 0
+REC seq=396 t=6.857004039 WINE info:    synchronization2                       : 1
+REC seq=397 t=6.857009302 WINE info:    dynamicRendering                       : 1
+REC seq=398 t=6.857014612 WINE info:  VK_AMD_shader_fragment_mask
+REC seq=399 t=6.857019990 WINE info:    extension supported                    : 1
+REC seq=400 t=6.857025493 WINE info:  VK_EXT_attachment_feedback_loop_layout
+REC seq=401 t=6.857030881 WINE info:    attachmentFeedbackLoopLayout           : 0
+REC seq=402 t=6.857036264 WINE info:  VK_EXT_conservative_rasterization
+REC seq=403 t=6.857041632 WINE info:    extension supported                    : 0
+REC seq=404 t=6.857046857 WINE info:  VK_EXT_custom_border_color
+REC seq=405 t=6.857052187 WINE info:    customBorderColors                     : 1
+REC seq=406 t=6.857057440 WINE info:    customBorderColorWithoutFormat         : 1
+REC seq=407 t=6.857062652 WINE info:  VK_EXT_depth_clip_enable
+REC seq=408 t=6.857068007 WINE info:    depthClipEnable                        : 1
+REC seq=409 t=6.857073277 WINE info:  VK_EXT_depth_bias_control
+REC seq=410 t=6.857078600 WINE info:    depthBiasControl                       : 1
+REC seq=411 t=6.857084195 WINE info:    leastRepresentableValueForceUnormRepresentation : 1
+REC seq=412 t=6.857089546 WINE info:    floatRepresentation                    : 0
+REC seq=413 t=6.857094799 WINE info:    depthBiasExact                         : 1
+REC seq=414 t=6.857100087 WINE info:  VK_EXT_extended_dynamic_state3
+REC seq=415 t=6.857105446 WINE info:    extDynamicState3AlphaToCoverageEnable  : 1
+REC seq=416 t=6.857110710 WINE info:    extDynamicState3DepthClipEnable        : 1
+REC seq=417 t=6.857115974 WINE info:    extDynamicState3RasterizationSamples   : 1
+REC seq=418 t=6.857121250 WINE info:    extDynamicState3SampleMask             : 1
+REC seq=419 t=6.857126506 WINE info:    extDynamicState3LineRasterizationMode  : 1
+REC seq=420 t=6.857131840 WINE info:  VK_EXT_fragment_shader_interlock
+REC seq=421 t=6.857137190 WINE info:    fragmentShaderSampleInterlock          : 0
+REC seq=422 t=6.857142455 WINE info:    fragmentShaderPixelInterlock           : 0
+REC seq=423 t=6.857147712 WINE info:  VK_EXT_full_screen_exclusive
+REC seq=424 t=6.857153097 WINE info:    extension supported                    : 0
+REC seq=425 t=6.857158369 WINE info:  VK_EXT_graphics_pipeline_library
+REC seq=426 t=6.857163752 WINE info:    graphicsPipelineLibrary                : 1
+REC seq=427 t=6.857169049 WINE info:  VK_EXT_line_rasterization
+REC seq=428 t=6.857174386 WINE info:    rectangularLines                       : 1
+REC seq=429 t=6.857179675 WINE info:    smoothLines                            : 1
+REC seq=430 t=6.857184903 WINE info:  VK_EXT_memory_budget
+REC seq=431 t=6.857190202 WINE info:    extension supported                    : 1
+REC seq=432 t=6.857195451 WINE info:  VK_EXT_memory_priority
+REC seq=433 t=6.857200783 WINE info:    memoryPriority                         : 1
+REC seq=434 t=6.857206004 WINE info:  VK_EXT_multi_draw
+REC seq=435 t=6.857211322 WINE info:    multiDraw                              : 1
+REC seq=436 t=6.857216562 WINE info:  VK_EXT_non_seamless_cube_map
+REC seq=437 t=6.857221931 WINE info:    nonSeamlessCubeMap                     : 0
+REC seq=438 t=6.857227347 WINE info:  VK_EXT_pageable_device_local_memory
+REC seq=439 t=6.857232745 WINE info:    pageableDeviceLocalMemory              : 0
+REC seq=440 t=6.857237920 WINE info:  VK_EXT_robustness2
+REC seq=441 t=6.857243209 WINE info:    robustBufferAccess2                    : 1
+REC seq=442 t=6.857248457 WINE info:    robustImageAccess2                     : 1
+REC seq=443 t=6.857253717 WINE info:    nullDescriptor                         : 1
+REC seq=444 t=6.857259035 WINE info:  VK_EXT_shader_module_identifier
+REC seq=445 t=6.857264373 WINE info:    shaderModuleIdentifier                 : 1
+REC seq=446 t=6.857269563 WINE info:  VK_EXT_shader_stencil_export
+REC seq=447 t=6.857274916 WINE info:    extension supported                    : 1
+REC seq=448 t=6.857280156 WINE info:  VK_EXT_swapchain_colorspace
+REC seq=449 t=6.857285492 WINE info:    extension supported                    : 0
+REC seq=450 t=6.857290781 WINE info:  VK_EXT_swapchain_maintenance1
+REC seq=451 t=6.857296087 WINE info:    swapchainMaintenance1                  : 1
+REC seq=452 t=6.857301379 WINE info:  VK_EXT_hdr_metadata
+REC seq=453 t=6.857306775 WINE info:    extension supported                    : 1
+REC seq=454 t=6.857312046 WINE info:  VK_EXT_transform_feedback
+REC seq=455 t=6.857317343 WINE info:    transformFeedback                      : 1
+REC seq=456 t=6.857322590 WINE info:    geometryStreams                        : 1
+REC seq=457 t=6.857327835 WINE info:  VK_EXT_vertex_attribute_divisor
+REC seq=458 t=6.857333173 WINE info:    vertexAttributeInstanceRateDivisor     : 1
+REC seq=459 t=6.857338425 WINE info:    vertexAttributeInstanceRateZeroDivisor : 1
+REC seq=460 t=6.857343625 WINE info:  VK_KHR_external_memory_win32
+REC seq=461 t=6.857348950 WINE info:    extension supported                    : 1
+REC seq=462 t=6.857354223 WINE info:  VK_KHR_external_semaphore_win32
+REC seq=463 t=6.857359538 WINE info:    extension supported                    : 1
+REC seq=464 t=6.857364786 WINE info:  VK_KHR_load_store_op_none
+REC seq=465 t=6.857370070 WINE info:    extension supported                    : 1
+REC seq=466 t=6.857375241 WINE info:  VK_KHR_maintenance5
+REC seq=467 t=6.857380601 WINE info:    maintenance5                           : 1
+REC seq=468 t=6.857385769 WINE info:  VK_KHR_maintenance7
+REC seq=469 t=6.857391072 WINE info:    maintenance7                           : 1
+REC seq=470 t=6.857396240 WINE info:  VK_KHR_present_id
+REC seq=471 t=6.857401537 WINE info:    presentId                              : 1
+REC seq=472 t=6.857406651 WINE info:  VK_KHR_present_wait
+REC seq=473 t=6.857411939 WINE info:    presentWait                            : 0
+REC seq=474 t=6.857417294 WINE info:  VK_NV_descriptor_pool_overallocation
+REC seq=475 t=6.857422636 WINE info:    descriptorPoolOverallocation           : 0
+REC seq=476 t=6.857427775 WINE info:  VK_NV_low_latency2
+REC seq=477 t=6.857433030 WINE info:    extension supported                    : 0
+REC seq=478 t=6.857438258 WINE info:  VK_NV_raw_access_chains
+REC seq=479 t=6.857443542 WINE info:    shaderRawAccessChains                  : 0
+REC seq=480 t=6.857448708 WINE info:  VK_NVX_binary_import
+REC seq=481 t=6.857454039 WINE info:    extension supported                    : 0
+REC seq=482 t=6.857459262 WINE info:  VK_NVX_image_view_handle
+REC seq=483 t=6.857464561 WINE info:    extension supported                    : 0
+REC seq=484 t=6.857469746 WINE info:  VK_KHR_win32_keyed_mutex
+REC seq=485 t=6.857475149 WINE info:    extension supported                    : 1
+REC seq=486 t=6.857487945 WINE info:  Queue families:
+REC seq=487 t=6.857493210 WINE info:    Graphics : 0
+REC seq=488 t=6.857498325 WINE info:    Transfer : 0
+REC seq=489 t=6.857503544 WINE info:    Sparse   : 0
+REC seq=490 t=6.896645202 WINE info:  Memory type mask for buffer resources: 0x2d, usage: 0x19ff
+REC seq=491 t=6.896711296 WINE 0024:trace:process:GetEnvironmentVariableW (L"DXVK_STATE_CACHE" 000000100087E7A0 260)
+REC seq=492 t=6.896730726 WINE 0024:trace:process:GetEnvironmentVariableW (L"DXVK_STATE_CACHE_PATH" 000000100087E7A0 260)
+REC seq=493 t=6.897271957 WINE info:  DXVK: Graphics pipeline libraries supported
+REC seq=494 t=6.913829064 PW_WINE64 alive tick=420 sink_calls=432 frames_put=0 shown=0 rejected=0 last=0x0 inputs=0 refused=0 vk_shown=0 vk_busy=0 cpu_ms=4703 audio=0 audible=0
+REC seq=495 t=6.924501991 WINE info:  DXGI: VK_FORMAT_D24_UNORM_S8_UINT -> VK_FORMAT_D32_SFLOAT_S8_UINT
+REC seq=496 t=6.924565130 WINE 0024:trace:process:GetEnvironmentVariableW (L"DXVK_SHADER_DUMP_PATH" 00000011C42414C0 260)
+REC seq=497 t=6.924606890 WINE 0024:trace:process:GetEnvironmentVariableW (L"DXVK_SHADER_DUMP_PATH" 00000011C42414C0 260)
+REC seq=498 t=6.934140037 WINE 0024:trace:process:GetEnvironmentVariableW (L"DXVK_ENABLE_NVAPI" 00000011C42415C0 260)
+REC seq=499 t=6.934167832 WINE 0024:trace:process:GetEnvironmentVariableW (L"DXVK_HDR" 00000011C42415C0 260)
+REC seq=500 t=6.934218261 WINE info:  PS5:
+REC seq=501 t=6.934224734 WINE info:    Driver : radv 26.2.99
+REC seq=502 t=6.934235022 WINE info:    Memory Heap[0]: 
+REC seq=503 t=6.934245338 WINE info:      Size: 671 MiB
+REC seq=504 t=6.934253631 WINE info:      Flags: 0x0
+REC seq=505 t=6.934263660 WINE info:      Memory Type[2]: Property Flags = 0x6
+REC seq=506 t=6.934273156 WINE info:      Memory Type[5]: Property Flags = 0xe
+REC seq=507 t=6.934282276 WINE info:      Memory Type[6]: Property Flags = 0xe
+REC seq=508 t=6.934290841 WINE info:    Memory Heap[1]: 
+REC seq=509 t=6.934299590 WINE info:      Size: 1344 MiB
+REC seq=510 t=6.934306801 WINE info:      Flags: 0x1
+REC seq=511 t=6.934315501 WINE info:      Memory Type[0]: Property Flags = 0x1
+REC seq=512 t=6.934324293 WINE info:      Memory Type[1]: Property Flags = 0x1
+REC seq=513 t=6.934332974 WINE info:      Memory Type[3]: Property Flags = 0x7
+REC seq=514 t=6.934341555 WINE info:      Memory Type[4]: Property Flags = 0x7
+REC seq=515 t=6.980861879 WINE wine-ps5: released image-view fd 237 (views 1)
+REC seq=516 t=7.037138870 WINE wine-ps5: released image-view fd 238 (views 1)
+REC seq=517 t=7.088970023 WINE wine-ps5: released image-view fd 239 (views 1)
+REC seq=518 t=7.178322330 WINE wine-ps5: released image-view fd 240 (views 1)
+REC seq=519 t=7.178664094 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\winsxs\\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.2600.2982_none_deadbeef\\comctl32.dll" at 00006FFFF9E70000: builtin
+REC seq=520 t=7.178787353 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\compstui.dll" at 00006FFFF9FD0000: builtin
+REC seq=521 t=7.178982740 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\winspool.drv" at 00006FFFFA010000: builtin
+REC seq=522 t=7.179065101 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\wbem\\wbemprox.dll" at 00006FFFFA060000: builtin
+REC seq=523 t=7.195231832 WINE 0024:fixme:wbemprox:client_security_SetBlanket 00006FFFFA083030, 00000011C4233070, 10, 0, (null), 3, 3, 0000000000000000, 0
+REC seq=524 t=7.195237503 WINE 0024:fixme:wbemprox:client_security_Release 00006FFFFA083030
+REC seq=525 t=7.272729030 WINE wine-ps5: released image-view fd 244 (views 1)
+REC seq=526 t=7.272996461 WINE 0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\mmdevapi.dll" at 00006FFFF9E30000: builtin
+REC seq=527 t=7.380875451 WINE 00a8:fixme:kernelbase:AppPolicyGetThreadInitializationType FFFFFFFFFFFFFFFA, 0000001206CCFF50
+REC seq=528 t=7.424783823 WINE wine-ps5: released image-view fd 256 (views 1)
+REC seq=529 t=7.424930953 WINE 00a8:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\avrt.dll" at 00006FFFF9E10000: builtin
+REC seq=530 t=7.425060798 WINE 00a8:fixme:avrt:AvSetMmThreadCharacteristicsW (L"Audio",0000001206CCFEF8): stub
+REC seq=531 t=7.425081003 WINE 00a8:trace:loaddll:free_modref Unloaded module L"C:\\windows\\system32\\avrt.dll" : builtin
+REC seq=532 t=7.425274574 WINE PW_AUDIO_PADDING calls=1 stream=88002aaa0 event=0 held=1920 period_frames=480 playing=0
+REC seq=533 t=7.434444847 WINE 00b0:err:server:server_init_thread PW_SYSTEM_THREAD_STACK tid=00b0 data=1206ee0000 pthread=880f59d40 start=803c629e0 param=0 rsp=1206fefef0 stack=1206ef0000-1206ff0000
+REC seq=534 t=7.863830338 PW_WINE64 alive tick=480 sink_calls=471 frames_put=0 shown=0 rejected=0 last=0x0 inputs=0 refused=0 vk_shown=0 vk_busy=0 cpu_ms=5386 audio=81 audible=0
+REC seq=535 t=7.863916619 PW_WINE64 stick n=14 setting=0 x=0x80 y=0x80 dead=25 held=0 events=0

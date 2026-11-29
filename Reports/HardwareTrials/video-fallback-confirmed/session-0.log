@@ -1,0 +1,17 @@
+PW_REPORT/1 build=GLDS10043-02.99-profile-parser-fix profile=launcher cycle=0 pid=4402 time=1795463020
+REC seq=1 t=0.017112400 PW_WINE64 hid preload libSceKeyboard id=0x106 status=0 handle=129
+REC seq=2 t=0.018770938 PW_WINE64 osk preload libSceImeDialog id=0x96 status=0 handle=130 flexible_free=449536K->449536K
+REC seq=3 t=0.018936026 PW_WINE64 settings status=0 log=0 server=-:9300 wine_log=0 wait_watchdog=0 gpu_hang_report=1 update_check=1
+REC seq=4 t=0.018941924 PW_WINE64 data_mount data_before=1 elevated_before=1 helper_completed=0 helper_errno=0 data_after=1 elevated_after=1 waited_ms=0 settled_ms=0 root=/data/prospero-win
+REC seq=5 t=0.019207244 PW_WINE64 library status=ok listed_by=1 scan_errno=0 entries=1 games=1 root=/data/prospero-win
+REC seq=6 t=0.020612391 PW_WINE64 build_marker=GLDS10043-02.99-profile-parser-fix
+REC seq=7 t=0.020619499 PW_WINE64 title=GLDS10043 from=appinfo root=/data/prospero-win
+REC seq=8 t=0.020623717 PW_WINE64 args argc=1 mode=launcher profile=- cycle=0 refused=0
+REC seq=9 t=0.027972079 PW_WINE64 hid keyboard module=0x81 init=0 open=0x18d0700 user=360473878
+REC seq=10 t=0.027977592 PW_WINE64 hid mouse module=0xffffffff init=0xffffffff open=0xffffffff merged=0 user=360473878
+REC seq=11 t=0.028011905 PW_WINE64 osk keyboard module=0x82 ready=1 user=360473878
+REC seq=12 t=0.028017472 PW_WINE64 launcher video=ok pad=ok hid=ok frame=1 apps=1 cycle=0 refused=0 script=0
+REC seq=13 t=0.364740616 PW_WINE64 update check: running 0.0.8, up to date
+REC seq=14 t=5.623664173 PW_WINE64 launcher chose=epic-port-lab
+REC seq=15 t=5.655457832 PW_WINE64 restart to=epic-port-lab cycle=0 chain=0 reason=launcher eboot=/app0/eboot.bin
+REC seq=16 t=5.655463389 PW_WINE64 session_end reason=launcher

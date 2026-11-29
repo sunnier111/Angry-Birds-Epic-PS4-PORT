@@ -1,0 +1,12 @@
+{
+  "Status": "debugger-flag-only-trial-staged",
+  "ComparedTo": "Original baseline graphics profile restored",
+  "Change": "player-connection-debug=1 to 0 in boot.config only",
+  "OriginalBootSHA256": "d1ff3e1135a343d7994b373722e3541c4d2d1f09657bd20164111863466a90a0",
+  "TrialBootSHA256": "93039725c83f7677430b7735ef24e59c258c7b445f12bc1f7365a9c051693703",
+  "CurrentProfileSHA256": "82d497bb7dd0661cc15dea40d25c6d9bdd252070d2894fb54dd2ae306bad8d08",
+  "GameBinariesChanged": false,
+  "SavesChanged": false,
+  "OriginalBootBackup": "Reports/ps4-boot-before-no-debug.config",
+  "HardwareResult": "pending"
+}

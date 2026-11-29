@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <DefineConstants>$(DefineConstants);UNITY_STANDALONE;UNITY_STANDALONE_WIN</DefineConstants>
+    <UnityManagedDir Condition="'$(UnityManagedDir)' == ''">C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/Managed</UnityManagedDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../PortOverlay/Assets/EpicPort/**/*.cs" />
+    <Reference Include="$(UnityManagedDir)/UnityEngine/*.dll"><Private>false</Private></Reference>
+    <Reference Include="$(UnityManagedDir)/UnityEditor/*.dll"><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,58 @@
+{
+  "GeneratedUtc": "2026-11-22T10:27:01.1598189Z",
+  "Checks": 10,
+  "Failures": 6,
+  "Boundary": "Actual local asset provider/cache/loader/path code; original model DLLs; .NET 8 temporary files; Unity scheduler and index persistence test doubles",
+  "Results": [
+    {
+      "Name": "interface initialization returns the offline provider",
+      "Passed": false,
+      "Error": "System.NotImplementedException: The method or operation is not implemented.\r\n   at AssetsServiceLocalImpl.IAssetsService.Initialize() in C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Scripts\\Patch\\AssetsServiceLocalImpl.cs:line 325\r\n   at Program.\u003C\u003Ec.\u003C\u003CMain\u003E$\u003Eb__0_3() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalAssetsTests\\Program.cs:line 38\r\n   at Program.\u003C\u003Ec__DisplayClass0_0.\u003C\u003CMain\u003E$\u003Eg__Check|0(String name, Action run) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalAssetsTests\\Program.cs:line 20"
+    },
+    {
+      "Name": "metadata and an asset load through the actual local pipeline",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "missing metadata reports one terminal error with the requested name",
+      "Passed": false,
+      "Error": "System.NullReferenceException: Object reference not set to an instance of an object.\r\n   at AssetsServiceLocalImpl.\u003C\u003Ec__DisplayClass3_0.\u003CLoadIfNotCached\u003Eb__3(String s) in C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Scripts\\Patch\\AssetsServiceLocalImpl.cs:line 93\r\n   at System.Linq.Enumerable.ToDictionary[TSource,TKey,TElement](TSource[] source, Func\u00602 keySelector, Func\u00602 elementSelector, IEqualityComparer\u00601 comparer)\r\n   at System.Linq.Enumerable.ToDictionary[TSource,TKey,TElement](IEnumerable\u00601 source, Func\u00602 keySelector, Func\u00602 elementSelector)\r\n   at AssetsServiceLocalImpl.\u003C\u003Ec__DisplayClass3_0.\u003CLoadIfNotCached\u003Eb__0(Dictionary\u00602 metadataDict) in C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Scripts\\Patch\\AssetsServiceLocalImpl.cs:line 93\r\n   at AssetsServiceLocalImpl.LoadMetadata(String[] files, Action\u00601 onSuccess, Action\u00602 onError) in C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Scripts\\Patch\\AssetsServiceLocalImpl.cs:line 229\r\n   at AssetsServiceLocalImpl.LoadIfNotCached(String[] files, Action\u00601 onSuccess, Action\u00602 onError, Action\u00604 onProgress) in C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Scripts\\Patch\\AssetsServiceLocalImpl.cs:line 74\r\n   at AssetsServiceLocalImpl.Load(String[] files, Action\u00601 onSuccess, Action\u00602 onError, Action\u00604 onProgress) in C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Scripts\\Patch\\AssetsServiceLocalImpl.cs:line 66\r\n   at Program.\u003C\u003Ec.\u003C\u003CMain\u003E$\u003Eb__0_5() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalAssetsTests\\Program.cs:line 44\r\n   at Program.\u003C\u003Ec__DisplayClass0_0.\u003C\u003CMain\u003E$\u003Eg__Check|0(String name, Action run) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalAssetsTests\\Program.cs:line 20"
+    },
+    {
+      "Name": "single missing asset returns null rather than throwing or hanging",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "a vanished cached asset is rejected rather than returned as success",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "an already cached batch still completes exactly once",
+      "Passed": false,
+      "Error": "System.Exception: Expected condition was false.\r\n   at Program.\u003C\u003CMain\u003E$\u003Eg__Expect|0_1(Boolean value) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalAssetsTests\\Program.cs:line 26\r\n   at Program.\u003C\u003Ec.\u003C\u003CMain\u003E$\u003Eb__0_8() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalAssetsTests\\Program.cs:line 68\r\n   at Program.\u003C\u003Ec__DisplayClass0_0.\u003C\u003CMain\u003E$\u003Eg__Check|0(String name, Action run) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalAssetsTests\\Program.cs:line 20"
+    },
+    {
+      "Name": "offline balancing continuation is invoked exactly once",
+      "Passed": false,
+      "Error": "System.Exception: Expected condition was false.\r\n   at Program.\u003C\u003CMain\u003E$\u003Eg__Expect|0_1(Boolean value) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalAssetsTests\\Program.cs:line 26\r\n   at Program.\u003C\u003Ec.\u003C\u003CMain\u003E$\u003Eb__0_9() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalAssetsTests\\Program.cs:line 75\r\n   at Program.\u003C\u003Ec__DisplayClass0_0.\u003C\u003CMain\u003E$\u003Eg__Check|0(String name, Action run) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalAssetsTests\\Program.cs:line 20"
+    },
+    {
+      "Name": "absolute path existence and MD5 match actual file bytes",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "file URI with escaped spaces and Unicode maps to the correct local file",
+      "Passed": false,
+      "Error": "System.Exception: Expected condition was false.\r\n   at Program.\u003C\u003CMain\u003E$\u003Eg__Expect|0_1(Boolean value) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalAssetsTests\\Program.cs:line 26\r\n   at Program.\u003C\u003Ec__DisplayClass0_0.\u003C\u003CMain\u003E$\u003Eb__11() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalAssetsTests\\Program.cs:line 88\r\n   at Program.\u003C\u003Ec__DisplayClass0_0.\u003C\u003CMain\u003E$\u003Eg__Check|0(String name, Action run) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalAssetsTests\\Program.cs:line 20"
+    },
+    {
+      "Name": "physical deletion removes only the selected fixture",
+      "Passed": false,
+      "Error": "System.Exception: Expected condition was false.\r\n   at Program.\u003C\u003CMain\u003E$\u003Eg__Expect|0_1(Boolean value) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalAssetsTests\\Program.cs:line 26\r\n   at Program.\u003C\u003Ec__DisplayClass0_0.\u003C\u003CMain\u003E$\u003Eb__12() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalAssetsTests\\Program.cs:line 96\r\n   at Program.\u003C\u003Ec__DisplayClass0_0.\u003C\u003CMain\u003E$\u003Eg__Check|0(String name, Action run) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalAssetsTests\\Program.cs:line 20"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "GeneratedUtc": "2026-11-22T11:29:36.3171573Z",
+  "Checks": 17,
+  "Failures": 15,
+  "Boundary": "Actual profile manager, string/binary serializer, original DLL models and file storage; clocks, cron/session/remote scheduling and Unity path/preferences are controlled boundaries; no Unity or console suspend",
+  "Results": [
+    {
+      "Name": "one save persists the new timestamp, activity and version",
+      "Passed": false,
+      "Error": "System.Exception: Expected condition was false.\r\n   at Program.<<Main>$>g__Expect|0_3(Boolean value) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 44\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>b__6() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 52\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|2(String name, Action test) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 40"
+    },
+    {
+      "Name": "rejected save preserves timestamp/activity/version and current profile",
+      "Passed": false,
+      "Error": "System.Exception: Expected condition was false.\r\n   at Program.<<Main>$>g__Expect|0_3(Boolean value) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 44\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>b__7() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 62\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|2(String name, Action test) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 40"
+    },
+    {
+      "Name": "failed replacement preserves the old file and mutable save metadata",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "empty serialization cannot erase an existing profile",
+      "Passed": false,
+      "Error": "System.Exception: Expected InvalidOperationException\r\n   at Program.<<Main>$>g__Throws|0_4[T](Action action) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 45\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>b__9() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 75\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|2(String name, Action test) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 40"
+    },
+    {
+      "Name": "null profile fails without writing",
+      "Passed": false,
+      "Error": "System.NullReferenceException: Object reference not set to an instance of an object.\r\n   at ProfileStringSerializedImpl`1.SaveProfile(T player) in C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Scripts\\Assembly-CSharp\\ProfileStringSerializedImpl.cs:line 21\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>b__10() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 77\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|2(String name, Action test) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 40"
+    },
+    {
+      "Name": "null deserialization is rejected",
+      "Passed": false,
+      "Error": "System.Exception: Expected condition was false.\r\n   at Program.<<Main>$>g__Expect|0_3(Boolean value) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 44\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>b__11() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 82\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|2(String name, Action test) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 40"
+    },
+    {
+      "Name": "malformed profile is preserved for inspection",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "null resume profile leaves no cron blocker",
+      "Passed": false,
+      "Error": "System.Exception: Expected condition was false.\r\n   at Program.<<Main>$>g__Expect|0_3(Boolean value) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 44\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>b__13() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 90\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|2(String name, Action test) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 40"
+    },
+    {
+      "Name": "null resume snapshot leaves no cron blocker",
+      "Passed": false,
+      "Error": "System.Exception: Expected condition was false.\r\n   at Program.<<Main>$>g__Expect|0_3(Boolean value) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 44\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>b__14() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 95\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|2(String name, Action test) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 40"
+    },
+    {
+      "Name": "serialization exception during resume releases all resume state",
+      "Passed": false,
+      "Error": "System.IO.InvalidDataException: Injected serialization failure\r\n   at Program.<>c.<<Main>$>b__0_29(MethodInfo method, Object[] values) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 99\r\n   at FaultProxy`1.Invoke(MethodInfo method, Object[] args) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\HostBoundary.cs:line 26\r\n   at generatedProxy_2.SerializeToBytes[T](T)\r\n   at AppResumeService.OnAppResumed() in C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Scripts\\Assembly-CSharp\\AppResumeService.cs:line 30\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>b__15() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 100\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|2(String name, Action test) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 40"
+    },
+    {
+      "Name": "resume hashes one actual serialized snapshot",
+      "Passed": false,
+      "Error": "System.Exception: Expected condition was false.\r\n   at Program.<<Main>$>g__Expect|0_3(Boolean value) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 44\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>b__16() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 105\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|2(String name, Action test) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 40"
+    },
+    {
+      "Name": "remote scheduling exception unblocks resume and permits retry",
+      "Passed": false,
+      "Error": "System.IO.IOException: Injected remote scheduling failure\r\n   at TestRemoteStorage.SyncProfileAndResolveConflict(PlayerData data, Func`3 resolver, Action complete, Boolean force) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\HostBoundary.cs:line 71\r\n   at AppResumeService.OnAppResumed() in C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Scripts\\Assembly-CSharp\\AppResumeService.cs:line 42\r\n   at Program.<>c.<<Main>$>b__0_17() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 110\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|2(String name, Action test) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 40"
+    },
+    {
+      "Name": "a pending resume request cannot overlap another request",
+      "Passed": false,
+      "Error": "System.Exception: Expected condition was false.\r\n   at Program.<<Main>$>g__Expect|0_3(Boolean value) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 44\r\n   at Program.<>c.<<Main>$>b__0_18() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 117\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|2(String name, Action test) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 40"
+    },
+    {
+      "Name": "pause writes the actual profile before the cron sync",
+      "Passed": false,
+      "Error": "System.Exception: Expected condition was false.\r\n   at Program.<<Main>$>g__Expect|0_3(Boolean value) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 44\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>b__19() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 124\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|2(String name, Action test) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 40"
+    },
+    {
+      "Name": "pause with no profile skips local and remote writes",
+      "Passed": false,
+      "Error": "System.Exception: Expected condition was false.\r\n   at Program.<<Main>$>g__Expect|0_3(Boolean value) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 44\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>b__20() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 129\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|2(String name, Action test) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 40"
+    },
+    {
+      "Name": "a rejected pause save is reported before any sync",
+      "Passed": false,
+      "Error": "System.Exception: Expected condition was false.\r\n   at Program.<<Main>$>g__Expect|0_3(Boolean value) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 44\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>b__21() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 134\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|2(String name, Action test) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 40"
+    },
+    {
+      "Name": "pause I/O failure is reported and retried after resume",
+      "Passed": false,
+      "Error": "System.Exception: Expected condition was false.\r\n   at Program.<<Main>$>g__Expect|0_3(Boolean value) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 44\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>b__22() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 144\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|2(String name, Action test) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\ProfileLifecycleTests\\Program.cs:line 40"
+    }
+  ],
+  "Provenance": {
+    "ProfileAndResumeSource": "Original reference via ProfileCodeDir",
+    "StorageAndCodecs": "Prepared Game sources, same in both runs",
+    "Data": "Synthetic PlayerData using original model DLL; no existing user profile",
+    "Host": "NET 8 controlled Unity path/preferences, clocks, cron, sessions and remote scheduling",
+    "OriginalReferenceWritten": false
+  }
+}

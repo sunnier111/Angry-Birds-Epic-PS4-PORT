@@ -1,0 +1,54 @@
+{
+  "/data": [
+    "drwxrwxrwx 14 0 0 512 Nov 19 2026 .",
+    "drwxrwxrwx 1 0 0 16384 Jan  1 2026 ..",
+    "drwxrwxrwx 2 0 0 512 Nov 13 2026 sce_logs",
+    "drwxrwxrwx 2 0 0 512 Nov 22 2026 sce_coredumps",
+    "drwxrwxrwx 10 0 0 512 Nov 15 2026 GoldHEN",
+    "drwxrwxrwx 2 0 0 512 Nov 13 2026 cache0001",
+    "-rwxrwxrwx 1 0 0 12712 Nov 21 2026 profile.dat",
+    "drwx------ 3 0 0 512 Nov 13 2026 diplay",
+    "drwxrwxrwx 5 1 0 512 Nov 13 2026 FPKGi",
+    "drwxrwxrwx 2 0 0 512 Nov 19 2026 pkg",
+    "-rw-rw-rw- 1 0 0 305 Nov 15 2026 UnityOrbisBridge.log",
+    "-rwxrwxrwx 1 1 0 0 Nov 22 2026 cache.bin",
+    "drwxrwxrwx 2 0 0 512 Nov 14 2026 self",
+    "-rwxrwxrwx 1 0 0 1974 Nov 22 2026 Loader_Logs.txt",
+    "-rwxrwxrwx 1 0 0 525 Nov 22 2026 memory.log",
+    "drwxrwxrwx 7 0 0 512 Nov 20 2026 apollo",
+    "drwxrwxrwx 3 0 0 512 Nov 14 2026 fakeusb",
+    "drwxrwxrwx 3 0 0 512 Nov 15 2026 CheatsManager",
+    "drwxrwxrwx 6 0 0 1024 Nov 22 2026 null-store"
+  ],
+  "/data/pkg": [
+    "drwxrwxrwx 2 0 0 512 Nov 19 2026 .",
+    "drwxrwxrwx 14 0 0 512 Nov 19 2026 ..",
+    "-rwxrwxrwx 1 0 0 6619136 Nov 19 2026 NULL_store-Background-Service-1.0.pkg",
+    "-rwxrwxrwx 1 0 0 149291008 Nov 19 2026 NULL_store-PS4-1.0.pkg"
+  ],
+  "/mnt/usb0": [
+    "dr-xr-xr-x 2 0 0 0 Nov 21 2026 .",
+    "drwxrwxrwx 15 0 0 520 Nov 21 2026 .."
+  ],
+  "/user/app": [
+    "drwx------ 19 0 0 512 Nov 22 2026 .",
+    "drwxrwxrwx 21 0 0 512 Nov 21 2026 ..",
+    "drwx------ 2 0 0 512 Nov 13 2026 CHTM00777",
+    "drwx------ 2 0 0 512 Nov 14 2026 LAPY20009",
+    "drwx------ 2 0 0 512 Nov 13 2026 DPLY00121",
+    "drwx------ 2 0 0 512 Jan 15 2026 CUSA24386",
+    "drwx------ 2 0 0 512 Nov  5 2026 CUSA02012",
+    "drwx------ 2 0 0 512 Nov  5 2026 CUSA00358",
+    "drwx------ 2 0 0 512 Nov  5 2026 CUSA24969",
+    "drwx------ 2 0 0 512 Nov 14 2026 PKGI13337",
+    "drwx------ 2 0 0 512 Nov 14 2026 CUSA03173",
+    "drwx------ 2 0 0 512 Apr  5 2026 CUSA03398",
+    "drwx------ 5 0 0 512 Nov 22 2026 NPXS39041",
+    "drwx------ 2 0 0 512 Nov 14 2026 APOL00004",
+    "drwx------ 2 0 0 512 Nov 15 2026 CUSA01015",
+    "drwx------ 2 0 0 512 Nov 15 2026 CUSA34386",
+    "drwx------ 2 0 0 512 Nov 19 2026 NULL00002",
+    "drwx------ 2 0 0 512 Nov 19 2026 NULL00001",
+    "drwx------ 2 0 0 512 Nov 20 2026 CUSA18017"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "GeneratedUtc": "2026-11-28T19:35:00Z",
+  "Status": "implemented-built-uploaded-gameplay-unverified",
+  "Evidence": "v19 video (2026-11-28 20-17-59.mp4) at 54 s: the dark band is still present on the level-selection screen even after OnScreenDebugLog.OnGUI was disabled.",
+  "NewApproach": [
+    "Hint text moved from y=94% to y=4% of the screen: if the band followed our text, it can no longer appear at the bottom.",
+    "Outline guard tightened: contours skipped for UI regions wider than 25% of screen (was 50%)."
+  ],
+  "Observation": "If the band persists in v20 at the same place without text over it, it is game/Orbis UI and requires a runtime hierarchy dump, not another blind code change.",
+  "StaticChecks": {
+    "UnityBuild": "Reports/build-WindowsLab-d55973e0158343238c8bee541fcce6e6.log: built, ExitCode 0, Unity 2021.3.6f1",
+    "PackageValidation": "PkgTool digest and metadata passed; 792 player files"
+  },
+  "Package": {
+    "Path": "Artifacts\\AngryBirdsEpic-PS4-OnePkg-20.pkg",
+    "SHA256": "E12C459FA0E695627118E34BA312333B0A3B69113837251FF437CCD8BBFDFEEA",
+    "Bytes": 2143879168,
+    "ConsoleFileSizeConfirmed": true
+  }
+}

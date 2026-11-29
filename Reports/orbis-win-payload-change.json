@@ -1,0 +1,38 @@
+{
+  "GeneratedUtc": "2026-11-22T22:56:13.8711997Z",
+  "Implementation": "All selected Windows player files now checked against prefix copy by byte length and SHA256",
+  "Regression": {
+    "Before": {
+      "Checks": 9,
+      "Failures": 3,
+      "Cases": [
+        "missing staged UnityPlayer.dll",
+        "stale staged Assembly-CSharp.dll",
+        "missing additional player asset"
+      ]
+    },
+    "After": {
+      "Checks": 9,
+      "Failures": 0
+    },
+    "Fixtures": "Synthetic, no game execution"
+  },
+  "RealInputReport": "Reports/orbis-win-full-player-validation.json",
+  "UnityImportCompilation": "not performed in this continuation",
+  "DesktopPlayTesting": "not performed",
+  "PS4Build": "not produced",
+  "PS4Installation": "not performed",
+  "PS4HardwareObservation": "not performed",
+  "Upstream": {
+    "GeneralInstructionsRetrieved": true,
+    "ExactPinnedReleaseParserRetrieved": false,
+    "WineRevisionVerified": false,
+    "ProfileGenerated": false,
+    "URLs": [
+      "https://github.com/plastikman/orbis-win",
+      "https://github.com/plastikman/orbis-win/releases/tag/v0.0.9"
+    ]
+  },
+  "ReferenceModified": false,
+  "ConsoleModified": false
+}

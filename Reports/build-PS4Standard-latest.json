@@ -1,0 +1,18 @@
+{
+  "GeneratedUtc": "2026-11-22T18:17:27.2022781Z",
+  "Target": "PS4Standard",
+  "RequiredUnity": "2021.3.6f1",
+  "Project": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Game",
+  "Editor": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS3 PORT-private\\tools\\Unity2021\\2021.3.6f1\\Editor\\Unity.exe",
+  "EditorVersion": "2021.3.6f1_7da38d85baf6",
+  "Status": "blocked",
+  "UnityStarted": false,
+  "ExitCode": null,
+  "Log": null,
+  "Blockers": [
+    "Missing build-support module: PS4Support",
+    "Standard Unity PS4 SDK is unavailable; OpenOrbis is not its replacement.",
+    "Hardware-verified PS4 input profile is missing."
+  ],
+  "Evidence": "Build invocation only; no installation, gameplay or console hardware observation. PS4Standard requires the standard Unity backend and does not establish homebrew compatibility."
+}

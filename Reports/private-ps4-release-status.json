@@ -1,0 +1,33 @@
+{
+  "GeneratedUtc": "2026-11-22T18:21:46.0283366Z",
+  "ReleaseScope": "Private installation on the user PS4",
+  "Status": "blocked-by-execution-environment",
+  "Implementation": "Unused incompatible Ads and ShaderGraph package roots removed; unreachable dependencies pruned; engine and other versions retained",
+  "StaticChecks": {
+    "PreparationFailures": 0,
+    "UnityEditorAssemblyCompilations": 3,
+    "PlannedChanges": 29,
+    "PreparationTests": 6,
+    "SuccessfulCompilations": 3,
+    "ComparedReferenceFiles": 28882,
+    "UnexpectedChanges": 0
+  },
+  "UnityImport": {
+    "PreviousResult": "Failed in package compilation",
+    "AfterPackageFixPerformed": false,
+    "PreviouslyObserved": true
+  },
+  "DesktopPlayTesting": "not performed",
+  "NativePS4Build": "blocked: Unity PS4Support and standard SDK absent",
+  "OrbisWinDeployment": "not performed: Windows Player and matching complete Wine prefix missing",
+  "PS4HardwareObservation": "not performed",
+  "ExecutionBlockers": [
+    "Unity licensing IPC timeout and WMI errors in this execution session",
+    "WSL E_ACCESSDENIED",
+    "Docker Linux engine unavailable",
+    "FTP socket permission denied"
+  ],
+  "ReferencePreserved": true,
+  "PublicReleasePerformed": false,
+  "ConsoleModified": false
+}

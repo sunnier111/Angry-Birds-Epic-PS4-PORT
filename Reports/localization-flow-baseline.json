@@ -1,0 +1,120 @@
+{
+  "GeneratedUtc": "2026-11-22T10:48:58.7759451Z",
+  "Checks": 22,
+  "Failures": 13,
+  "Boundary": "Actual locale service, loaders, binary serializer, DLL models/compression and font-switch logic; Unity language/Resources/WWW/scheduler/font objects are controlled test doubles, no glyph rendering",
+  "Results": [
+    {
+      "Name": "system locale Japanese / ja-JP",
+      "Passed": false,
+      "Error": "System.Exception: Expected condition was false.\r\n   at Program.<<Main>$>g__Expect|0_1(Boolean condition) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 20\r\n   at Program.<<Main>$>g__AssertLanguage|0_3(SystemLanguage system, String culture, String key) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 32\r\n   at Program.<>c__DisplayClass0_1.<<Main>$>b__5() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 46\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|0(String name, Action test) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 16"
+    },
+    {
+      "Name": "system locale Korean / ko-KR",
+      "Passed": false,
+      "Error": "System.Exception: Expected condition was false.\r\n   at Program.<<Main>$>g__Expect|0_1(Boolean condition) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 20\r\n   at Program.<<Main>$>g__AssertLanguage|0_3(SystemLanguage system, String culture, String key) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 32\r\n   at Program.<>c__DisplayClass0_1.<<Main>$>b__5() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 46\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|0(String name, Action test) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 16"
+    },
+    {
+      "Name": "system locale ChineseSimplified / zh-CN",
+      "Passed": false,
+      "Error": "System.Exception: Expected condition was false.\r\n   at Program.<<Main>$>g__Expect|0_1(Boolean condition) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 20\r\n   at Program.<<Main>$>g__AssertLanguage|0_3(SystemLanguage system, String culture, String key) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 32\r\n   at Program.<>c__DisplayClass0_1.<<Main>$>b__5() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 46\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|0(String name, Action test) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 16"
+    },
+    {
+      "Name": "system locale ChineseTraditional / zh-TW",
+      "Passed": false,
+      "Error": "System.Exception: Expected condition was false.\r\n   at Program.<<Main>$>g__Expect|0_1(Boolean condition) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 20\r\n   at Program.<<Main>$>g__AssertLanguage|0_3(SystemLanguage system, String culture, String key) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 32\r\n   at Program.<>c__DisplayClass0_1.<<Main>$>b__5() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 46\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|0(String name, Action test) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 16"
+    },
+    {
+      "Name": "system locale Chinese / zh-CN",
+      "Passed": false,
+      "Error": "System.PlatformNotSupportedException: JNI is unavailable on the desktop/PS4 test boundary.\r\n   at UnityEngine.AndroidJavaClass..ctor(String name) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\HostBoundary.cs:line 53\r\n   at ABHLocaService.GetLanguageCodeWithRegion() in C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Scripts\\Assembly-CSharp\\ABHLocaService.cs:line 67\r\n   at ABHLocaService.InitDefaultLoca(MonoBehaviour synchMonoBehaviour, String overrideLanguage) in C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Scripts\\Assembly-CSharp\\ABHLocaService.cs:line 135\r\n   at Program.<<Main>$>g__AssertLanguage|0_3(SystemLanguage system, String culture, String key) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 31\r\n   at Program.<>c__DisplayClass0_1.<<Main>$>b__5() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 46\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|0(String name, Action test) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 16"
+    },
+    {
+      "Name": "system locale Chinese / zh-TW",
+      "Passed": false,
+      "Error": "System.PlatformNotSupportedException: JNI is unavailable on the desktop/PS4 test boundary.\r\n   at UnityEngine.AndroidJavaClass..ctor(String name) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\HostBoundary.cs:line 53\r\n   at ABHLocaService.GetLanguageCodeWithRegion() in C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Scripts\\Assembly-CSharp\\ABHLocaService.cs:line 67\r\n   at ABHLocaService.InitDefaultLoca(MonoBehaviour synchMonoBehaviour, String overrideLanguage) in C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Scripts\\Assembly-CSharp\\ABHLocaService.cs:line 135\r\n   at Program.<<Main>$>g__AssertLanguage|0_3(SystemLanguage system, String culture, String key) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 31\r\n   at Program.<>c__DisplayClass0_1.<<Main>$>b__5() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 46\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|0(String name, Action test) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 16"
+    },
+    {
+      "Name": "system locale Chinese / zh-HK",
+      "Passed": false,
+      "Error": "System.PlatformNotSupportedException: JNI is unavailable on the desktop/PS4 test boundary.\r\n   at UnityEngine.AndroidJavaClass..ctor(String name) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\HostBoundary.cs:line 53\r\n   at ABHLocaService.GetLanguageCodeWithRegion() in C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Scripts\\Assembly-CSharp\\ABHLocaService.cs:line 67\r\n   at ABHLocaService.InitDefaultLoca(MonoBehaviour synchMonoBehaviour, String overrideLanguage) in C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Scripts\\Assembly-CSharp\\ABHLocaService.cs:line 135\r\n   at Program.<<Main>$>g__AssertLanguage|0_3(SystemLanguage system, String culture, String key) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 31\r\n   at Program.<>c__DisplayClass0_1.<<Main>$>b__5() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 46\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|0(String name, Action test) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 16"
+    },
+    {
+      "Name": "system locale Chinese / zh-MO",
+      "Passed": false,
+      "Error": "System.PlatformNotSupportedException: JNI is unavailable on the desktop/PS4 test boundary.\r\n   at UnityEngine.AndroidJavaClass..ctor(String name) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\HostBoundary.cs:line 53\r\n   at ABHLocaService.GetLanguageCodeWithRegion() in C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Scripts\\Assembly-CSharp\\ABHLocaService.cs:line 67\r\n   at ABHLocaService.InitDefaultLoca(MonoBehaviour synchMonoBehaviour, String overrideLanguage) in C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Scripts\\Assembly-CSharp\\ABHLocaService.cs:line 135\r\n   at Program.<<Main>$>g__AssertLanguage|0_3(SystemLanguage system, String culture, String key) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 31\r\n   at Program.<>c__DisplayClass0_1.<<Main>$>b__5() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 46\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|0(String name, Action test) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 16"
+    },
+    {
+      "Name": "system locale Portuguese / pt-PT",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "system locale Polish / pl-PL",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "live selection and actual serializer Chinese__Simplified_",
+      "Passed": false,
+      "Error": "System.Exception: Expected condition was false.\r\n   at Program.<<Main>$>g__Expect|0_1(Boolean condition) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 20\r\n   at Program.<>c__DisplayClass0_2.<<Main>$>b__6() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 55\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|0(String name, Action test) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 16"
+    },
+    {
+      "Name": "live selection and actual serializer Chinese__Traditional_",
+      "Passed": false,
+      "Error": "System.Exception: Expected condition was false.\r\n   at Program.<<Main>$>g__Expect|0_1(Boolean condition) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 20\r\n   at Program.<>c__DisplayClass0_2.<<Main>$>b__6() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 55\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|0(String name, Action test) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 16"
+    },
+    {
+      "Name": "live selection and actual serializer English",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "live selection and actual serializer French",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "live selection and actual serializer German",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "live selection and actual serializer Italian",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "live selection and actual serializer Japanese",
+      "Passed": false,
+      "Error": "System.Exception: Expected condition was false.\r\n   at Program.<<Main>$>g__Expect|0_1(Boolean condition) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 20\r\n   at Program.<>c__DisplayClass0_2.<<Main>$>b__6() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 55\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|0(String name, Action test) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 16"
+    },
+    {
+      "Name": "live selection and actual serializer Korean",
+      "Passed": false,
+      "Error": "System.Exception: Expected condition was false.\r\n   at Program.<<Main>$>g__Expect|0_1(Boolean condition) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 20\r\n   at Program.<>c__DisplayClass0_2.<<Main>$>b__6() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 55\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|0(String name, Action test) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 16"
+    },
+    {
+      "Name": "live selection and actual serializer Portuguese__Brazil_",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "live selection and actual serializer Russian",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "live selection and actual serializer Spanish",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "font replacement references survive multiple language switches",
+      "Passed": false,
+      "Error": "System.Exception: Expected condition was false.\r\n   at Program.<<Main>$>g__Expect|0_1(Boolean condition) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 20\r\n   at Program.<>c.<<Main>$>b__0_4() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 71\r\n   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|0(String name, Action test) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\LocalizationFlowTests\\Program.cs:line 16"
+    }
+  ],
+  "CodeSource": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp",
+  "DataSource": "Game with the earlier lossless localization framing repair; this isolates selection/font-switch behavior"
+}

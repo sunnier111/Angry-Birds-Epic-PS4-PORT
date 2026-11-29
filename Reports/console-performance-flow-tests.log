@@ -1,0 +1,20 @@
+C:\Users\brun1\Documents\ChatGPT\PS4 PORT\Tests\ConsoleControlFlowTests\HostBoundary.cs(26,18): warning CS0108: 'Element „Collider.GetComponentInParent<T>()” ukrywa odziedziczoną składową „MonoBehaviour.GetComponentInParent<T>()”. Użyj słowa kluczowego new, jeśli ukrycie jest zamierzone. [C:\Users\brun1\Documents\ChatGPT\PS4 PORT\Tests\ConsoleControlFlowTests\ConsoleControlFlowTests.csproj]
+PASS comic exit popup receives X instead of advancing the comic
+PASS video exit popup cannot be skipped behind its buttons
+PASS a confirm pulse cannot leave a menu button held after focus loss
+PASS cancel takes priority over a simultaneous menu confirm
+PASS a confirmation defaults to cancel and excludes controls behind it
+PASS opening a modal during press prevents a click through to the old control
+PASS controller details opens for a focused bird and circle closes only the overlay
+PASS details blocks combat confirms and closes on focus loss
+PASS holding confirm does not repeat a menu activation
+PASS a control disabled on press is released without a stale click
+PASS camp bird can be selected and confirmed without a mouse
+PASS camp prop can be confirmed but disabled props cannot
+PASS confirmation excludes camp objects behind it
+PASS stick moves from a camp bird to a prop before X opens it
+PASS shop focus never selects the world map behind its offer buttons
+PASS confirming a bird immediately changes its outline even before choosing a target
+PASS shop transition blocks confirm until its animation finishes
+PASS battle outline disappears during action playback and returns only for selection
+PASS controller hints never draw a background box

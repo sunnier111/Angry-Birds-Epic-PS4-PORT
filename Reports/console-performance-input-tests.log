@@ -1,0 +1,15 @@
+PASS idle snapshot
+PASS controller press before connection poll deadline
+PASS multiple readers see the same press snapshot
+PASS disconnect on the next frame cancels instead of committing the gesture
+PASS disconnect cancellation releases exactly once
+PASS reconnection with held confirm cannot click
+PASS neutral controller rearms after reconnection
+PASS pause after sampling cancels an active gesture
+PASS resume while confirm remains held cannot click
+PASS neutral controller rearms after resume
+PASS cancel aborts drag before navigating back
+PASS cancel without a gesture navigates back
+PASS console target cancel consumes an already sampled back press
+PASS consuming target cancel does not swallow future back presses
+14 bridge checks passed.

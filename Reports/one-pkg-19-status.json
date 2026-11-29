@@ -1,0 +1,19 @@
+{
+  "GeneratedUtc": "2026-11-28T16:55:00Z",
+  "Status": "implemented-built-uploaded-gameplay-unverified",
+  "UserIdentification": "The dark bottom bar is the in-game OnScreenDebugLog console, which cannot be used on PS4.",
+  "Fix": "Tools/Prepare-Port.ps1 now patches OnScreenDebugLog.OnGUI with an early return, so neither its GUI.Window nor its buttons draw. This is independent of serialized m_ShowLog/m_ShowLogButtons values in scenes/prefabs.",
+  "AlsoRemoved": "The temporary bottom-UI diagnostic dump was removed now that the bar's source is known.",
+  "Retained": "Periodic ConsoleSelectionVisual.RefreshSelection from v18 (Chuck outline across waves), console-only navigation, elixir focus targeting, All Stars shop prices/availability.",
+  "StaticChecks": {
+    "UnityBuild": "Reports/build-WindowsLab-9704f548967a49baae04659cb2e18dcc.log: built, ExitCode 0, Unity 2021.3.6f1",
+    "PackageValidation": "PkgTool digest and metadata passed; 792 player files"
+  },
+  "Package": {
+    "Path": "Artifacts\\AngryBirdsEpic-PS4-OnePkg-19.pkg",
+    "SHA256": "A8982416336FAEABE8CCA1F397D84B53B32ED6B73AFB4032EAD688BDEE3FAF18",
+    "Bytes": 2143879168,
+    "ConsoleFileSizeConfirmed": true
+  },
+  "Honesty": "Not verified on hardware; needs install of v19 and a visual check."
+}

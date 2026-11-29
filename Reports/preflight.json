@@ -1,0 +1,122 @@
+{
+  "GeneratedUtc": "2026-11-22T11:54:23.7184314Z",
+  "Project": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Game",
+  "TargetConfiguration": {
+    "targetMode": "Homebrew",
+    "platform": "PS4",
+    "consoleHost": "192.168.100.212",
+    "ftpPort": 2121,
+    "reportedEnvironment": "HEN 14.00; GoldHEN v2.4b18.14 by SiSTRo",
+    "hardwareVerified": false,
+    "executionRoute": "orbis-win-experimental",
+    "engineRoute": "User selected WindowsLab through orbis-win. Keep Unity 2021.3.6f1 for the Windows player. Runtime download, matching Wine prefix and execution on this PS4 are not verified. Native Unity PS4 backend remains unavailable."
+  },
+  "RequiredUnity": "2021.3.6f1",
+  "InstalledEditors": [
+    {
+      "Version": "6000.6.9f1",
+      "Path": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.9f1\\Editor\\Unity.exe"
+    }
+  ],
+  "SelectedEditor": "",
+  "SelectedEditorVersion": null,
+  "PS4BuildModule": false,
+  "PS4SdkLocated": false,
+  "ToolchainBlockers": [
+    "Selected orbis-win route has not run: WindowsLab, pinned runtime and matching complete Wine prefix are required. See Reports/orbis-win-preparation.json; native Unity PS4 support is not used by this route."
+  ],
+  "UnityToolchainBlockers": [
+    "Missing Unity editor 2021.3.6f1. An engine upgrade has not been validated.",
+    "Missing PS4 build-support module for the pinned editor.",
+    "PS4 SDK path not supplied or not found. Set SCE_ORBIS_SDK_DIR."
+  ],
+  "OpenOrbisLocated": true,
+  "NativeTools": {
+    "SdkRoot": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Toolchains\\OpenOrbis-llvm18\\OpenOrbis\\PS4Toolchain",
+    "SdkComplete": true,
+    "MissingSdkFiles": [],
+    "Clang": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.9f1\\Editor\\Data\\PlaybackEngines\\WebGLSupport\\BuildTools\\Emscripten\\llvm\\clang.exe",
+    "Linker": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.9f1\\Editor\\Data\\PlaybackEngines\\WebGLSupport\\BuildTools\\Emscripten\\llvm\\lld.exe",
+    "ReadObj": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.9f1\\Editor\\Data\\PlaybackEngines\\WebGLSupport\\BuildTools\\Emscripten\\llvm\\llvm-readobj.exe",
+    "LinkerFlavor": "gnu",
+    "GlobalEnvironmentModified": false
+  },
+  "HomebrewBlockers": [
+    "Selected orbis-win route has not run: WindowsLab, pinned runtime and matching complete Wine prefix are required. See Reports/orbis-win-preparation.json; native Unity PS4 support is not used by this route."
+  ],
+  "Files": 28919,
+  "SourceScripts": 1359,
+  "SceneAssets": 239,
+  "BuildSceneEntries": 242,
+  "UniqueBuildScenes": 239,
+  "DuplicateSceneEntries": [
+    {
+      "Name": "Assets/Scenes/1_WorldMap/1_Scenery/ChronicleCave_Floors/ChronicleCave_Floor_Preview.unity",
+      "Count": 2
+    },
+    {
+      "Name": "Assets/Scenes/2_Camp/2_Interface/Popup_BasicResourcesBundle.unity",
+      "Count": 2
+    },
+    {
+      "Name": "Assets/Scenes/3_Battlegrounds/1_Scenery/14_Halloween/Battleground_HauntedHouse_02.unity",
+      "Count": 2
+    }
+  ],
+  "MissingScenes": [],
+  "MetadataEntries": 41,
+  "MissingLocalFiles": [],
+  "EmptyBundles": [
+    "live_audioassetproviderprioritya.assetbundle",
+    "live_audioassetproviderpriorityb.assetbundle",
+    "live_audioassetproviderpriorityc.assetbundle",
+    "live_audioassetproviderpriorityd.assetbundle",
+    "live_audioassetproviderprioritye.assetbundle",
+    "live_alleventsassetprovider.assetbundle",
+    "live_boss_krakenbossassetprovider.assetbundle",
+    "live_boss_tinkerbossassetprovider.assetbundle",
+    "live_campaign_anniversaryassetprovider.assetbundle",
+    "live_campaign_christmasassetprovider.assetbundle",
+    "live_campaign_easterassetprovider.assetbundle",
+    "live_campaign_halloweenassetprovider.assetbundle",
+    "live_campaign_movieassetprovider.assetbundle",
+    "live_campaign_oktoberfestassetprovider.assetbundle",
+    "live_campaign_sportsassetprovider.assetbundle",
+    "live_campaign_valentineassetprovider.assetbundle",
+    "live_invasion_chinaassetprovider.assetbundle",
+    "live_invasion_ninjasassetprovider.assetbundle",
+    "live_invasion_piratesassetprovider.assetbundle",
+    "live_invasion_tinkerassetprovider.assetbundle",
+    "live_invasion_villainsassetprovider.assetbundle",
+    "live_invasion_zombiesassetprovider.assetbundle"
+  ],
+  "NativeDeclarations": [
+    {
+      "File": "Assets\\NGUI\\Editor\\FreeType.cs",
+      "Library": "FreeType"
+    },
+    {
+      "File": "Assets\\NGUI\\Editor\\FreeType.cs",
+      "Library": "kernel32"
+    },
+    {
+      "File": "Assets\\Scripts\\Assembly-CSharp\\DIContainerConfig.cs",
+      "Library": "chimera"
+    },
+    {
+      "File": "Assets\\Scripts\\Assembly-CSharp\\Rcs\\RCSSDKPINVOKE.cs",
+      "Library": "RCSSDK"
+    }
+  ],
+  "PS4InputProfileVerified": false,
+  "ProductWork": [
+    "Run import and full game compilation in the pinned editor.",
+    "Validate every Resources-based asset provider; empty legacy bundle placeholders do not prove the content is missing.",
+    "Validate controller bindings and replace prototype pointer navigation with contextual focus/target selection.",
+    "Implement per-user PS4 save-data integration and validate interruption recovery; desktop temp/flush/replace writes are not a console save backend.",
+    "Trace live native-service paths, configure console plugins, and test offline cold start.",
+    "Integrate and test user, trophy, suspend/resume, disconnected controller, and system UI behavior using platform documentation.",
+    "Measure frame times and memory on base PS4 hardware; 1080p/60 is a provisional target, not a measured result."
+  ],
+  "Evidence": "Static inventory only. This is not a Unity compilation, a PS4 build, or a certification result."
+}

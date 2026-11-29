@@ -1,0 +1,123 @@
+make: Entering directory '/opt/ps4-payload-sdk/libPS4'
+gcc -c -o build/barrier.o source/barrier.c -Iinclude -Os -std=c11 -ffunction-sections -fdata-sections -fno-builtin -nostartfiles -nostdlib -Wall -Wextra -masm=intel -march=btver2 -mtune=btver2 -m64 -mabi=sysv -mcmodel=small -fpie -fPIC
+gcc -c -o build/base64.o source/base64.c -Iinclude -Os -std=c11 -ffunction-sections -fdata-sections -fno-builtin -nostartfiles -nostdlib -Wall -Wextra -masm=intel -march=btver2 -mtune=btver2 -m64 -mabi=sysv -mcmodel=small -fpie -fPIC
+gcc -c -o build/camera.o source/camera.c -Iinclude -Os -std=c11 -ffunction-sections -fdata-sections -fno-builtin -nostartfiles -nostdlib -Wall -Wextra -masm=intel -march=btver2 -mtune=btver2 -m64 -mabi=sysv -mcmodel=small -fpie -fPIC
+gcc -c -o build/cfg.o source/cfg.c -Iinclude -Os -std=c11 -ffunction-sections -fdata-sections -fno-builtin -nostartfiles -nostdlib -Wall -Wextra -masm=intel -march=btver2 -mtune=btver2 -m64 -mabi=sysv -mcmodel=small -fpie -fPIC
+/tmp/ccYpnYdx.s: Assembler messages:
+/tmp/ccYpnYdx.s:8: Warning: mnemonic suffix used with `mov'
+/tmp/ccYpnYdx.s:8: Warning: NOTE: Such forms are deprecated and will be rejected by a future version of the assembler
+/tmp/ccYpnYdx.s:13: Warning: mnemonic suffix used with `mov'
+gcc -c -o build/debug.o source/debug.c -Iinclude -Os -std=c11 -ffunction-sections -fdata-sections -fno-builtin -nostartfiles -nostdlib -Wall -Wextra -masm=intel -march=btver2 -mtune=btver2 -m64 -mabi=sysv -mcmodel=small -fpie -fPIC
+gcc -c -o build/dump.o source/dump.c -Iinclude -Os -std=c11 -ffunction-sections -fdata-sections -fno-builtin -nostartfiles -nostdlib -Wall -Wextra -masm=intel -march=btver2 -mtune=btver2 -m64 -mabi=sysv -mcmodel=small -fpie -fPIC
+gcc -c -o build/eventflag.o source/eventflag.c -Iinclude -Os -std=c11 -ffunction-sections -fdata-sections -fno-builtin -nostartfiles -nostdlib -Wall -Wextra -masm=intel -march=btver2 -mtune=btver2 -m64 -mabi=sysv -mcmodel=small -fpie -fPIC
+/tmp/cc7QquDP.s: Assembler messages:
+/tmp/cc7QquDP.s:8: Warning: mnemonic suffix used with `mov'
+/tmp/cc7QquDP.s:8: Warning: NOTE: Such forms are deprecated and will be rejected by a future version of the assembler
+/tmp/cc7QquDP.s:13: Warning: mnemonic suffix used with `mov'
+gcc -c -o build/file.o source/file.c -Iinclude -Os -std=c11 -ffunction-sections -fdata-sections -fno-builtin -nostartfiles -nostdlib -Wall -Wextra -masm=intel -march=btver2 -mtune=btver2 -m64 -mabi=sysv -mcmodel=small -fpie -fPIC
+gcc -c -o build/jit.o source/jit.c -Iinclude -Os -std=c11 -ffunction-sections -fdata-sections -fno-builtin -nostartfiles -nostdlib -Wall -Wextra -masm=intel -march=btver2 -mtune=btver2 -m64 -mabi=sysv -mcmodel=small -fpie -fPIC
+gcc -c -o build/kernel.o source/kernel.c -Iinclude -Os -std=c11 -ffunction-sections -fdata-sections -fno-builtin -nostartfiles -nostdlib -Wall -Wextra -masm=intel -march=btver2 -mtune=btver2 -m64 -mabi=sysv -mcmodel=small -fpie -fPIC
+gcc -c -o build/libc.o source/libc.c -Iinclude -Os -std=c11 -ffunction-sections -fdata-sections -fno-builtin -nostartfiles -nostdlib -Wall -Wextra -masm=intel -march=btver2 -mtune=btver2 -m64 -mabi=sysv -mcmodel=small -fpie -fPIC
+/tmp/ccZ2p29y.s: Assembler messages:
+/tmp/ccZ2p29y.s:8: Warning: mnemonic suffix used with `mov'
+/tmp/ccZ2p29y.s:8: Warning: NOTE: Such forms are deprecated and will be rejected by a future version of the assembler
+/tmp/ccZ2p29y.s:13: Warning: mnemonic suffix used with `mov'
+/tmp/ccZ2p29y.s:18: Warning: mnemonic suffix used with `mov'
+/tmp/ccZ2p29y.s:23: Warning: mnemonic suffix used with `mov'
+gcc -c -o build/memory.o source/memory.c -Iinclude -Os -std=c11 -ffunction-sections -fdata-sections -fno-builtin -nostartfiles -nostdlib -Wall -Wextra -masm=intel -march=btver2 -mtune=btver2 -m64 -mabi=sysv -mcmodel=small -fpie -fPIC
+/tmp/ccHAtOwI.s: Assembler messages:
+gcc -c -o build/module.o source/module.c -Iinclude -Os -std=c11 -ffunction-sections -fdata-sections -fno-builtin -nostartfiles -nostdlib -Wall -Wextra -masm=intel -march=btver2 -mtune=btver2 -m64 -mabi=sysv -mcmodel=small -fpie -fPIC
+/tmp/ccHAtOwI.s:8: Warning: mnemonic suffix used with `mov'
+/tmp/ccHAtOwI.s:8: Warning: NOTE: Such forms are deprecated and will be rejected by a future version of the assembler
+/tmp/ccHAtOwI.s:13: Warning: mnemonic suffix used with `mov'
+/tmp/ccHAtOwI.s:18: Warning: mnemonic suffix used with `mov'
+/tmp/ccHAtOwI.s:23: Warning: mnemonic suffix used with `mov'
+/tmp/ccHAtOwI.s:28: Warning: mnemonic suffix used with `mov'
+/tmp/ccAG8rW2.s: Assembler messages:
+/tmp/ccHAtOwI.s:33: Warning: mnemonic suffix used with `mov'
+/tmp/ccAG8rW2.s:8: Warning: mnemonic suffix used with `mov'
+/tmp/ccAG8rW2.s:8: Warning: NOTE: Such forms are deprecated and will be rejected by a future version of the assembler
+/tmp/ccHAtOwI.s:38: Warning: mnemonic suffix used with `mov'
+/tmp/ccHAtOwI.s:43: Warning: mnemonic suffix used with `mov'
+/tmp/ccAG8rW2.s:13: Warning: mnemonic suffix used with `mov'
+/tmp/ccAG8rW2.s:18: Warning: mnemonic suffix used with `mov'
+/tmp/ccAG8rW2.s:23: Warning: mnemonic suffix used with `mov'
+/tmp/ccAG8rW2.s:28: Warning: mnemonic suffix used with `mov'
+/tmp/ccAG8rW2.s:33: Warning: mnemonic suffix used with `mov'
+gcc -c -o build/network.o source/network.c -Iinclude -Os -std=c11 -ffunction-sections -fdata-sections -fno-builtin -nostartfiles -nostdlib -Wall -Wextra -masm=intel -march=btver2 -mtune=btver2 -m64 -mabi=sysv -mcmodel=small -fpie -fPIC
+/tmp/ccAG8rW2.s:38: Warning: mnemonic suffix used with `mov'
+/tmp/ccAG8rW2.s:43: Warning: mnemonic suffix used with `mov'
+/tmp/ccAG8rW2.s:48: Warning: mnemonic suffix used with `mov'
+/tmp/ccAG8rW2.s:53: Warning: mnemonic suffix used with `mov'
+/tmp/ccAG8rW2.s:58: Warning: mnemonic suffix used with `mov'
+/tmp/ccAG8rW2.s:63: Warning: mnemonic suffix used with `mov'
+/tmp/ccAG8rW2.s:68: Warning: mnemonic suffix used with `mov'
+/tmp/ccAG8rW2.s:73: Warning: mnemonic suffix used with `mov'
+/tmp/ccAG8rW2.s:78: Warning: mnemonic suffix used with `mov'
+/tmp/ccAG8rW2.s:83: Warning: mnemonic suffix used with `mov'
+/tmp/ccAG8rW2.s:88: Warning: mnemonic suffix used with `mov'
+/tmp/ccAG8rW2.s:93: Warning: mnemonic suffix used with `mov'
+gcc -c -o build/pad.o source/pad.c -Iinclude -Os -std=c11 -ffunction-sections -fdata-sections -fno-builtin -nostartfiles -nostdlib -Wall -Wextra -masm=intel -march=btver2 -mtune=btver2 -m64 -mabi=sysv -mcmodel=small -fpie -fPIC
+/tmp/ccAG8rW2.s:98: Warning: mnemonic suffix used with `mov'
+/tmp/ccAG8rW2.s:103: Warning: mnemonic suffix used with `mov'
+/tmp/ccAG8rW2.s:108: Warning: mnemonic suffix used with `mov'
+/tmp/ccAG8rW2.s:113: Warning: mnemonic suffix used with `mov'
+gcc -c -o build/payload_utils.o source/payload_utils.c -Iinclude -Os -std=c11 -ffunction-sections -fdata-sections -fno-builtin -nostartfiles -nostdlib -Wall -Wextra -masm=intel -march=btver2 -mtune=btver2 -m64 -mabi=sysv -mcmodel=small -fpie -fPIC
+/tmp/cc0SEEqy.s: Assembler messages:
+/tmp/cc0SEEqy.s:8: Warning: mnemonic suffix used with `mov'
+/tmp/cc0SEEqy.s:8: Warning: NOTE: Such forms are deprecated and will be rejected by a future version of the assembler
+/tmp/cc0SEEqy.s:13: Warning: mnemonic suffix used with `mov'
+gcc -c -o build/pfs.o source/pfs.c -Iinclude -Os -std=c11 -ffunction-sections -fdata-sections -fno-builtin -nostartfiles -nostdlib -Wall -Wextra -masm=intel -march=btver2 -mtune=btver2 -m64 -mabi=sysv -mcmodel=small -fpie -fPIC
+gcc -c -o build/pkg.o source/pkg.c -Iinclude -Os -std=c11 -ffunction-sections -fdata-sections -fno-builtin -nostartfiles -nostdlib -Wall -Wextra -masm=intel -march=btver2 -mtune=btver2 -m64 -mabi=sysv -mcmodel=small -fpie -fPIC
+gcc -c -o build/proc.o source/proc.c -Iinclude -Os -std=c11 -ffunction-sections -fdata-sections -fno-builtin -nostartfiles -nostdlib -Wall -Wextra -masm=intel -march=btver2 -mtune=btver2 -m64 -mabi=sysv -mcmodel=small -fpie -fPIC
+/tmp/ccBXOroN.s: Assembler messages:
+/tmp/ccBXOroN.s:8: Warning: mnemonic suffix used with `mov'
+/tmp/ccBXOroN.s:8: Warning: NOTE: Such forms are deprecated and will be rejected by a future version of the assembler
+gcc -c -o build/pthread.o source/pthread.c -Iinclude -Os -std=c11 -ffunction-sections -fdata-sections -fno-builtin -nostartfiles -nostdlib -Wall -Wextra -masm=intel -march=btver2 -mtune=btver2 -m64 -mabi=sysv -mcmodel=small -fpie -fPIC
+gcc -c -o build/registry.o source/registry.c -Iinclude -Os -std=c11 -ffunction-sections -fdata-sections -fno-builtin -nostartfiles -nostdlib -Wall -Wextra -masm=intel -march=btver2 -mtune=btver2 -m64 -mabi=sysv -mcmodel=small -fpie -fPIC
+/tmp/ccWMgj6x.s: Assembler messages:
+gcc -c -o build/semaphore.o source/semaphore.c -Iinclude -Os -std=c11 -ffunction-sections -fdata-sections -fno-builtin -nostartfiles -nostdlib -Wall -Wextra -masm=intel -march=btver2 -mtune=btver2 -m64 -mabi=sysv -mcmodel=small -fpie -fPIC
+/tmp/ccWMgj6x.s:8: Warning: mnemonic suffix used with `mov'
+/tmp/ccWMgj6x.s:8: Warning: NOTE: Such forms are deprecated and will be rejected by a future version of the assembler
+gcc -c -o build/strings.o source/strings.c -Iinclude -Os -std=c11 -ffunction-sections -fdata-sections -fno-builtin -nostartfiles -nostdlib -Wall -Wextra -masm=intel -march=btver2 -mtune=btver2 -m64 -mabi=sysv -mcmodel=small -fpie -fPIC
+gcc -c -o build/sysutil.o source/sysutil.c -Iinclude -Os -std=c11 -ffunction-sections -fdata-sections -fno-builtin -nostartfiles -nostdlib -Wall -Wextra -masm=intel -march=btver2 -mtune=btver2 -m64 -mabi=sysv -mcmodel=small -fpie -fPIC
+/tmp/ccBSYn3s.s: Assembler messages:
+/tmp/ccBSYn3s.s:8: Warning: mnemonic suffix used with `mov'
+/tmp/ccBSYn3s.s:8: Warning: NOTE: Such forms are deprecated and will be rejected by a future version of the assembler
+/tmp/ccBSYn3s.s:13: Warning: mnemonic suffix used with `mov'
+/tmp/ccBSYn3s.s:18: Warning: mnemonic suffix used with `mov'
+/tmp/ccBSYn3s.s:23: Warning: mnemonic suffix used with `mov'
+/tmp/ccBSYn3s.s:28: Warning: mnemonic suffix used with `mov'
+/tmp/ccBSYn3s.s:33: Warning: mnemonic suffix used with `mov'
+/tmp/ccBSYn3s.s:38: Warning: mnemonic suffix used with `mov'
+gcc -c -o build/unknown.o source/unknown.c -Iinclude -Os -std=c11 -ffunction-sections -fdata-sections -fno-builtin -nostartfiles -nostdlib -Wall -Wextra -masm=intel -march=btver2 -mtune=btver2 -m64 -mabi=sysv -mcmodel=small -fpie -fPIC
+/tmp/ccfc0uVF.s: Assembler messages:
+/tmp/ccfc0uVF.s:8: Warning: mnemonic suffix used with `mov'
+/tmp/ccfc0uVF.s:8: Warning: NOTE: Such forms are deprecated and will be rejected by a future version of the assembler
+/tmp/ccfc0uVF.s:13: Warning: mnemonic suffix used with `mov'
+gcc -c -o build/usb.o source/usb.c -Iinclude -Os -std=c11 -ffunction-sections -fdata-sections -fno-builtin -nostartfiles -nostdlib -Wall -Wextra -masm=intel -march=btver2 -mtune=btver2 -m64 -mabi=sysv -mcmodel=small -fpie -fPIC
+gcc -c -o build/zlib.o source/zlib.c -Iinclude -Os -std=c11 -ffunction-sections -fdata-sections -fno-builtin -nostartfiles -nostdlib -Wall -Wextra -masm=intel -march=btver2 -mtune=btver2 -m64 -mabi=sysv -mcmodel=small -fpie -fPIC
+gcc -c -o build/syscall.o source/syscall.s -Iinclude -Os -std=c11 -ffunction-sections -fdata-sections -fno-builtin -nostartfiles -nostdlib -Wall -Wextra -masm=intel -march=btver2 -mtune=btver2 -m64 -mabi=sysv -mcmodel=small -fpie -fPIC
+source/syscall.s: Assembler messages:
+source/syscall.s:25: Warning: mnemonic suffix used with `mov'
+source/syscall.s:25: Warning: NOTE: Such forms are deprecated and will be rejected by a future version of the assembler
+source/syscall.s:26: Warning: mnemonic suffix used with `mov'
+/tmp/ccHSc4SV.s: Assembler messages:
+include/payload_utils.h:113: Warning: mnemonic suffix used with `mov'
+include/payload_utils.h:113: Warning: NOTE: Such forms are deprecated and will be rejected by a future version of the assembler
+include/payload_utils.h:121: Warning: mnemonic suffix used with `mov'
+include/payload_utils.h:121: Warning: mnemonic suffix used with `mov'
+include/payload_utils.h:113: Warning: mnemonic suffix used with `mov'
+include/payload_utils.h:121: Warning: mnemonic suffix used with `mov'
+include/payload_utils.h:121: Warning: mnemonic suffix used with `mov'
+include/payload_utils.h:113: Warning: mnemonic suffix used with `mov'
+include/payload_utils.h:121: Warning: mnemonic suffix used with `mov'
+include/payload_utils.h:121: Warning: mnemonic suffix used with `mov'
+include/payload_utils.h:113: Warning: mnemonic suffix used with `mov'
+include/payload_utils.h:121: Warning: mnemonic suffix used with `mov'
+include/payload_utils.h:121: Warning: mnemonic suffix used with `mov'
+include/payload_utils.h:113: Warning: mnemonic suffix used with `mov'
+include/payload_utils.h:121: Warning: mnemonic suffix used with `mov'
+include/payload_utils.h:121: Warning: mnemonic suffix used with `mov'
+ar rcs libPS4.a  build/barrier.o  build/base64.o  build/camera.o  build/cfg.o  build/debug.o  build/dump.o  build/eventflag.o  build/file.o  build/jit.o  build/kernel.o  build/libc.o  build/memory.o  build/module.o  build/network.o  build/pad.o  build/payload_utils.o  build/pfs.o  build/pkg.o  build/proc.o  build/pthread.o  build/registry.o  build/semaphore.o  build/strings.o  build/sysutil.o  build/unknown.o  build/usb.o  build/zlib.o  build/syscall.o
+make: Leaving directory '/opt/ps4-payload-sdk/libPS4'

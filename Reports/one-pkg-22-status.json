@@ -1,0 +1,25 @@
+{
+  "GeneratedUtc": "2026-11-28T21:10:00Z",
+  "Status": "implemented-built-uploaded-gameplay-unverified",
+  "UserRequest": "Every pig and bird must get a focus outline, and every usable elixir button (including buyable ones) must be selectable.",
+  "RootCauses": [
+    "ConsoleControls.DrawTarget returned early for characters that could not act, which excluded pigs from outlines.",
+    "ConsumableBattleButtonController.PortHasConsumable required an owned item, so elixirs available only through an instant-buy offer were not added as focus targets."
+  ],
+  "Fixes": [
+    "DrawTarget now draws an outline for every target that has a character, consumable, button, camp or level.",
+    "PortHasConsumable accepts an owned consumable OR an instant-buy offer; PortUseOn accepts a screen position and uses OnDragRelease for buyable elixirs.",
+    "ConsoleControls passes the focused target's screen position when applying an elixir."
+  ],
+  "StaticChecks": {
+    "UnityBuild": "Reports/build-WindowsLab-01be545cf27b4aa097beb1d8ed01778b.log: built, ExitCode 0, Unity 2021.3.6f1",
+    "PackageValidation": "PkgTool digest and metadata passed; 792 player files"
+  },
+  "Package": {
+    "Path": "Artifacts\\AngryBirdsEpic-PS4-OnePkg-22.pkg",
+    "SHA256": "CF7729C849B9F1B65ECFD1DBA727543DFDA104692C26201041CB87E52CF16526",
+    "Bytes": 2143879168,
+    "ConsoleFileSizeConfirmed": true
+  },
+  "PS4HardwareObservation": "Not performed; needs install of v22 and visual check of outlines."
+}

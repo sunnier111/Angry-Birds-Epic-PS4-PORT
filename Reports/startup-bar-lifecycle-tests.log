@@ -1,0 +1,8 @@
+PASS edition screen is visible before the core exists
+PASS original startup UI keeps the edition screen active while initialization runs
+PASS core readiness alone does not hide a still-active startup
+PASS layout pass cannot consume the final completion render
+PASS completed startup is presented once at full progress
+PASS gameplay no longer receives the edition background
+PASS later native loading cannot reactivate the edition background
+7 startup lifecycle checks passed; actual view and progress state, controlled Unity and original UI boundaries.

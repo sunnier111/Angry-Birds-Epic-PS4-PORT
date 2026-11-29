@@ -1,0 +1,21 @@
+PW_REPORT/1 build=GLDS10043-02.99-profile-parser-fix profile=launcher cycle=0 pid=4358 time=1795389832
+REC seq=1 t=0.018553793 PW_WINE64 hid preload libSceKeyboard id=0x106 status=0 handle=129
+REC seq=2 t=0.020536084 PW_WINE64 osk preload libSceImeDialog id=0x96 status=0 handle=130 flexible_free=449536K->449536K
+REC seq=3 t=0.020697250 PW_WINE64 settings status=1 log=-1 server=-:9300 wine_log=0 wait_watchdog=0 gpu_hang_report=0 update_check=1
+REC seq=4 t=0.020703663 PW_WINE64 data_mount data_before=1 elevated_before=1 helper_completed=0 helper_errno=0 data_after=1 elevated_after=1 waited_ms=0 settled_ms=0 root=/data/prospero-win
+REC seq=5 t=0.020785500 PW_WINE64 library status=not-found listed_by=0 scan_errno=2 entries=0 games=0 root=/data/prospero-win
+REC seq=6 t=0.022601249 PW_WINE64 build_marker=GLDS10043-02.99-profile-parser-fix
+REC seq=7 t=0.022606661 PW_WINE64 title=GLDS10043 from=appinfo root=/data/prospero-win
+REC seq=8 t=0.022613917 PW_WINE64 args argc=1 mode=launcher profile=- cycle=0 refused=0
+REC seq=9 t=0.051598355 PW_WINE64 presets installed=6 to /data/prospero-win/input
+REC seq=10 t=0.052371944 PW_WINE64 hid keyboard module=0x81 init=0 open=0x1530700 user=360473878
+REC seq=11 t=0.052378056 PW_WINE64 hid mouse module=0xffffffff init=0xffffffff open=0xffffffff merged=0 user=360473878
+REC seq=12 t=0.052413319 PW_WINE64 osk keyboard module=0x82 ready=1 user=360473878
+REC seq=13 t=0.052419738 PW_WINE64 launcher video=ok pad=ok hid=ok frame=1 apps=0 cycle=0 refused=0 script=0
+REC seq=14 t=0.354765751 PW_WINE64 update check: running 0.0.8, up to date
+REC seq=15 t=26.333157280 PW_WINE64 osk keyboard common=0
+REC seq=16 t=26.418076815 PW_WINE64 osk keyboard shown=1 init=0
+REC seq=17 t=32.956252696 PW_WINE64 osk keyboard ended result=0 outcome=0 characters=0
+REC seq=18 t=77.270342280 PW_WINE64 osk keyboard shown=1 init=0
+REC seq=19 t=86.005223317 PW_WINE64 osk keyboard ended result=0 outcome=1 characters=0
+REC seq=20 t=87.334595658 PW_WINE64 osk keyboard shown=1 init=0

@@ -1,0 +1,24 @@
+{
+  "GeneratedUtc": "2026-11-28T21:45:00Z",
+  "Status": "implemented-built-uploaded-gameplay-unverified",
+  "UserRequests": [
+    "Brute pig still has no outline",
+    "Hold L2 on a level to see its information"
+  ],
+  "RootCauseForBrute": "The oversized-outline guard added to suppress the dark band also skipped the large on-screen bounds of boss pigs such as Brute.",
+  "Fixes": [
+    "ConsoleSelectionVisual.DrawOutline takes allowLarge; character outlines pass true, so big pigs and birds are outlined while oversized UI widgets remain suppressed.",
+    "ConsoleControls shows a level info panel while L2 (H) is held on a focused hotspot: stage name via HotspotGameData.StageName, description via hotspot_tt_battleground, reward label via hotspot_battle_reward."
+  ],
+  "StaticChecks": {
+    "UnityBuild": "Reports/build-WindowsLab-cc4efaa27ba8487a8c77c71c003105a3.log: built, ExitCode 0, Unity 2021.3.6f1",
+    "PackageValidation": "PkgTool digest and metadata passed; 792 player files"
+  },
+  "Package": {
+    "Path": "Artifacts\\AngryBirdsEpic-PS4-OnePkg-23.pkg",
+    "SHA256": "93C4D6149560E666E0B226FCCB21A16F443F76EBEC79A8E18E4F99A27AC8B4A8",
+    "Bytes": 2143879168,
+    "ConsoleFileSizeConfirmed": true
+  },
+  "Honesty": "Not verified on PS4 hardware; needs install of v23 and visual check."
+}

@@ -1,0 +1,26 @@
+{
+  "UserObservation": "User confirmed package installed and launcher opens on television",
+  "Listings": {
+    "/user/app/GLDS10043": [
+      "drwx------ 2 0 0 512 Nov 22 2026 .",
+      "drwx------ 20 0 0 512 Nov 22 2026 ..",
+      "-rwxrwx--- 1 0 0 532414464 Nov 22 2026 app.pkg",
+      "-rwxrwxrwx 1 0 0 1304 Nov 22 2026 app.pbm",
+      "-rwxrwxrwx 1 0 0 1304 Nov 22 2026 app.pbm.backup",
+      "-rwxrwxrwx 1 0 0 224 Nov 22 2026 app.json",
+      "-rwxrwxrwx 1 0 0 275 Nov 22 2026 app.xml"
+    ],
+    "/data/prospero-win": [
+      "drwxrwxrwx 4 1 0 512 Nov 22 2026 .",
+      "drwxrwxrwx 15 0 0 512 Nov 22 2026 ..",
+      "drwxrwxrwx 2 1 0 512 Nov 22 2026 logs",
+      "drwxrwxrwx 2 1 0 512 Nov 22 2026 input"
+    ],
+    "/data/prospero-win/logs": [
+      "drwxrwxrwx 2 1 0 512 Nov 22 2026 .",
+      "drwxrwxrwx 4 1 0 512 Nov 22 2026 ..",
+      "-rw-rw-rw- 1 1 0 2009 Nov 22 2026 session-0.log",
+      "-rw-rw-rw- 1 1 0 2 Nov 22 2026 next.txt"
+    ]
+  }
+}

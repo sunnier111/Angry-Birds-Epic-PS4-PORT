@@ -1,0 +1,31 @@
+{
+  "GeneratedUtc": "2026-11-26T18:50:00Z",
+  "Status": "implemented-built-uploaded-gameplay-unverified",
+  "UserRequests": [
+    "Graph update",
+    "Remove the two real-money Lucky Coin offers from the shop",
+    "Make elixir usable on birds in console mode",
+    "Add a console/free navigation toggle shown in the bottom Angry Birds-font hint bar; right stick = cursor, left stick = map pan"
+  ],
+  "Graph": "graphify --update (code-only, GRAPHIFY_BACKEND=none), then cluster-only: 976 nodes, 1518 edges, 91 communities; GRAPH_REPORT.md and graph.html regenerated.",
+  "Implementation": [
+    "DIContainerBalancing.ApplyPortShopOfferFixes removes PremiumShopOffer records offer_lucky_coins_4, _5, _bf1, _bf2 (1,400 / 3,350 real-money offers and their sale variants).",
+    "ConsoleControls: when an elixir is pending, birds are added as focus targets even when covered by the consumable-bar UI or flagged as not action-capable; X applies the elixir via the game's own ConsumableClickedForCombatant path, O cancels.",
+    "PortInputDriver: R3 (or F9 on desktop) toggles console focus navigation vs free navigation. Free mode shows the cursor and the hint 'R3 / F9: Console mode  Right stick: Cursor  Left stick: Map' in the Angry Birds font.",
+    "InputManager gains EpicPort Free Cursor X/Y on joystick axes 2/3 (right stick); PortInput uses them in free mode. DragController.PortPan moves the map with the left stick in free mode.",
+    "Console-mode hint bar now shows 'R3: Free' on all lines."
+  ],
+  "StaticChecks": {
+    "UnityBuild": "Reports/build-WindowsLab-3bc4101d0c874d2a8cd29e451fea9389.log: built, ExitCode 0, Unity 2021.3.6f1",
+    "PackageValidation": "PkgTool digest and outer metadata passed; 792 player files"
+  },
+  "Package": {
+    "Path": "Artifacts\\AngryBirdsEpic-PS4-OnePkg-9.pkg",
+    "SHA256": "6F183A3C14A7A212A853F942815CF252594C2CAE6580447D0398EBAE089388C5",
+    "Bytes": 2143879168,
+    "ConsoleFileSizeConfirmed": 2143879168,
+    "SHAReadback": "not performed"
+  },
+  "DesktopPlayTesting": "Not performed",
+  "PS4HardwareObservation": "Not performed; needs install of v9 and gameplay check of shop, elixir targeting and R3 toggle."
+}

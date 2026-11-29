@@ -1,0 +1,37 @@
+{
+  "SceneSHA256": "A71B6FBBEABDEA9F0BC5F5764A89871AE8573CAEA89BAC28099380090118A534",
+  "FontProviders": [
+    "JapaneseFontAssetProvider",
+    "KoreanFontAssetProvider",
+    "SimplifiedChineseFontAssetProvider",
+    "TraditionalChineseFontAssetProvider"
+  ],
+  "FirstRuntimeLookupKeys": [
+    "IBundles/live_japanesefontassetprovider.assetbundle/Prefab/japanese_large",
+    "IBundles/live_japanesefontassetprovider.assetbundle/Prefab/japanese_medium",
+    "IBundles/live_japanesefontassetprovider.assetbundle/Prefab/japanese_small",
+    "IBundles/live_koreanfontassetprovider.assetbundle/Prefab/korean_large",
+    "IBundles/live_koreanfontassetprovider.assetbundle/Prefab/korean_medium",
+    "IBundles/live_koreanfontassetprovider.assetbundle/Prefab/korean_small",
+    "IBundles/live_simplifiedchinesefontassetprovider.assetbundle/Prefab/chinese_simplified_large",
+    "IBundles/live_simplifiedchinesefontassetprovider.assetbundle/Prefab/chinese_simplified_medium",
+    "IBundles/live_simplifiedchinesefontassetprovider.assetbundle/Prefab/chinese_simplified_small",
+    "IBundles/live_traditionalchinesefontassetprovider.assetbundle/Prefab/chinese_traditional_large",
+    "IBundles/live_traditionalchinesefontassetprovider.assetbundle/Prefab/chinese_traditional_medium",
+    "IBundles/live_traditionalchinesefontassetprovider.assetbundle/Prefab/chinese_traditional_small"
+  ],
+  "ResolvedVariants": 12,
+  "LoadingType": "FromBundle (2), Resources IBundles adapter",
+  "LanguageSets": {
+    "Korean": 7,
+    "Chinese__Simplified_": 7,
+    "Chinese__Traditional_": 7,
+    "Japanese": 7,
+    "Russian": 7
+  },
+  "SharedBaseFontTargets": 7,
+  "Verified": true,
+  "UnityImported": false,
+  "GlyphRenderingAndCoverageTested": false,
+  "Limitation": "Static scene/provider/resource/TTF-reference checks; not a Unity import, glyph render, or PS4 observation."
+}

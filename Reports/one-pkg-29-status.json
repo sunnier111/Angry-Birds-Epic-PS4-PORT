@@ -1,0 +1,23 @@
+{
+  "GeneratedUtc": "2026-11-29T00:10:00Z",
+  "Status": "implemented-built-uploaded-gameplay-unverified",
+  "UserReport": "Chuck's outline glitched after using the chili (rage) potion.",
+  "LikelyCause": "The outline region was computed from every child renderer; chili effects add particle renderers with large/animated bounds, which distorted the contour region and mask.",
+  "Fixes": [
+    "Character outlines now compute their region from the character's collider bounds instead of child renderer bounds.",
+    "ParticleSystemRenderer instances are excluded from both the region calculation and the contour mask.",
+    "Oversized-region guard remains relaxed for characters, so large pigs are still outlined."
+  ],
+  "StaticChecks": {
+    "UnityBuild": "Reports/build-WindowsLab-5486d6b8004c429a8a25b515a4aed99c.log: built, ExitCode 0, Unity 2021.3.6f1",
+    "PreparationGuard": "6/6 pass; OnScreenDebugLog patch made idempotent",
+    "PackageValidation": "PkgTool digest and metadata passed; 792 player files"
+  },
+  "Package": {
+    "Path": "Artifacts\\AngryBirdsEpic-PS4-OnePkg-29.pkg",
+    "SHA256": "B728C664BC695426701D52EDA0D1A8B6EBD8B2EA87A7799B9D790E2A8C9F5377",
+    "Bytes": 2143879168,
+    "ConsoleFileSizeConfirmed": true
+  },
+  "PS4HardwareObservation": "Not performed; needs install of v29 and chili-use check."
+}

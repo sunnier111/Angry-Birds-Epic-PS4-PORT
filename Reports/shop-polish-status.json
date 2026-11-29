@@ -1,0 +1,12 @@
+{
+ "Status":"implementation-and-regression-checks-passed-awaiting-player-test",
+ "UserVideo":"C:/Users/brun1/Downloads/20261124_151215_00396913.mp4",
+ "ObservedVideo":"Focus disappears in shop; offers leave their panel while switching categories. Video alone does not identify console hardware.",
+ "ReproducedFailures":"Reports/shop-polish-red.log: shop can select a world map hotspot beneath the shop; acting bird initially keeps the idle white outline",
+ "Implementation":["Shop owns focus and excludes underlying world/camp/global controls", "Shop animation and index transition block controller confirms", "Offscreen offer buttons participate in horizontal selection and are revealed via the native scroll view with zero vertical movement", "Focused acting bird is cyan immediately after confirmation", "Button radius increases from 3 to 4 screen pixels with a circular contour; alpha threshold excludes faint shadows"],
+ "Checks":{"ControlFlow":"17/17","Focus":"20/20","Cutscene":"11/11","PreparationGuard":"6/6","AdaptationHashes":"33/33"},
+ "Boundary":"Control flow uses the real ConsoleControls class with controlled Unity/game/visual boundaries; GPU rendering and a real shop player require separate checks",
+ "ReferenceModified":false,
+ "ExistingEpicPCProfileModified":false,
+ "PS4HardwareTest":"not performed for this build"
+}

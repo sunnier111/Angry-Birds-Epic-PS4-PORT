@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GameDir Condition="'$(GameDir)' == ''">../../Game</GameDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(GameDir)/Assets/Scripts/Patch/AssetsServiceLocalImpl.cs" Link="AssetsServiceLocalImpl.cs" />
+    <Compile Include="$(GameDir)/Assets/Scripts/Patch/LocalAssets.cs" Link="LocalAssets.cs" />
+    <Compile Include="$(GameDir)/Assets/Scripts/Assembly-CSharp/IAssetsService.cs" Link="IAssetsService.cs" />
+    <Compile Include="$(GameDir)/Assets/Scripts/Assembly-CSharp/SkynestAssets.cs" Link="SkynestAssets.cs" />
+    <Compile Include="$(GameDir)/Assets/Scripts/Assembly-CSharp/SkynestMetaDataCache.cs" Link="SkynestMetaDataCache.cs" />
+    <Compile Include="$(GameDir)/Assets/Scripts/Assembly-CSharp/AssetInfoExtensions.cs" Link="AssetInfoExtensions.cs" />
+    <Reference Include="ABHSharedClient"><HintPath>$(GameDir)/Assets/Plugins/ABHSharedClient.dll</HintPath></Reference>
+    <Reference Include="ABH.Chimera.Library.Components"><HintPath>$(GameDir)/Assets/Plugins/ABH.Chimera.Library.Components.dll</HintPath></Reference>
+  </ItemGroup>
+</Project>

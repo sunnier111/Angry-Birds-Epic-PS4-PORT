@@ -1,0 +1,48 @@
+{
+  "GeneratedUtc": "2026-11-22T11:19:30.8011335Z",
+  "Boundary": "Real linked StorageUnityImpl; .NET 8 host filesystem; Unity path and PlayerPrefs test doubles",
+  "Checks": 8,
+  "Failures": 0,
+  "Results": [
+    {
+      "Name": "persistent strings, Unicode, overwrite and empty value",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "numbers survive Polish to English locale change",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "legacy decimal comma is never treated as thousands",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "legacy preferences fallback and deletion",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "failed UTF-8 write leaves the previous profile intact",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "failed replacement leaves the previous profile intact",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "keys cannot escape the preference directory",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "reset clears nonempty preferences and preserves neighboring data",
+      "Passed": true,
+      "Error": null
+    }
+  ]
+}

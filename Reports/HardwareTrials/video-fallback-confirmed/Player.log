@@ -1,0 +1,365 @@
+Mono path[0] = 'C:/Games/EpicPortLab/EpicPortLab_Data/Managed'
+Mono config path = 'C:/Games/EpicPortLab/MonoBleedingEdge/etc'
+GetIpAddrTable failed with error 2
+Error: Operation has failed with error 0x2: File not found.
+
+Found NO interfaces on host .
+GetIpAddrTable failed with error 2
+Error: Operation has failed with error 0x2: File not found.
+
+Multi-casting "[IP] 0.0.0.0 [Port] 55416 [Flags] 2 [Guid] 1275320332 [EditorId] 112177574 [Version] 1048832 [Id] WindowsPlayer(2,PS5) [Debug] 1 [PackageName] WindowsPlayer [ProjectName] EpicPortLab" to [225.0.0.222:54997]...
+Starting managed debugger on port 56332
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=0.0.0.0:56332
+JobSystem: Creating JobQueue using job-worker-count value 1
+Initialize engine version: 2021.3.6f1 (7da38d85baf6)
+[Subsystems] Discovering subsystems at path C:/Games/EpicPortLab/EpicPortLab_Data/UnitySubsystems
+Forcing GfxDevice: Direct3D 11
+GfxDevice: creating device client; threaded=1; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: PS5 (ID=0x9920)
+    Vendor:   ATI
+    VRAM:     1344 MB
+    Driver:   35.0.21025.1024
+Begin MonoManager ReloadAssembly
+- Completed reload, in  1.532 seconds
+<RI> Initializing input.
+<RI> Input initialized.
+<RI> Initialized touch support.
+UnloadTime: 2.791700 ms
+20:43:59.678241: [Version] Versionnumber for this build is 2.0.25241.4080
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DebugLog:Log (object) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:21)
+Version:Init () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/Version.cs:85)
+ContentLoader:Awake () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:1304)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 21)
+
+20:44:00.350818: [ContentLoader] Start...
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DebugLog:Log (System.Type,string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:16)
+ContentLoader/<Start>d__77:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:293)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 16)
+
+20:44:00.373064: [ABHLocaService] InjectLocaAsset
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DebugLog:Log (System.Type,string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:16)
+ABHLocaService:InjectLocaAsset (System.Collections.Generic.List`1<UnityEngine.TextAsset>) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABHLocaService.cs:102)
+ContentLoader/<Start>d__77:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:296)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 16)
+
+20:44:00.373723: [ProtobufSerializedLocaLoaderImpl] InjectLocaAsset
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DebugLog:Log (System.Type,string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:16)
+ProtobufSerializedLocaLoaderImpl:InjectLocaAsset (System.Collections.Generic.List`1<UnityEngine.TextAsset>) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ProtobufSerializedLocaLoaderImpl.cs:44)
+ABHLocaService:InjectLocaAsset (System.Collections.Generic.List`1<UnityEngine.TextAsset>) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABHLocaService.cs:103)
+ContentLoader/<Start>d__77:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:296)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 16)
+
+20:44:00.387836: [ABHLocaService] System language is: English
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DebugLog:Log (System.Type,string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:16)
+ABHLocaService:InitDefaultLoca (UnityEngine.MonoBehaviour,string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABHLocaService.cs:133)
+ContentLoader/<Start>d__77:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:298)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 16)
+
+20:44:00.390055: [ABHLocaService] CurrentLanguageKey is: English
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DebugLog:Log (System.Type,string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:16)
+ABHLocaService:InitDefaultLoca (UnityEngine.MonoBehaviour,string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABHLocaService.cs:174)
+ContentLoader/<Start>d__77:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:298)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 16)
+
+20:44:00.393358: [ABHLocaService] Sync loading loca for: English
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DebugLog:Log (System.Type,string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:16)
+ABHLocaService:LoadLocaSync (string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABHLocaService.cs:120)
+ABHLocaService:InitDefaultLoca (UnityEngine.MonoBehaviour,string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABHLocaService.cs:186)
+ContentLoader/<Start>d__77:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:298)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 16)
+
+20:44:00.395740: [ProtobufSerializedLocaLoaderImpl] Loading loca: English
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DebugLog:Log (System.Type,string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:16)
+ProtobufSerializedLocaLoaderImpl:Load (string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ProtobufSerializedLocaLoaderImpl.cs:61)
+ABHLocaService:LoadLocaSync (string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABHLocaService.cs:121)
+ABHLocaService:InitDefaultLoca (UnityEngine.MonoBehaviour,string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABHLocaService.cs:186)
+ContentLoader/<Start>d__77:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:298)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 16)
+
+20:44:00.396348: [ProtobufSerializedLocaLoaderImpl] Found matching loca: English
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DebugLog:Log (System.Type,string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:16)
+ProtobufSerializedLocaLoaderImpl:Load (string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ProtobufSerializedLocaLoaderImpl.cs:82)
+ABHLocaService:LoadLocaSync (string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABHLocaService.cs:121)
+ABHLocaService:InitDefaultLoca (UnityEngine.MonoBehaviour,string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABHLocaService.cs:186)
+ContentLoader/<Start>d__77:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:298)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 16)
+
+20:44:00.517495: Deserialize to type SerializedLocalizedTexts
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DebugLog:Log (object) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:21)
+BinarySerializerProtoBufPrecompiledImpl:Deserialize<ABH.Shared.Models.SerializedLocalizedTexts> (byte[]) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BinarySerializerProtoBufPrecompiledImpl.cs:31)
+ProtobufSerializedLocaLoaderImpl:Load (string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ProtobufSerializedLocaLoaderImpl.cs:92)
+ABHLocaService:LoadLocaSync (string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABHLocaService.cs:121)
+ABHLocaService:InitDefaultLoca (UnityEngine.MonoBehaviour,string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABHLocaService.cs:186)
+ContentLoader/<Start>d__77:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:298)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 21)
+
+20:44:00.623801: [ABHLocaService] Loca fully initialized. Loaded 5603 entries.
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DebugLog:Log (System.Type,string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:16)
+ABHLocaService:LoadLocaSync (string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABHLocaService.cs:122)
+ABHLocaService:InitDefaultLoca (UnityEngine.MonoBehaviour,string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABHLocaService.cs:186)
+ContentLoader/<Start>d__77:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:298)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 16)
+
+20:44:00.926024: [ContentLoader] StartWithDeviceCompatibilityCheck
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DebugLog:Log (object) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:21)
+ContentLoader:StartWithDeviceCompatibilityCheck () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:331)
+ContentLoader/<Start>d__77:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:308)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 21)
+
+20:44:00.927265: [ContentLoader] Starting HasNetworkConnectionCoroutine
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DebugLog:Log (object) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:21)
+ContentLoader:PrepareInternetConnectivityCheck (System.Action) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:409)
+ContentLoader:StartWithDeviceCompatibilityCheck () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:340)
+ContentLoader/<Start>d__77:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:308)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 21)
+
+20:44:00.928663: [ContentLoader] InitialInternetConnectivityCheck
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DebugLog:Log (object) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:21)
+ContentLoader/<DoInitialInternetConnectivityCheckAndGetServerTime>d__87:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:417)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+ContentLoader:PrepareInternetConnectivityCheck (System.Action) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:410)
+ContentLoader:StartWithDeviceCompatibilityCheck () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:340)
+ContentLoader/<Start>d__77:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:308)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 21)
+
+20:44:00.932013: [ContentLoader] StartWithInternetConnection
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DebugLog:Log (object) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:21)
+ContentLoader:StartWithInternetConnection () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:391)
+ContentLoader/<>c__DisplayClass87_0:<DoInitialInternetConnectivityCheckAndGetServerTime>b__0 (Chimera.Library.Components.Models.WebRequest,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:425)
+NetworkStatusServiceNull/<CheckInternetAvailability>d__16:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/NetworkStatusServiceNull.cs:25)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+ContentLoader/<DoInitialInternetConnectivityCheckAndGetServerTime>d__87:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:421)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+ContentLoader:PrepareInternetConnectivityCheck (System.Action) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:410)
+ContentLoader:StartWithDeviceCompatibilityCheck () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:340)
+ContentLoader/<Start>d__77:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:308)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 21)
+
+20:44:00.935592: [BeaconConnectionMgr] Init
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DebugLog:Log (System.Type,string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:16)
+BeaconConnectionMgr:Init (IMonoBehaviourContainer) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BeaconConnectionMgr.cs:58)
+ContentLoader:StartWithInternetConnection () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:396)
+ContentLoader/<>c__DisplayClass87_0:<DoInitialInternetConnectivityCheckAndGetServerTime>b__0 (Chimera.Library.Components.Models.WebRequest,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:425)
+NetworkStatusServiceNull/<CheckInternetAvailability>d__16:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/NetworkStatusServiceNull.cs:25)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+ContentLoader/<DoInitialInternetConnectivityCheckAndGetServerTime>d__87:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:421)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+ContentLoader:PrepareInternetConnectivityCheck (System.Action) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:410)
+ContentLoader:StartWithDeviceCompatibilityCheck () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:340)
+ContentLoader/<Start>d__77:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:308)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 16)
+
+20:44:00.937310: [BeaconConnectionMgr] ConnectToRovioId. Initializing RCSSDK...
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DebugLog:Log (System.Type,string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:16)
+BeaconConnectionMgr:Init (IMonoBehaviourContainer) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BeaconConnectionMgr.cs:62)
+ContentLoader:StartWithInternetConnection () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:396)
+ContentLoader/<>c__DisplayClass87_0:<DoInitialInternetConnectivityCheckAndGetServerTime>b__0 (Chimera.Library.Components.Models.WebRequest,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:425)
+NetworkStatusServiceNull/<CheckInternetAvailability>d__16:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/NetworkStatusServiceNull.cs:25)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+ContentLoader/<DoInitialInternetConnectivityCheckAndGetServerTime>d__87:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:421)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+ContentLoader:PrepareInternetConnectivityCheck (System.Action) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:410)
+ContentLoader:StartWithDeviceCompatibilityCheck () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:340)
+ContentLoader/<Start>d__77:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:308)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 16)
+
+20:44:00.938488: [AdjustServiceNullImpl] NullImpl Init
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DebugLog:Log (System.Type,string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:16)
+AdjustServiceNullImpl:Init () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/AdjustServiceNullImpl.cs:5)
+BeaconConnectionMgr:Init (IMonoBehaviourContainer) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BeaconConnectionMgr.cs:82)
+ContentLoader:StartWithInternetConnection () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:396)
+ContentLoader/<>c__DisplayClass87_0:<DoInitialInternetConnectivityCheckAndGetServerTime>b__0 (Chimera.Library.Components.Models.WebRequest,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:425)
+NetworkStatusServiceNull/<CheckInternetAvailability>d__16:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/NetworkStatusServiceNull.cs:25)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+ContentLoader/<DoInitialInternetConnectivityCheckAndGetServerTime>d__87:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:421)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+ContentLoader:PrepareInternetConnectivityCheck (System.Action) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:410)
+ContentLoader:StartWithDeviceCompatibilityCheck () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:340)
+ContentLoader/<Start>d__77:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:308)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 16)
+
+20:44:00.939501: [ComScoreServiceNullImpl] NullImpl Init
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DebugLog:Log (System.Type,string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:16)
+ComScoreServiceNullImpl:Init () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ComScoreServiceNullImpl.cs:5)
+BeaconConnectionMgr:Init (IMonoBehaviourContainer) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BeaconConnectionMgr.cs:83)
+ContentLoader:StartWithInternetConnection () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:396)
+ContentLoader/<>c__DisplayClass87_0:<DoInitialInternetConnectivityCheckAndGetServerTime>b__0 (Chimera.Library.Components.Models.WebRequest,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:425)
+NetworkStatusServiceNull/<CheckInternetAvailability>d__16:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/NetworkStatusServiceNull.cs:25)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+ContentLoader/<DoInitialInternetConnectivityCheckAndGetServerTime>d__87:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:421)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+ContentLoader:PrepareInternetConnectivityCheck (System.Action) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:410)
+ContentLoader:StartWithDeviceCompatibilityCheck () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:340)
+ContentLoader/<Start>d__77:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:308)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 16)
+
+20:44:00.940538: [BeaconConnectionMgr] Initialization successful: True
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DebugLog:Log (System.Type,string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:16)
+BeaconConnectionMgr:Init (IMonoBehaviourContainer) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BeaconConnectionMgr.cs:85)
+ContentLoader:StartWithInternetConnection () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:396)
+ContentLoader/<>c__DisplayClass87_0:<DoInitialInternetConnectivityCheckAndGetServerTime>b__0 (Chimera.Library.Components.Models.WebRequest,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:425)
+NetworkStatusServiceNull/<CheckInternetAvailability>d__16:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/NetworkStatusServiceNull.cs:25)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+ContentLoader/<DoInitialInternetConnectivityCheckAndGetServerTime>d__87:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:421)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+ContentLoader:PrepareInternetConnectivityCheck (System.Action) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:410)
+ContentLoader:StartWithDeviceCompatibilityCheck () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:340)
+ContentLoader/<Start>d__77:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:308)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 16)
+
+20:44:00.941793: [ContentLoader] ContinueWithSkynestLogin
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DebugLog:Log (object) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:21)
+ContentLoader:ContinueWithSkynestLogin () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:527)
+ContentLoader:StartWithInternetConnection () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:402)
+ContentLoader/<>c__DisplayClass87_0:<DoInitialInternetConnectivityCheckAndGetServerTime>b__0 (Chimera.Library.Components.Models.WebRequest,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:425)
+NetworkStatusServiceNull/<CheckInternetAvailability>d__16:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/NetworkStatusServiceNull.cs:25)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+ContentLoader/<DoInitialInternetConnectivityCheckAndGetServerTime>d__87:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:421)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+ContentLoader:PrepareInternetConnectivityCheck (System.Action) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:410)
+ContentLoader:StartWithDeviceCompatibilityCheck () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:340)
+ContentLoader/<Start>d__77:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ContentLoader.cs:308)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 21)
+

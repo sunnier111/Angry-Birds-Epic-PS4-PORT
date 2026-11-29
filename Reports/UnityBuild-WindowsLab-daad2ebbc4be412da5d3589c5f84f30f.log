@@ -1,0 +1,24 @@
+Assertion failed on expression: 'SUCCEEDED(hr)'
+Assertion failed on expression: 'wmiOpened'
+Assertion failed on expression: 'SUCCEEDED(hr)'
+Assertion failed on expression: 'SUCCEEDED(hr)'
+[LicensingClient] Channel doesn't exist: "LicenseClient-brun1"
+[Licensing::Module] Successfully launched the LicensingClient (PId: 30568)
+[LicensingClient] Error "0x8000000a" attempting to connect to the Licensing Client on pipe: "LicenseClient-brun1"
+[Licensing::Module] Timed-out after 60.01s, waiting for channel: "LicenseClient-brun1"
+IPC channel to LicensingClient doesn't exist; falling back to Legacy licensing
+Assertion failed on expression: 'SUCCEEDED(hr)'
+Assertion failed on expression: 'wmiOpened'
+Assertion failed on expression: 'SUCCEEDED(hr)'
+Assertion failed on expression: 'SUCCEEDED(hr)'
+
+LICENSE SYSTEM [20261122 20:35:56] Next license update check is after 2026-11-14T04:54:51
+
+
+LICENSE SYSTEM [20261122 20:35:56] Machine binding 4 mismatch: (value of current machine)  != MTAwMjQ0MTYwMTI0MTI= (value in license file). Reason might be there is a hardware change on this machine after the license was activated.
+
+
+LICENSE SYSTEM [20261122 20:35:56] Machine identification is invalid for current license.
+BatchMode: Unity has not been activated with a valid License. Could be a new activation or renewal...
+Current license is invalid and cannot be activated. You must delete the license file and then activate a new license on current machine.
+Exiting without the bug reporter. Application will terminate with return code 0

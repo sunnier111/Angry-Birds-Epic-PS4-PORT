@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net8.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings></PropertyGroup>
+  <ItemGroup><Compile Include="../../PortOverlay/Assets/EpicPort/Runtime/ConsoleFocusState.cs" Link="ConsoleFocusState.cs" /><Compile Include="../../PortOverlay/Assets/EpicPort/Runtime/ConsoleOutlineRegion.cs" Link="ConsoleOutlineRegion.cs" />
+  <Compile Include="../../PortOverlay/Assets/EpicPort/Runtime/StartupProgressState.cs" Link="StartupProgressState.cs" /></ItemGroup>
+</Project>

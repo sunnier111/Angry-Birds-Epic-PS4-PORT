@@ -1,0 +1,28 @@
+{
+  "GeneratedUtc": "2026-11-28T16:25:00Z",
+  "Status": "implemented-built-uploaded-gameplay-unverified",
+  "EvidenceFromPlayerLog_v17": [
+    "[EpicConsole] Elixir selected",
+    "[EpicConsole] Elixir applied",
+    "Focus: Actor bird_yellow / bird_red; Battle action accepted"
+  ],
+  "Findings": [
+    "Elixir select/apply flow is confirmed working in v17 by console Player.log.",
+    "epicport_bottom_ui.txt from v17 was empty: the wide-widget filter was too narrow for the level-selection dark band."
+  ],
+  "FixesInV18": [
+    "UI dump accepts any widget wider than 25% of screen and thinner than 20% (any vertical position), so the level-select band should be named.",
+    "ConsoleSelectionVisual.RefreshSelection re-applies the selected Hotspots_01 texture; called after each focus refresh so outlines survive renderer recreation across waves (Chuck outline issue)."
+  ],
+  "StaticChecks": {
+    "UnityBuild": "Reports/build-WindowsLab-051192dd3bfb42b1b89307680f809448.log: built, ExitCode 0, Unity 2021.3.6f1",
+    "PackageValidation": "PkgTool digest and metadata passed; 792 player files"
+  },
+  "Package": {
+    "Path": "Artifacts\\AngryBirdsEpic-PS4-OnePkg-18.pkg",
+    "SHA256": "1CFD8B96C64F0B93F054B55AC254EE8805A40428693928286308A49EBC05A066",
+    "Bytes": 2143879168,
+    "ConsoleFileSizeConfirmed": true
+  },
+  "NextStep": "Install v18, open a level selection, wait ~5 s, then report so the dump can be read over FTP."
+}

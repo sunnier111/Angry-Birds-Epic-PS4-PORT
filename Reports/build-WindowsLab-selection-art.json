@@ -1,0 +1,14 @@
+{
+  "GeneratedUtc": "2026-11-24T13:38:21.7915846Z",
+  "Target": "WindowsLab",
+  "RequiredUnity": "2021.3.6f1",
+  "Project": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Game",
+  "Editor": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS3 PORT-private\\tools\\Unity2021\\2021.3.6f1\\Editor\\Unity.exe",
+  "EditorVersion": "2021.3.6f1_7da38d85baf6",
+  "Status": "built",
+  "UnityStarted": true,
+  "ExitCode": 0,
+  "Log": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Reports\\UnityBuild-WindowsLab-ddd206d717d34b4894aaab8d0915d70d.log",
+  "Blockers": [],
+  "Evidence": "Build invocation only; no installation, gameplay or console hardware observation. PS4Standard requires the standard Unity backend and does not establish homebrew compatibility."
+}

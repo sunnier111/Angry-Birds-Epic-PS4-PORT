@@ -1,0 +1,6 @@
+PASS preparation is repeatable on an isolated reference subset
+PASS an exact previously recorded patch revision can be upgraded
+PASS unused incompatible packages are removed with a complete unchanged-version dependency closure
+PASS unrecorded package manifest edits are rejected and preserved
+PASS unrecorded user edits are rejected and preserved
+PASS a changed reference cannot authorize an old patch overwrite

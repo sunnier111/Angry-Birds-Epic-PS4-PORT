@@ -1,0 +1,19 @@
+{
+  "GeneratedUtc": "2026-11-26T20:40:00Z",
+  "Build": "AngryBirdsEpic-PS4-OnePkg-12.pkg (SHA 4F90D3597956A226C5AE3D77EF40F172648B61912908D1917C81E140C76E40DF)",
+  "ConsoleEvidence": {
+    "Session": "session-1.log, time=1795724221, profile=epic-port-bundled",
+    "Result": "Game ran ~248 s with frames_put=3, inputs=349, vk_shown=12; no 'profile refused' line. v11 profile fix is effective."
+  },
+  "StaticWorkThisPass": [
+    "PreparationGuard test fixture extended with ShopService.cs and ClassItemInfo.cs; 6/6 tests pass again.",
+    "Verified all Prepare-Port patch markers are present in the Game copy (shop hook, premium offer removal, gold elite prices, class upgrade button, elixir bridge, map pan).",
+    "Verified PortOverlay runtime files ConsoleControls.cs, PortInput.cs, PortInputDriver.cs are identical to the Game copy."
+  ],
+  "StillUnverifiedOnHardware": [
+    "R3/F9 toggle (key set broadened to joystick buttons 8-19 in v12)",
+    "Elixir focus selection and application (UIDragTrigger targets + outline in v12)",
+    "Black hint-bar background removal (GUIStyle backgrounds forced null in v12)"
+  ],
+  "Note": "User cleanup removed old PKGs/backups; kept v11 and v12 packages, latest stage and one WindowsLab backup."
+}

@@ -1,0 +1,5 @@
+{
+  "Checks": 25,
+  "Failures": 0,
+  "Boundary": "Actual deterministic focus state; no Unity scene or controller hardware"
+}

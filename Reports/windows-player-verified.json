@@ -1,0 +1,14 @@
+{
+  "GeneratedUtc": "2026-11-22T23:25:08.5427146Z",
+  "Status": "built-revalidated",
+  "OriginalLauncherReport": "Reports/build-WindowsLab-approved-retry.json",
+  "Receipt": "Game/Builds/build-WindowsLab.json",
+  "LauncherBug": "Mixed UTC JSON DateTime and local parsed string; fixed by UTC normalization",
+  "ReceiptAcceptedByCurrentLauncher": true,
+  "UnityResult": "Succeeded",
+  "SceneCount": 239,
+  "TotalBytes": 1572534634,
+  "Output": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Game\\Builds\\WindowsLab\\EpicPortLab.exe",
+  "DesktopPlayTested": false,
+  "PS4GameTested": false
+}

@@ -1,0 +1,48 @@
+{
+  "GeneratedUtc": "2026-11-22T10:19:31.1612628Z",
+  "Boundary": "Real linked StorageUnityImpl; .NET 8 host filesystem; Unity path and PlayerPrefs test doubles",
+  "Checks": 8,
+  "Failures": 5,
+  "Results": [
+    {
+      "Name": "persistent strings, Unicode, overwrite and empty value",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "numbers survive Polish to English locale change",
+      "Passed": false,
+      "Error": "System.Exception: Expected 1234.5, got 1234,5\r\n   at Program.\u003C\u003CMain\u003E$\u003Eg__Equal|0_1[T](T actual, T expected) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\StorageTests\\Program.cs:line 22\r\n   at Program.\u003C\u003Ec__DisplayClass0_1.\u003C\u003CMain\u003E$\u003Eb__4() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\StorageTests\\Program.cs:line 46\r\n   at Program.\u003C\u003Ec__DisplayClass0_0.\u003C\u003CMain\u003E$\u003Eg__Check|0(String name, Action run) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\StorageTests\\Program.cs:line 15"
+    },
+    {
+      "Name": "legacy decimal comma is never treated as thousands",
+      "Passed": false,
+      "Error": "System.Exception: Expected 1.25, got 125\r\n   at Program.\u003C\u003CMain\u003E$\u003Eg__Equal|0_1[T](T actual, T expected) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\StorageTests\\Program.cs:line 22\r\n   at Program.\u003C\u003Ec__DisplayClass0_1.\u003C\u003CMain\u003E$\u003Eb__5() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\StorageTests\\Program.cs:line 55\r\n   at Program.\u003C\u003Ec__DisplayClass0_0.\u003C\u003CMain\u003E$\u003Eg__Check|0(String name, Action run) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\StorageTests\\Program.cs:line 15"
+    },
+    {
+      "Name": "legacy preferences fallback and deletion",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "failed UTF-8 write leaves the previous profile intact",
+      "Passed": false,
+      "Error": "System.Exception: Expected previous profile, got \r\n   at Program.\u003C\u003CMain\u003E$\u003Eg__Equal|0_1[T](T actual, T expected) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\StorageTests\\Program.cs:line 22\r\n   at Program.\u003C\u003Ec__DisplayClass0_1.\u003C\u003CMain\u003E$\u003Eb__7() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\StorageTests\\Program.cs:line 77\r\n   at Program.\u003C\u003Ec__DisplayClass0_0.\u003C\u003CMain\u003E$\u003Eg__Check|0(String name, Action run) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\StorageTests\\Program.cs:line 15"
+    },
+    {
+      "Name": "failed replacement leaves the previous profile intact",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "keys cannot escape the preference directory",
+      "Passed": false,
+      "Error": "System.Exception: Expected ArgumentException\r\n   at Program.\u003C\u003CMain\u003E$\u003Eg__Throws|0_2[T](Action run) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\StorageTests\\Program.cs:line 27\r\n   at Program.\u003C\u003Ec__DisplayClass0_1.\u003C\u003CMain\u003E$\u003Eb__9() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\StorageTests\\Program.cs:line 91\r\n   at Program.\u003C\u003Ec__DisplayClass0_0.\u003C\u003CMain\u003E$\u003Eg__Check|0(String name, Action run) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\StorageTests\\Program.cs:line 15"
+    },
+    {
+      "Name": "reset clears nonempty preferences and preserves neighboring data",
+      "Passed": false,
+      "Error": "System.IO.IOException: Katalog nie jest pusty. : \u0027C:\\Users\\brun1\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{890c490c-5ec9-4413-8b74-f7c94e695d37}\\Temp\\EpicPortStorageTests-bf38f2f836d3441a802b3013e9564574\\lab\\prefs\u0027\r\n   at System.IO.FileSystem.RemoveDirectoryInternal(String fullPath, Boolean topLevel, Boolean allowDirectoryNotEmpty)\r\n   at System.IO.FileSystem.RemoveDirectory(String fullPath, Boolean recursive)\r\n   at StorageUnityImpl.DeleteAll() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Game\\Assets\\Scripts\\Assembly-CSharp\\StorageUnityImpl.cs:line 114\r\n   at Program.\u003C\u003Ec__DisplayClass0_1.\u003C\u003CMain\u003E$\u003Eb__10() in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\StorageTests\\Program.cs:line 101\r\n   at Program.\u003C\u003Ec__DisplayClass0_0.\u003C\u003CMain\u003E$\u003Eg__Check|0(String name, Action run) in C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Tests\\StorageTests\\Program.cs:line 15"
+    }
+  ]
+}

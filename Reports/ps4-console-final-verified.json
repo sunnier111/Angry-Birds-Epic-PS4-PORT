@@ -1,0 +1,26 @@
+{
+  "GeneratedUtc": "2026-11-24T05:48:23.599690+00:00",
+  "Status": "final-console-build-readback-verified",
+  "ChangedFiles": {
+    "drive_c/Games/EpicPortLab/EpicPortLab_Data/Managed/Assembly-CSharp.dll": [
+      4758528,
+      "9842269e24bae84e9517e36a8e11a0d0497a1e6c27d9cbae34bfec57a71a5079"
+    ],
+    "drive_c/Games/EpicPortLab/EpicPortLab_Data/Managed/Assembly-CSharp.pdb": [
+      2065440,
+      "cb1e53a6bf3dab9aa79a9cebe691a6d98c9af5b3877a438b3167a5e3371eb422"
+    ],
+    "drive_c/Games/EpicPortLab/EpicPortLab_Data/boot.config": [
+      390,
+      "c3dcfb864121a9c442fc15cffd4f20027a8aa7f19d09e2bf16cf4474188d642d"
+    ]
+  },
+  "ProfileSHA256": "6fcf089bf4dbf87a476f8e07ebaee5d0e1e53effb3ff3d1915d34a1d96fe50bb",
+  "UserDataFilesReadBackVerified": 8,
+  "PreservedConsoleUserData": true,
+  "RemovedFiles": 0,
+  "SaveArchive": "Artifacts/ps4-save-before-console-final.tar.gz",
+  "SaveArchiveSHA256": "27fc94cac132ba2356fe47cf0d4fc5e32ee8abd08bb43054e85e587a18d91648",
+  "HardwareRetest": "pending-hardware-test",
+  "UnchangedAssetsEvidence": "Reports/ps4-full-prefix-readback.json plus unchanged manifest hashes"
+}

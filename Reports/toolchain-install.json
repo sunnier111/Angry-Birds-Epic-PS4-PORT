@@ -1,0 +1,13 @@
+{
+  "Archive": "C:\\Users\\brun1\\Downloads\\toolchain-llvm-18.tar.gz",
+  "SHA256": "3C7CD5BB593CA74FA1C13FD59F3938DC0FC07985167F7275063019E63ABE4526",
+  "SdkRoot": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Toolchains\\OpenOrbis-llvm18\\OpenOrbis\\PS4Toolchain",
+  "Entries": 2882,
+  "Files": 2595,
+  "UncompressedBytes": 296694477,
+  "IncludesCompiler": false,
+  "IncludesUnityExportBackend": false,
+  "ArchiveProgramsExecuted": false,
+  "Extraction": "completed",
+  "BuildOrHardwareVerification": "not performed by this installer"
+}

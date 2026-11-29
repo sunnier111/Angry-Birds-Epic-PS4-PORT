@@ -1,0 +1,11 @@
+{
+  "GeneratedUtc": "2026-11-22T23:16:47.874293+00:00",
+  "Remote": "/data/pkg/IV0000-GLDS10043_00-GLDS100430000000.pkg",
+  "ExpectedSHA256": "09ffdd35ec8bd1e318651e4c655ed63fd695b216bf35a99b7b22b3bcd33efdae",
+  "Bytes": 532414464,
+  "Status": "runtime-staged-hash-verified",
+  "Installed": false,
+  "GameTransferred": false,
+  "Observation": "Runtime package staging only; this is not the Epic game port.",
+  "RemoteSHA256": "09ffdd35ec8bd1e318651e4c655ed63fd695b216bf35a99b7b22b3bcd33efdae"
+}

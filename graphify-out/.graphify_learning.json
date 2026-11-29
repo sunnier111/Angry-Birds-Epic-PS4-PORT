@@ -1,0 +1,73 @@
+{
+  "generated_at": "2026-11-22T19:08:13.976024+00:00",
+  "nodes": {
+    "portoverlay_assets_epicport_editor_portbuild": {
+      "code_fingerprint": "38578658108c2b8fd8f605879d7a4d4ab9ebe19bbd41e205e5fe78df1ee58918",
+      "label": "PortBuild.cs",
+      "last": "2026-11-22T17:02:48.540299+00:00",
+      "provenance": [
+        {
+          "date": "2026-11-22T17:02:48.540299+00:00",
+          "outcome": "useful",
+          "q": "Co blokuje WindowsLab po wskazaniu Unity 2021.3.6f1?"
+        }
+      ],
+      "score": 0.997989587,
+      "source_file": "PortOverlay/Assets/EpicPort/Editor/PortBuild.cs",
+      "status": "tentative",
+      "uses": 1
+    },
+    "tools_build_port": {
+      "code_fingerprint": "51ce21d50864f0b8bf6d787691b4603578bbd67bb1932a1d39e1cc284313c475",
+      "label": "Build-Port.ps1",
+      "last": "2026-11-22T18:19:31.472377+00:00",
+      "neg": 1,
+      "provenance": [
+        {
+          "date": "2026-11-22T18:19:31.472377+00:00",
+          "outcome": "corrected",
+          "q": "Czy projekt miał rzeczywisty import Unity i co blokowało jego kompilację?"
+        },
+        {
+          "date": "2026-11-22T17:02:48.540299+00:00",
+          "outcome": "useful",
+          "q": "Co blokuje WindowsLab po wskazaniu Unity 2021.3.6f1?"
+        }
+      ],
+      "score": -0.001229188,
+      "source_file": "Tools/Build-Port.ps1",
+      "status": "contested",
+      "uses": 1,
+      "verdict": "dead end"
+    },
+    "tools_sourcecompileaudit_program": {
+      "code_fingerprint": "22b626bb283e474c004d3030567673b9acc143aea3a2e79b0f0a4ad5d1fe6f8a",
+      "label": "SourceCompileAudit/Program.cs",
+      "last": "2026-11-22T18:19:31.472377+00:00",
+      "neg": 1,
+      "provenance": [
+        {
+          "date": "2026-11-22T18:19:31.472377+00:00",
+          "outcome": "corrected",
+          "q": "Czy projekt miał rzeczywisty import Unity i co blokowało jego kompilację?"
+        },
+        {
+          "date": "2026-11-22T17:05:27.211868+00:00",
+          "outcome": "useful",
+          "q": "Czy dwa błędy starego API NGUI wymagają zmiany gry w Unity 2021?"
+        },
+        {
+          "date": "2026-11-22T17:02:48.540299+00:00",
+          "outcome": "useful",
+          "q": "Co blokuje WindowsLab po wskazaniu Unity 2021.3.6f1?"
+        }
+      ],
+      "score": 0.996802747,
+      "source_file": "Tools/SourceCompileAudit/Program.cs",
+      "status": "contested",
+      "uses": 2,
+      "verdict": "useful"
+    }
+  },
+  "version": 1
+}

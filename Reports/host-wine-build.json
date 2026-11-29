@@ -1,0 +1,14 @@
+{
+  "GeneratedUtc": "2026-11-23T00:01:48.982600+00:00",
+  "Status": "host-wine-built-and-version-executed",
+  "WineVersion": "wine-11.17",
+  "ProsperoCommit": "2e7f5a52641047a7079cacdc0dd7a6d514e6a3fc",
+  "WineCommit": "490f6d5dcbb2a5047345b8af88d114bbcaad69a8",
+  "BuildStamp": "5cdb721e2a8775e0c4cc036a4139ea260c745b1ad2a37d9fad97d2596a5fe056",
+  "CpuDllSHA256": "6cb464817808d803a577563097ed438e0b85b0ca7e192a0a83e024886e2cfc59",
+  "PS4EpicRun": false,
+  "Limitations": [
+    "Optional host graphics libraries including OpenGL absent; no host Wine gameplay claimed",
+    "Console compatibility still requires hardware testing"
+  ]
+}

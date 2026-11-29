@@ -1,0 +1,41 @@
+{
+  "GeneratedUtc": "2026-11-26T15:47:00Z",
+  "Status": "implemented-built-statically-checked-hardware-gameplay-unverified",
+  "Request": "Elite class skins always available; Lucky Coins purchasable with ordinary gold coins",
+  "Reference": {
+    "Source": "User-provided All Stars 1.2.8 Windows source and decoded balancing data",
+    "Paths": [
+      "C:\\Users\\brun1\\Downloads\\abeasdecomp2\\abeasdecomp2\\BalancingModding\\decoded_files\\ABH.Shared.BalancingData.BuyableShopOfferBalancingData.json",
+      "C:\\Users\\brun1\\Desktop\\All Stars 1.2.8 Windows\\1.2.8.2505.06\\All Stars_Data\\StreamingAssets\\local\\live_SerializedBalancingDataContainer_3.0.1.bytes"
+    ],
+    "Findings": [
+      "Lucky Coins x5/x50/x500 are BuyableShopOffer records paid with PayItem 'gold' at 100/900/8000.",
+      "The blue coin icon in the reference screenshots is the 'gold' item (Resource_Coin, 'Snoutling'); no 'silver' PayItem exists.",
+      "Permanent elite skin offers have HideUnlessOnSale=false and PayItem 'gold' at skin-specific prices from 500 to 3000.",
+      "Arena/challenger elite variants and skin containers keep HideUnlessOnSale=true."
+    ]
+  },
+  "Implementation": [
+    "Tools/Prepare-Port.ps1: DIContainerBalancing.ApplyPortShopOfferFixes now creates offer_lucky_coins_1/2/3 with the reference records' LocaId, AssetId and AtlasNameId, paid with gold (100/900/8000).",
+    "The same method applies the reference gold prices to 30 elite skins, keeps their offers visible (HideUnlessOnSale=false) and removes the unlock_skins/sale visibility gate.",
+    "The two invalid duplicate elite Trickster records remain hidden."
+  ],
+  "StaticChecks": {
+    "PreparationGuard": "6/6 pass",
+    "ReferenceModified": false,
+    "UnityBuildReceipt": "Reports/build-WindowsLab.json (Status built, ExitCode 0, Unity 2021.3.6f1)",
+    "PlayerFileCount": 792,
+    "PackageValidation": "PkgTool digest and outer metadata checks passed"
+  },
+  "UnityImportCompilation": "Unity 2021.3.6f1 build completed with ExitCode 0 after fixing two local patch-application brace defects; no earlier cached compilation graph was available for the standalone compile probe.",
+  "DesktopPlayTesting": "Not performed",
+  "Package": {
+    "Path": "Artifacts\\AngryBirdsEpic-PS4-OnePkg-6.pkg",
+    "Bytes": 2143879168,
+    "SHA256": "B81F507982C08E4170947286EA963F5160CE5AD8224AD00AC85E02D3BB3916ED",
+    "HardwareLaunchVerified": false
+  },
+  "PS4Deployment": "Upload to /data/pkg/AngryBirdsEpic-PS4-OnePkg-6.pkg in progress; readback verification pending.",
+  "PS4HardwareObservation": "Not observed. Shop contents, icon display, elite availability and prices need a live shop check after installing the new PKG.",
+  "PreviousBuildPreserved": "Artifacts\\WindowsLab-before-elite-shop-fix-20261126"
+}

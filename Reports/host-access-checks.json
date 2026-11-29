@@ -1,0 +1,15 @@
+{
+  "GeneratedUtc": "2026-11-22T15:51:00.4826242Z",
+  "GithubDns": "Resolve-DnsName: access denied",
+  "UnityDns": "Resolve-DnsName: access denied",
+  "RuntimeDownload": "Unknown host api.github.com:443",
+  "UnityDownload": "Unknown host download.unity3d.com:443",
+  "DockerDesktopLaunch": "Start-Process returned process id 21084; no persistent process observed in subsequent check",
+  "DockerLinuxEngine": "Named pipe dockerDesktopLinuxEngine missing after launch",
+  "Wsl": "Earlier Wsl/E_ACCESSDENIED; not changed",
+  "PermissionsChanged": false,
+  "EditorInstalled": false,
+  "WinePrefixCreated": false,
+  "RuntimeExecuted": false,
+  "ConsoleModified": false
+}

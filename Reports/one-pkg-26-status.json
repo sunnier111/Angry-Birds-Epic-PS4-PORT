@@ -1,0 +1,17 @@
+{
+  "GeneratedUtc": "2026-11-28T22:50:00Z",
+  "Status": "implemented-built-uploaded-gameplay-unverified",
+  "UserRequest": "World-map chests cannot be opened; make them selectable with an outline.",
+  "Approach": "ChestController has a private OnTouchClicked handler used by NGUI input. ConsoleControls now adds active chests as focus targets, draws their outline, and X sends OnTouchClicked to open them.",
+  "StaticChecks": {
+    "UnityBuild": "Reports/build-WindowsLab-33fa97d3f5ff4e29bfef58c48669d8bc.log: built, ExitCode 0, Unity 2021.3.6f1",
+    "PackageValidation": "PkgTool digest and metadata passed; 792 player files"
+  },
+  "Package": {
+    "Path": "Artifacts\\AngryBirdsEpic-PS4-OnePkg-26.pkg",
+    "SHA256": "C1E5662AEA6E04E3E4C5256CBAF1872451662EC2A2D9A1E3DCD5E4BF3E87487E",
+    "Bytes": 2143879168,
+    "ConsoleFileSizeConfirmed": true
+  },
+  "PS4HardwareObservation": "Not performed; needs install of v26 and visual check."
+}

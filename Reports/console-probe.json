@@ -1,0 +1,9 @@
+{
+  "GeneratedUtc": "2026-11-24T21:20:02.9681124Z",
+  "Host": "192.168.100.212",
+  "Port": 2121,
+  "Connected": true,
+  "FtpGreeting": true,
+  "Banner": "220 GoldHEN FTP server v2.2",
+  "Observation": "Only a TCP connection and server greeting. No login, file listing, upload, or installation."
+}

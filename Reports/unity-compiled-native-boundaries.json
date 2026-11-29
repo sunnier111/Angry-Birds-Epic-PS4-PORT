@@ -1,0 +1,101 @@
+{
+  "GeneratedUtc": "2026-11-22T18:18:45.649Z",
+  "Scope": "Summary of REA static inspection of isolated editor-context compilation outputs; declarations do not prove runtime calls or availability.",
+  "Results": [
+    {
+      "assembly": "Assembly-CSharp.dll",
+      "evidenceId": "ev_1c0f13d07e29bc93c58ae907d31cca18188e6c63fbd5e0da61922260546fe22f",
+      "artifact": {
+        "path": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Artifacts\\UnityAssemblyCompile-9403f668e8664b4da708df21ed0f342b\\Assembly-CSharp.dll",
+        "sha256": "5f2eb91b9cfcd69498edc1c6c9f6261bd2bbd7cb0b66aafcc6ed69ce6d081898",
+        "byte_length": 4271104,
+        "format": "pe"
+      },
+      "module": {
+        "name": "Assembly-CSharp.dll",
+        "generation": 0,
+        "mvid": "53542327-d8e9-4c31-93a5-e6142d656b5a",
+        "enc_id": null,
+        "enc_base_id": null,
+        "token": "0x00000001",
+        "row_offset": 2014840
+      },
+      "summary": {
+        "module_ref_count": 2,
+        "pinvoke_import_count": 1560,
+        "native_implementation_count": 2664,
+        "ready_to_run": false,
+        "mixed_mode_or_native_header": false
+      },
+      "cliNative": {
+        "il_only": true,
+        "requires_32bit": false,
+        "strong_name_signed": false,
+        "native_entry_point": false,
+        "ready_to_run_signature": false,
+        "managed_native_header_rva": 0,
+        "managed_native_header_size": 0
+      },
+      "pinvokeCountsByLibrary": {
+        "chimera": 1,
+        "RCSSDK": 1559
+      },
+      "coverage": {
+        "state": "complete",
+        "issues": []
+      },
+      "limitations": [
+        "P/Invoke rows prove managed import declarations only; this inspection does not verify that a native library, export, thunk, or provider-qualified function exists.",
+        "Managed metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+        "ReadyToRun, NativeAOT, C++/CLI, and IL2CPP native semantics require separately selected native-provider evidence; this tool does not translate managed tokens into native addresses."
+      ]
+    },
+    {
+      "assembly": "Assembly-CSharp-firstpass.dll",
+      "evidenceId": "ev_9e6b9305c90252a06beac2c4ea939e7358475a7740b96f430adabdc46e021204",
+      "artifact": {
+        "path": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Artifacts\\UnityAssemblyCompile-9403f668e8664b4da708df21ed0f342b\\Assembly-CSharp-firstpass.dll",
+        "sha256": "43b90a4f05c5f674fe74448d09325434bc39fc9f73035055d46b6e50eaedf6f1",
+        "byte_length": 31232,
+        "format": "pe"
+      },
+      "module": {
+        "name": "Assembly-CSharp-firstpass.dll",
+        "generation": 0,
+        "mvid": "af85e59a-17cd-4d2e-93ee-6c307014d117",
+        "enc_id": null,
+        "enc_base_id": null,
+        "token": "0x00000001",
+        "row_offset": 9684
+      },
+      "summary": {
+        "module_ref_count": 0,
+        "pinvoke_import_count": 0,
+        "native_implementation_count": 0,
+        "ready_to_run": false,
+        "mixed_mode_or_native_header": false
+      },
+      "cliNative": {
+        "il_only": true,
+        "requires_32bit": false,
+        "strong_name_signed": false,
+        "native_entry_point": false,
+        "ready_to_run_signature": false,
+        "managed_native_header_rva": 0,
+        "managed_native_header_size": 0
+      },
+      "pinvokeCountsByLibrary": {},
+      "coverage": {
+        "state": "complete",
+        "issues": []
+      },
+      "limitations": [
+        "P/Invoke rows prove managed import declarations only; this inspection does not verify that a native library, export, thunk, or provider-qualified function exists.",
+        "Managed metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+        "ReadyToRun, NativeAOT, C++/CLI, and IL2CPP native semantics require separately selected native-provider evidence; this tool does not translate managed tokens into native addresses."
+      ]
+    }
+  ],
+  "GameplayExecuted": false,
+  "PS4Compatible": false
+}

@@ -1,0 +1,17 @@
+{
+  "GeneratedUtc": "2026-11-22T15:56:24.282909+00:00",
+  "Scope": "Tooling and documentation only; game and SDK excluded",
+  "Files": 59,
+  "Nodes": 521,
+  "Edges": 769,
+  "Communities": 51,
+  "SemanticDocumentsReadFully": 6,
+  "CachedSemanticDocuments": 2,
+  "HostTokenUsageAvailable": false,
+  "UndeclaredEndpointEdges": 125,
+  "UndirectedCollapsedEdges": 13,
+  "FocusedQueryTruncated": false,
+  "GameExecuted": false,
+  "WineExecuted": false,
+  "HardwareVerified": false
+}

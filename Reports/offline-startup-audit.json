@@ -1,0 +1,43 @@
+{
+  "GeneratedUtc": "2026-11-22T10:28:29.1130668Z",
+  "Scope": "Static trace of the supplied offline PC reference and current adaptations, not an executed game startup",
+  "ProfileManager": "ProfileStringSerializedImpl<PlayerData>",
+  "ProfileSelection": "DIContainerInfrastructure.cs:746",
+  "ProfileStorage": "StorageUnityImpl",
+  "ProfileStorageSelection": "DIContainerInfrastructure.cs:768",
+  "AssetProvider": "AssetsServiceLocalImpl",
+  "AssetProviderSelection": "DIContainerInfrastructure.cs:470",
+  "Identity": "IdentityServiceNullImpl",
+  "RemoteStorage": "StorageServiceOfflineImpl",
+  "Analytics": "AnalyticsSystemNullImpl",
+  "NativeChimeraPath": "DIContainerConfig.Key is used by encrypted profile serializer and TryDecrypt. Active profile selection is plain; local balancing Init assigns its encryption flag false. No native shim was added.",
+  "RcsInitialization": "RCSSDK.Initialize and Identity creation are commented in the supplied BeaconConnectionMgr; no observation of runtime calls",
+  "LocalMetadata": "metadata.txt holds constant version markers 1, not content MD5; localization repair does not require replacing these markers",
+  "Limitations": [
+    "Unity startup and scene execution have not run.",
+    "Reflection, plugin discovery and optional native paths have not been proven unreachable.",
+    "Native PS4 save mounting and per-user ownership remain unimplemented."
+  ],
+  "CurrentFiles": [
+    {
+      "File": "Game/Assets/Scripts/Assembly-CSharp/DIContainerInfrastructure.cs",
+      "SHA256": "A3E92B39EB07C6B00BE9D06197CD3B0F3066A9801D291F036CEA47555F1B9131"
+    },
+    {
+      "File": "Game/Assets/Scripts/Assembly-CSharp/DIContainerBalancing.cs",
+      "SHA256": "39CC3554705194C90A59506B374C583AF9DE6F8D1896E323330B9AA4EDA7FB8A"
+    },
+    {
+      "File": "Game/Assets/Scripts/Assembly-CSharp/BeaconConnectionMgr.cs",
+      "SHA256": "3E9426E7482AF3C009846629BCC7A352C46627E06C8A15438D81EF71031EC166"
+    },
+    {
+      "File": "Game/Assets/Scripts/Patch/AssetsServiceLocalImpl.cs",
+      "SHA256": "FE277BF00E51993CAA7A8B317B405055723B3FD9251C596E0E13F7186A75E373"
+    },
+    {
+      "File": "Game/Assets/Scripts/Assembly-CSharp/AssetInfoExtensions.cs",
+      "SHA256": "7838FAC1475745050B6817F6272D6B62FD063686302388E9CDC2A0AE17B605B7"
+    }
+  ]
+}

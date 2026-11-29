@@ -1,0 +1,12 @@
+{
+  "GeneratedUtc": "2026-11-22T16:48:49.7485676Z",
+  "Installer": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Toolchains\\orbis-win-runtime\\UnitySetup64-2021.3.6f1.exe",
+  "Destination": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Toolchains\\Unity\\2021.3.6f1",
+  "InstallerSHA256": "A17EFFB06C2CE56D3699F5713E47E9F7BDFFC797ABE6E13595A2D867093083FD",
+  "SignatureStatus": "Valid",
+  "Status": "blocked",
+  "ProcessId": null,
+  "ExitCode": null,
+  "Error": "Exception calling \"Start\" with \"1\" argument(s): \"An error occurred trying to start process 'C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Toolchains\\orbis-win-runtime\\UnitySetup64-2021.3.6f1.exe' with working directory 'C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT'. {Nieprawidłowa relokacja biblioteki DLL systemu}\r\nBiblioteka systemowa DLL %hs została zrelokowana w pamięci. Aplikacja nie będzie działać prawidłowo.\r\nPowodem relokacji było to, że biblioteka DLL %hs zajmowała zakres adresów zarezerwowany dla systemowej biblioteki DLL. Należy skontaktować się z dostawcą w sprawie nowej biblioteki DLL.\"",
+  "ConsoleModified": false
+}

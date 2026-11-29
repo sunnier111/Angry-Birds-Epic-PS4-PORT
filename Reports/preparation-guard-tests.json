@@ -1,0 +1,38 @@
+{
+  "GeneratedUtc": "2026-11-29T00:10:56.4525993Z",
+  "Checks": 6,
+  "Failures": 0,
+  "Scope": "Real Prepare-Port against a temporary reference subset; original project and working Game not written",
+  "Results": [
+    {
+      "Name": "preparation is repeatable on an isolated reference subset",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "an exact previously recorded patch revision can be upgraded",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "unused incompatible packages are removed with a complete unchanged-version dependency closure",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "unrecorded package manifest edits are rejected and preserved",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "unrecorded user edits are rejected and preserved",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "a changed reference cannot authorize an old patch overwrite",
+      "Passed": true,
+      "Error": null
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "evidence_id": "ev_f800ca864926b3ab92b8d6193943d618be38c05486c8708f1d5f204e60f4b85d",
+  "subject": {
+    "name": "UnityEngine.CoreModule.dll",
+    "digest": {
+      "sha256": "d7d55fc0c7befaa25d6ab10122ecd8d3c87a3c8b141cbcaa0c52af63b704b3a1"
+    },
+    "local_path": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS3 PORT-private\\tools\\Unity2021\\2021.3.6f1\\Editor\\Data\\Managed\\UnityEngine\\UnityEngine.CoreModule.dll",
+    "format": "pe",
+    "architecture": "x86"
+  },
+  "provider": {
+    "id": "rea-analysis-view",
+    "name": "REA analysis view projection",
+    "version": "1"
+  },
+  "analysis_profile": null,
+  "predicate_type": "rea.analysis-view",
+  "operation": "inspect_analysis_view",
+  "parameters": {
+    "parent_evidence_id": "ev_ac41a967cee5fbd7e7fbe56e30e427df4fd813bc5f390f71e783c4119084232d",
+    "view": {
+      "kind": "summary"
+    }
+  },
+  "raw_result": null,
+  "normalized_result": {
+    "kind": "summary",
+    "view": {
+      "kind": "summary"
+    },
+    "parent_evidence_id": "ev_ac41a967cee5fbd7e7fbe56e30e427df4fd813bc5f390f71e783c4119084232d",
+    "parent_operation": "inspect_managed_artifact",
+    "parent_digest": "ac41a967cee5fbd7e7fbe56e30e427df4fd813bc5f390f71e783c4119084232d",
+    "view_digest": "1faebe048297173209a0fe1f13b9a8284521f00535da2542329ef21e06826b86",
+    "artifact": {
+      "path": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS3 PORT-private\\tools\\Unity2021\\2021.3.6f1\\Editor\\Data\\Managed\\UnityEngine\\UnityEngine.CoreModule.dll",
+      "sha256": "d7d55fc0c7befaa25d6ab10122ecd8d3c87a3c8b141cbcaa0c52af63b704b3a1"
+    },
+    "coverage": {
+      "status": "complete-within-view",
+      "examined": 7545,
+      "total": 7545,
+      "next_offset": null,
+      "exhausted": true
+    },
+    "limitations": [
+      "Static inspection did not load the assembly, resolve dependencies through a CLR, decompile C#, or execute target code."
+    ],
+    "unknowns": [
+      "Collection counts and pages cover producer-returned rows; metadata completeness remains the original metadata status and coverage, not an absence claim about unreturned rows.",
+      "Metadata tokens are build-local coordinates bound to the recorded artifact SHA-256 and module MVID; this view does not load or execute the assembly."
+    ],
+    "summary": {
+      "artifact": {
+        "path": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS3 PORT-private\\tools\\Unity2021\\2021.3.6f1\\Editor\\Data\\Managed\\UnityEngine\\UnityEngine.CoreModule.dll",
+        "sha256": "d7d55fc0c7befaa25d6ab10122ecd8d3c87a3c8b141cbcaa0c52af63b704b3a1",
+        "byte_length": 1407488,
+        "format": "pe"
+      },
+      "pe": {
+        "machine": 332,
+        "machine_hex": "0x014c",
+        "architecture": "x86",
+        "optional_header": "pe32",
+        "section_count": 3,
+        "characteristics": 8450,
+        "cli": {
+          "header_offset": 520,
+          "header_size": 72,
+          "runtime_version": "2.5",
+          "flags": 1,
+          "flag_names": [
+            "il-only"
+          ],
+          "entry_point": {
+            "kind": "none",
+            "value": null
+          },
+          "metadata_rva": 299992,
+          "metadata_size": 1113140,
+          "resources_rva": 0,
+          "resources_size": 0,
+          "strong_name_rva": 0,
+          "strong_name_size": 0,
+          "managed_native_header_rva": 0,
+          "managed_native_header_size": 0,
+          "ready_to_run_signature": false
+        }
+      },
+      "classification": {
+        "status": "managed",
+        "container": "pe",
+        "runtime_family": "unity-mono",
+        "implementation": "cil",
+        "managed_architecture": "anycpu",
+        "evidence": [
+          {
+            "code": "cli-header-observed",
+            "detail": "A file-backed PE CLI header and metadata root were admitted.",
+            "file_offset": 520
+          },
+          {
+            "code": "unity-reference-observed",
+            "detail": "The admitted AssemblyRef table contains a UnityEngine reference.",
+            "file_offset": 895914
+          },
+          {
+            "code": "managed-architecture-derived",
+            "detail": "Managed architecture anycpu is derived from PE machine and CLI flags.",
+            "file_offset": 536
+          }
+        ]
+      },
+      "metadata": {
+        "status": "complete",
+        "version": "v2.0.50727",
+        "stream_names": [
+          "#Blob",
+          "#GUID",
+          "#Strings",
+          "#US",
+          "#~"
+        ],
+        "table_row_counts": {
+          "Module": 1,
+          "TypeRef": 210,
+          "TypeDef": 1277,
+          "Field": 4525,
+          "MethodDef": 11818,
+          "Param": 16496,
+          "InterfaceImpl": 166,
+          "MemberRef": 909,
+          "Constant": 3002,
+          "CustomAttribute": 7541,
+          "DeclSecurity": 1,
+          "ClassLayout": 164,
+          "FieldLayout": 76,
+          "StandAloneSig": 915,
+          "EventMap": 27,
+          "Event": 77,
+          "PropertyMap": 350,
+          "Property": 2461,
+          "MethodSemantics": 3773,
+          "MethodImpl": 49,
+          "TypeSpec": 277,
+          "Assembly": 1,
+          "AssemblyRef": 4,
+          "NestedClass": 331,
+          "GenericParam": 453,
+          "MethodSpec": 340,
+          "GenericParamConstraint": 419
+        }
+      },
+      "module": {
+        "name": "UnityEngine.CoreModule.dll",
+        "generation": 0,
+        "mvid": "4a317319-33e0-419c-a5a9-95305014ad37",
+        "enc_id": null,
+        "enc_base_id": null,
+        "token": "0x00000001",
+        "row_offset": 292552
+      },
+      "assembly": {
+        "name": "UnityEngine.CoreModule",
+        "version": "0.0.0.0",
+        "culture": null,
+        "flags": 0,
+        "hash_algorithm": 32772,
+        "public_key": {
+          "kind": "none",
+          "byte_length": 0,
+          "sha256": null,
+          "token": null
+        },
+        "token": "0x20000001",
+        "row_offset": 895886
+      },
+      "target_frameworks": [],
+      "coverage": {
+        "state": "complete",
+        "issues": []
+      },
+      "limitations": [
+        "Static inspection did not load the assembly, resolve dependencies through a CLR, decompile C#, or execute target code."
+      ],
+      "reported_counts": {
+        "references": 4,
+        "resources": 0,
+        "attributes": 7541
+      },
+      "identity_scope": {
+        "token_identity": "build-local",
+        "requires_artifact_sha256": "d7d55fc0c7befaa25d6ab10122ecd8d3c87a3c8b141cbcaa0c52af63b704b3a1",
+        "requires_mvid": "4a317319-33e0-419c-a5a9-95305014ad37"
+      }
+    }
+  },
+  "confidence": "derived",
+  "authority": "shipped-artifact",
+  "environment": null,
+  "limitations": [
+    "Static inspection did not load the assembly, resolve dependencies through a CLR, decompile C#, or execute target code."
+  ],
+  "relationship_coverage": null,
+  "locations": [
+    {
+      "kind": "artifact-path",
+      "path": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS3 PORT-private\\tools\\Unity2021\\2021.3.6f1\\Editor\\Data\\Managed\\UnityEngine\\UnityEngine.CoreModule.dll"
+    }
+  ],
+  "evidence_links": [
+    "ev_ac41a967cee5fbd7e7fbe56e30e427df4fd813bc5f390f71e783c4119084232d"
+  ]
+}

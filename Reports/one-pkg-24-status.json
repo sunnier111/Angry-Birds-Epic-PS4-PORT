@@ -1,0 +1,18 @@
+{
+  "GeneratedUtc": "2026-11-28T22:05:00Z",
+  "Status": "implemented-built-uploaded-gameplay-unverified",
+  "UserRequest": "Level info must look like the All Stars parchment popup (title, description, Main Prize with icon).",
+  "Approach": "Instead of drawing a custom IMGUI panel, use the game's own BattleOverlay: HotSpotWorldMapViewBattle.ShowTooltip() renders the identical parchment popup with header, description and prize. L2 hold sends ShowTooltip to the focused hotspot; releasing L2 calls InfoOverlayMgr.HideBattleOverlay().",
+  "Retained": "Large character outlines (Brute) from v23, all-target outlines, elixir focus targets, console-only navigation, hidden development console.",
+  "StaticChecks": {
+    "UnityBuild": "Reports/build-WindowsLab-aa8dc733b5ca4faaadb12a0ea3369ae6.log: built, ExitCode 0, Unity 2021.3.6f1",
+    "PackageValidation": "PkgTool digest and metadata passed; 792 player files"
+  },
+  "Package": {
+    "Path": "Artifacts\\AngryBirdsEpic-PS4-OnePkg-24.pkg",
+    "SHA256": "E4A340DA935DA079C9432724BF692DC00F1DE28455F9BFAB08D1E5B10A6D0FC7",
+    "Bytes": 2143879168,
+    "ConsoleFileSizeConfirmed": true
+  },
+  "PS4HardwareObservation": "Not performed; needs install of v24 and visual check."
+}

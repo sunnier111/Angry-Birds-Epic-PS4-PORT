@@ -1,0 +1,17 @@
+{
+  "timeUtc": "2026-11-23T19:48:53.250808+00:00",
+  "status": "profile-uploaded-readback-verified-hardware-test-pending",
+  "remote": "/data/prospero-win/profiles/epic-port-lab.profile",
+  "beforeSha256": "fded91dded6392872bc5023014af0c000ed86c2e1d5f93b0a2b17b3cede46d8c",
+  "afterSha256": "07d1cbfc77c55e8ee5db8378f604a0b0b6d5a2c7c53e0239c9610de5dcc02480",
+  "changedFiles": 1,
+  "gameFilesChanged": 0,
+  "savesChanged": 0,
+  "controls": {
+    "leftStick": "mouse pointer",
+    "cross": "left mouse button",
+    "circle": "escape",
+    "options": "escape"
+  },
+  "hardwareTest": "pending"
+}

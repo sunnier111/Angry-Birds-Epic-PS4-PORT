@@ -1,0 +1,39 @@
+{
+  "GeneratedUtc": "2026-11-28T23:59:16.4702916Z",
+  "Status": "created-static-validation-passed-hardware-unverified",
+  "Package": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Artifacts\\AngryBirdsEpic-PS4-OnePkg-29.pkg",
+  "Bytes": 2143879168,
+  "SHA256": "B728C664BC695426701D52EDA0D1A8B6EBD8B2EA87A7799B9D790E2A8C9F5377",
+  "Title": "Angry Birds Epic",
+  "TitleId": "ABEP00001",
+  "ContentId": "IV0000-ABEP00001_00-ABEPICPORT000001",
+  "GameFiles": 792,
+  "IconSource": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Artifacts\\AngryBirdsEpic-PS4-AppIcon.png",
+  "IconSHA256": "4D54B46C21DDFA79596F8EDC9EC3462364609D644A276487621476CEA1EAD1B1",
+  "RuntimeBundled": true,
+  "GameBundled": true,
+  "EmbeddedRuntimeEntry": "/app0/orbiswin_runtime.elf",
+  "LaunchTarget": "/app0/EpicPortLab/EpicPortLab.exe",
+  "LaunchArguments": [
+    "profile=epic-port-bundled"
+  ],
+  "ManifestEntries": 2616,
+  "PackageTool": "Local LibOrbisPkg source build with iterative PlayGo hash sizing fix",
+  "PackageToolPath": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Artifacts\\LibOrbisPkg-patched\\PkgTool.Core.dll",
+  "RequiresInstalledOrbisWinApp": false,
+  "RequiresExistingProfileAndWinePrefix": true,
+  "RequiredConsoleProfile": "/data/prospero-win/profiles/epic-port-bundled.profile",
+  "ProfileFileForConsole": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Artifacts\\AngryBirdsEpic-OnePkgBuild-20261128-235838\\profiles\\epic-port-bundled.profile",
+  "ProfileSHA256": "AF6D474F69EBD6D15C5E5894672E3686F6E7336D9DA23E6DF54901D25CC6A786",
+  "RequiredConsolePrefix": "/data/prospero-win/prefixes/epic-port-lab",
+  "ExistingGamePrefixIsReused": true,
+  "UsesZDriveApp0Path": true,
+  "UnityBuild": "WindowsLab Mono x86_64; not a native PS4 Unity build",
+  "PackageValidation": "PkgTool PKG digest and required outer metadata checks passed",
+  "HardwareLaunchVerified": false,
+  "Limitations": [
+    "The bundle embeds the Windows player and the Orbis-Win runtime; it does not install a separate Orbis-Win app.",
+    "Orbis-Win still requires its matching profile and complete Wine prefix under /data/prospero-win. This PS4 already has the prefix; the bundled profile must be copied to /data/prospero-win/profiles/epic-port-bundled.profile. The PKG does not contain user saves or a Wine prefix.",
+    "The bootstrap uses sceSystemServiceLoadExec to run the embedded runtime SELF. A PS4 launch test is required to verify this chain and the Z:\\app0 game path."
+  ]
+}

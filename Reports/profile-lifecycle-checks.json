@@ -1,0 +1,93 @@
+{
+  "GeneratedUtc": "2026-11-22T11:31:33.7728083Z",
+  "Checks": 17,
+  "Failures": 0,
+  "Boundary": "Actual profile manager, string/binary serializer, original DLL models and file storage; clocks, cron/session/remote scheduling and Unity path/preferences are controlled boundaries; no Unity or console suspend",
+  "Results": [
+    {
+      "Name": "one save persists the new timestamp, activity and version",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "rejected save preserves timestamp/activity/version and current profile",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "failed replacement preserves the old file and mutable save metadata",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "empty serialization cannot erase an existing profile",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "null profile fails without writing",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "null deserialization is rejected",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "malformed profile is preserved for inspection",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "null resume profile leaves no cron blocker",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "null resume snapshot leaves no cron blocker",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "serialization exception during resume releases all resume state",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "resume hashes one actual serialized snapshot",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "remote scheduling exception unblocks resume and permits retry",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "a pending resume request cannot overlap another request",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "pause writes the actual profile before the cron sync",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "pause with no profile skips local and remote writes",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "a rejected pause save is reported before any sync",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "pause I/O failure is reported and retried after resume",
+      "Passed": true,
+      "Error": null
+    }
+  ]
+}

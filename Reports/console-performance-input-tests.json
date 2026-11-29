@@ -1,0 +1,6 @@
+{
+  "GeneratedUtc": "2026-11-24T14:46:09.0730214Z",
+  "Checks": 14,
+  "Failures": 0,
+  "Boundary": "Actual PortInput and PointerState with deterministic Unity input/clock test doubles; no controller hardware"
+}

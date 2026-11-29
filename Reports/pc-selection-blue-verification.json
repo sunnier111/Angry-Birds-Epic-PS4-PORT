@@ -1,0 +1,13 @@
+{
+  "Status": "desktop-selection-blue-verified",
+  "BuildReport": "Reports/build-WindowsLab-selection-blue.json",
+  "Log": "Reports/PC-selection-blue.log",
+  "AgentObserved": ["Selected map node uses user atlas; other nodes retain original texture", "Blue contour follows the round camp button", "Keyboard confirm opens camp", "Camp shop prop is selectable and has a blue silhouette contour", "Options button has a matching blue contour"],
+  "UserConfirmed": "After projection fix, bird and pig outlines coincide with characters: Tak, pokrywaja sie",
+  "Screenshot": "Reports/selection-blue-button.png",
+  "Tests": {"ControlFlow": "14/14", "Focus": "17/17", "PreparationGuard": "6/6", "Cutscene": "11/11"},
+  "TestsBoundary": "Control flow tests exercise actual ConsoleControls with Unity/services and visual helper test doubles; render alignment is checked in PC player, not these tests",
+  "KnownWarning": "Inherited missing animation state Idle remains unresolved",
+  "PS4HardwareObservation": "Not performed for this build",
+  "Cleanup": "Test PID15356 closed; latest lab progress archived to Artifacts/pc-selection-blue-tested-save; previous lab save restored; node_repl capture reset"
+}

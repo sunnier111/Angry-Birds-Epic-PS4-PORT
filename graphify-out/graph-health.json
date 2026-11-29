@@ -1,0 +1,199 @@
+{
+  "node_count": 479,
+  "unverified_node_count": 0,
+  "raw_edge_count": 782,
+  "non_object_edges": 0,
+  "missing_endpoint_edges": 0,
+  "dangling_endpoint_edges": 125,
+  "external_reference_edges": 0,
+  "self_loop_edges": 0,
+  "valid_candidate_edges": 657,
+  "exact_duplicate_edges": 0,
+  "directed_unique_endpoint_pairs": 645,
+  "directed_same_endpoint_collapsed_edges": 12,
+  "undirected_unique_endpoint_pairs": 644,
+  "undirected_same_endpoint_collapsed_edges": 13,
+  "same_endpoint_group_count": 12,
+  "relation_variant_groups": 7,
+  "source_file_variant_groups": 0,
+  "source_location_variant_groups": 3,
+  "context_variant_groups": 2,
+  "post_build_graph_type": "Graph",
+  "post_build_node_count": 521,
+  "post_build_edge_count": 769,
+  "post_build_error": "",
+  "producer_suppression": {
+    "path": "C:\\Users\\brun1\\AppData\\Roaming\\uv\\tools\\graphifyy\\Lib\\site-packages\\graphify\\extract.py",
+    "total_sites": 12,
+    "sites": [
+      {
+        "line": 2056,
+        "name": "seen_ids",
+        "tuple_arity": 0,
+        "sample": "seen_ids = {n[\"id\"] for n in nodes}"
+      },
+      {
+        "line": 2751,
+        "name": "seen_ids",
+        "tuple_arity": 0,
+        "sample": "seen_ids = {n[\"id\"] for n in nodes}"
+      },
+      {
+        "line": 2753,
+        "name": "seen_doc_refs",
+        "tuple_arity": 0,
+        "sample": "seen_doc_refs: set[str] = set()"
+      },
+      {
+        "line": 3420,
+        "name": "seen_ids",
+        "tuple_arity": 0,
+        "sample": "seen_ids: set[str] = {n[\"id\"] for n in nodes}"
+      },
+      {
+        "line": 3567,
+        "name": "seen_ids",
+        "tuple_arity": 0,
+        "sample": "seen_ids = {n.get(\"id\") for n in nodes}"
+      },
+      {
+        "line": 5320,
+        "name": "seen_keys",
+        "tuple_arity": 0,
+        "sample": "seen_keys: set[tuple] = set()"
+      },
+      {
+        "line": 5506,
+        "name": "seen_keys",
+        "tuple_arity": 0,
+        "sample": "seen_keys: set[tuple] = set()"
+      },
+      {
+        "line": 10371,
+        "name": "seen_ids",
+        "tuple_arity": 0,
+        "sample": "seen_ids: set[str] = set()"
+      },
+      {
+        "line": 10479,
+        "name": "seen_ids",
+        "tuple_arity": 0,
+        "sample": "seen_ids: set[str] = set()"
+      },
+      {
+        "line": 10558,
+        "name": "seen_ids",
+        "tuple_arity": 0,
+        "sample": "seen_ids: set[str] = set()"
+      },
+      {
+        "line": 11083,
+        "name": "seen_ids",
+        "tuple_arity": 0,
+        "sample": "seen_ids: set[str] = set()"
+      },
+      {
+        "line": 11084,
+        "name": "seen_edges",
+        "tuple_arity": 4,
+        "sample": "seen_edges: set[tuple[str, str, str, str | None]] = set()"
+      }
+    ],
+    "error": ""
+  },
+  "examples": [
+    {
+      "source": "tests_buildlauncher_test_launcher",
+      "target": "tests_buildlauncher_test_launcher_check",
+      "edge_count": 2,
+      "relations": [
+        "calls",
+        "contains"
+      ],
+      "source_files": [
+        "Tests/BuildLauncher/Test-Launcher.ps1"
+      ],
+      "source_locations": [
+        "L25",
+        "L7"
+      ],
+      "contexts": [
+        ""
+      ]
+    },
+    {
+      "source": "tests_buildlauncher_test_launcher",
+      "target": "tests_buildlauncher_test_launcher_invoke_check",
+      "edge_count": 2,
+      "relations": [
+        "calls",
+        "contains"
+      ],
+      "source_files": [
+        "Tests/BuildLauncher/Test-Launcher.ps1"
+      ],
+      "source_locations": [
+        "L12",
+        "L26"
+      ],
+      "contexts": [
+        ""
+      ]
+    },
+    {
+      "source": "tests_inputbridgetests_unityinputstub_unityengine_input",
+      "target": "hashset",
+      "edge_count": 2,
+      "relations": [
+        "references"
+      ],
+      "source_files": [
+        "Tests/InputBridgeTests/UnityInputStub.cs"
+      ],
+      "source_locations": [
+        "L20",
+        "L21"
+      ],
+      "contexts": [
+        "field"
+      ]
+    },
+    {
+      "source": "tests_inputbridgetests_unityinputstub_unityengine_input",
+      "target": "tests_inputbridgetests_unityinputstub_unityengine_keycode",
+      "edge_count": 2,
+      "relations": [
+        "references"
+      ],
+      "source_files": [
+        "Tests/InputBridgeTests/UnityInputStub.cs"
+      ],
+      "source_locations": [
+        "L20",
+        "L21"
+      ],
+      "contexts": [
+        "generic_arg"
+      ]
+    },
+    {
+      "source": "tests_preparationguard_test_guard",
+      "target": "tests_preparationguard_test_guard_check",
+      "edge_count": 2,
+      "relations": [
+        "calls",
+        "contains"
+      ],
+      "source_files": [
+        "Tests/PreparationGuard/Test-Guard.ps1"
+      ],
+      "source_locations": [
+        "L11",
+        "L47"
+      ],
+      "contexts": [
+        ""
+      ]
+    }
+  ]
+}

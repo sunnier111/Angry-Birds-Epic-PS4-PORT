@@ -1,0 +1,15 @@
+C:\Users\brun1\Documents\ChatGPT\PS4 PORT\Tests\VideoCutsceneTests\HostBoundary.cs(57,72): warning CS0067: Zdarzenie „UIInputTrigger.Clicked” nie jest nigdy używane [C:\Users\brun1\Documents\ChatGPT\PS4 PORT\Tests\VideoCutsceneTests\VideoCutsceneTests.csproj]
+C:\Users\brun1\Documents\ChatGPT\PS4 PORT\Game\Assets\Scripts\Assembly-CSharp\VideoCutsceneStateMgr.cs(23,17): warning CS0649: Do pola „VideoCutsceneStateMgr.m_FallbackSceneTitle” nigdy nie jest przypisywana wartość i będzie ono mieć zawsze wartość domyślną null [C:\Users\brun1\Documents\ChatGPT\PS4 PORT\Tests\VideoCutsceneTests\VideoCutsceneTests.csproj]
+C:\Users\brun1\Documents\ChatGPT\PS4 PORT\Tests\VideoCutsceneTests\HostBoundary.cs(49,101): warning CS0067: Zdarzenie „EtceteraAndroidManager.alertButtonClickedEvent” nie jest nigdy używane [C:\Users\brun1\Documents\ChatGPT\PS4 PORT\Tests\VideoCutsceneTests\VideoCutsceneTests.csproj]
+C:\Users\brun1\Documents\ChatGPT\PS4 PORT\Game\Assets\Scripts\Assembly-CSharp\VideoCutsceneStateMgr.cs(27,15): warning CS0414: Pole „VideoCutsceneStateMgr.m_Left” jest przypisane, lecz jego wartość nie jest nigdy używana [C:\Users\brun1\Documents\ChatGPT\PS4 PORT\Tests\VideoCutsceneTests\VideoCutsceneTests.csproj]
+PASS early click does not consume story or request transition
+PASS skip and video completion finish only once
+PASS intro without a story item still transitions
+PASS unsupported video falls back once and never skips the comic
+PASS normal video completion still advances and ignores late decoder errors
+PASS missing video fallback is also idempotent
+PASS comic X is ignored before ready and advances without pointer position
+PASS comic skip consumes story and transitions exactly once
+PASS X after the final comic panel leaves once without a click target
+PASS comic skip with no pending story does not dereference a missing id
+PASS cancelling the comic exit popup restores X and skip controls

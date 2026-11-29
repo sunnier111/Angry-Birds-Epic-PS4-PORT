@@ -1,0 +1,31 @@
+{
+  "GeneratedUtc": "2026-11-24T19:57:40.3636124Z",
+  "Status": "superseded-user-reported-shop-prices-still-unchanged",
+  "Implementation": [
+    "The original coin-price patch looked for lucky_coin output in the wrong balancing record type; user reported it did not work.",
+    "Elite availability also remained incomplete. See Reports/shop-offer-fix-status.json for the corrected build and transfer."
+  ],
+  "StaticChecks": {
+    "Build": "Unity 2021.3.6f1 WindowsLab built, ExitCode 0",
+    "PlayerValidation": "792 files, 0 blockers",
+    "PreparationGuard": "6/6"
+  },
+  "PS4Route": "WindowsLab transferred into the experimental Orbis-Win prefix; this is not a native PS4 Unity build",
+  "FTP": "GoldHEN greeting verified at 192.168.100.212:2121",
+  "Transfer": {
+    "TrustSize": false,
+    "RemovedFiles": 0,
+    "TotalFilesReadBack": 11,
+    "FilesSent": 3,
+    "Delete": false,
+    "ChangedFilesReadBack": 8,
+    "ProfileSHA256": "666d332489c7d906211be7f541f6101af207a555db749b77cf1b0905909fe865",
+    "Force": false
+  },
+  "SaveBackup": "Artifacts/ps4-save-before-shop-changes.tar.gz",
+  "SaveBackupSHA256": "0a956534dccbd31c7cebe2c12779891bb864239c2e98f25633020a4ce9fc274e",
+  "DesktopPlayTesting": "Not performed for this store update",
+  "PS4HardwareObservation": "No live shop interaction or visual gameplay observation",
+  "Reference": "Prepare-Port reported reference unchanged; decompilation preserved",
+  "SupersededBy": "Reports/shop-offer-fix-status.json"
+}

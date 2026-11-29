@@ -1,0 +1,28 @@
+{
+  "Status": "deployed-readback-verified-hardware-unobserved",
+  "Implementation": [
+    "Clean startup image prepared at exactly 1920x1080",
+    "Original NGUI loading body, blue fill and progress indicator rendered as live UI",
+    "Progress based on completed initialization milestones and actual loaded-scene fraction; no clock or FakeProgress",
+    "Edition image displayed once at startup; subsequent native loading screens preserved"
+  ],
+  "StaticChecks": {
+    "FocusCropStartup": 33,
+    "ControlFlow": 19,
+    "PreparationGuard": 6,
+    "Launcher": 10,
+    "StartupViewLifecycle": 7
+  },
+  "UnityImportCompilation": "Reports/build-WindowsLab-native-startup-bar.json: built, pinned Unity2021.3.6f1",
+  "GPUVisualCheck": "Reports/startup-bar-render-audit.json: D3D11 render at 1920x1080, original sprite geometry/UVs, visibly different 25% and 75% fills",
+  "DesktopPlayTesting": "Earlier console-performance player confirmed native font hints without box; current startup bar verified in Unity GPU fixture, not a live player boot",
+  "PS4HardwareObservation": "No gameplay or FPS run observed for this build",
+  "ProgressLimit": "Weighted completed-work phases, not measured bytes or remaining duration; synchronous loads may pause frame updates",
+  "SaveBackup": "Artifacts/ps4-save-before-native-startup-bar.tar.gz",
+  "SaveBackupSHA256": "bd0d4dee31514e82fd0a2957cdbe7d035837bf42c5814eafb5c010a4e461f6fa",
+  "ReferenceModified": false,
+  "OriginalEpicPCProfileModified": false,
+  "PCLabCleanup": "Latest lab state archived to Artifacts/pc-native-startup-bar-tested-save; original lab snapshot restored; no active screen capture",
+  "PS4Installation": "Reports/ps4-native-startup-bar-verified.json; all 484 changed player files, profile, links and 8 user/registry files verified; no deletion or user save change",
+  "FullReferenceCheck": "28882 files, 34 allowed adaptations, 0 unexpected changes"
+}

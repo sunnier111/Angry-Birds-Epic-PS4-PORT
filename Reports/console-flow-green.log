@@ -1,0 +1,4 @@
+PASS comic exit popup receives X instead of advancing the comic
+PASS video exit popup cannot be skipped behind its buttons
+PASS a confirm pulse cannot leave a menu button held after focus loss
+PASS cancel takes priority over a simultaneous menu confirm

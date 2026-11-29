@@ -1,0 +1,66 @@
+{
+  "GeneratedUtc": "2026-11-22T18:17:12.0240595Z",
+  "UnityEditor": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS3 PORT-private\\tools\\Unity2021\\2021.3.6f1\\Editor\\Unity.exe",
+  "Output": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Artifacts\\UnityAssemblyCompile-9403f668e8664b4da708df21ed0f342b",
+  "Results": [
+    {
+      "Assembly": "Assembly-CSharp-firstpass",
+      "ExitCode": 0,
+      "SourceResponse": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Game\\Library\\Bee\\artifacts\\1900b0aE.dag\\Assembly-CSharp-firstpass.rsp",
+      "SourceResponseSHA256": "3571FEF88B69707E22DE04483FB28DDC9AB1781AF97366D7C5126FBDDC37344C",
+      "ExcludedRemovedPackageReferences": [
+        "Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.Editor.ref.dll",
+        "Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.Runtime.ref.dll",
+        "Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.ShaderLibrary.ref.dll",
+        "Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.ref.dll",
+        "Library/Bee/artifacts/1900b0aE.dag/Unity.Searcher.Editor.ref.dll",
+        "Library/Bee/artifacts/1900b0aE.dag/Unity.ShaderGraph.Editor.ref.dll",
+        "Library/Bee/artifacts/1900b0aE.dag/UnityEngine.Advertisements.Editor.ref.dll",
+        "Library/Bee/artifacts/1900b0aE.dag/UnityEngine.Advertisements.ref.dll",
+        "Library/Bee/artifacts/1900b0aE.dag/UnityEngine.Monetization.ref.dll"
+      ],
+      "Log": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Artifacts\\UnityAssemblyCompile-9403f668e8664b4da708df21ed0f342b\\Assembly-CSharp-firstpass.log",
+      "Output": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Artifacts\\UnityAssemblyCompile-9403f668e8664b4da708df21ed0f342b\\Assembly-CSharp-firstpass.dll"
+    },
+    {
+      "Assembly": "Assembly-CSharp",
+      "ExitCode": 0,
+      "SourceResponse": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Game\\Library\\Bee\\artifacts\\1900b0aE.dag\\Assembly-CSharp.rsp",
+      "SourceResponseSHA256": "06A307EAE2459FD17112C6D6963AC876F80698A4FA76094515AE5E3956053195",
+      "ExcludedRemovedPackageReferences": [
+        "Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.Editor.ref.dll",
+        "Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.Runtime.ref.dll",
+        "Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.ShaderLibrary.ref.dll",
+        "Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.ref.dll",
+        "Library/Bee/artifacts/1900b0aE.dag/Unity.Searcher.Editor.ref.dll",
+        "Library/Bee/artifacts/1900b0aE.dag/Unity.ShaderGraph.Editor.ref.dll",
+        "Library/Bee/artifacts/1900b0aE.dag/UnityEngine.Advertisements.Editor.ref.dll",
+        "Library/Bee/artifacts/1900b0aE.dag/UnityEngine.Advertisements.ref.dll",
+        "Library/Bee/artifacts/1900b0aE.dag/UnityEngine.Monetization.ref.dll"
+      ],
+      "Log": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Artifacts\\UnityAssemblyCompile-9403f668e8664b4da708df21ed0f342b\\Assembly-CSharp.log",
+      "Output": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Artifacts\\UnityAssemblyCompile-9403f668e8664b4da708df21ed0f342b\\Assembly-CSharp.dll"
+    },
+    {
+      "Assembly": "Assembly-CSharp-Editor",
+      "ExitCode": 0,
+      "SourceResponse": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Game\\Library\\Bee\\artifacts\\1900b0aE.dag\\Assembly-CSharp-Editor.rsp",
+      "SourceResponseSHA256": "BE1DCE85CEBE72AC6AD8348111C186EB5D2D10806FB4BE26221D28655AEC3E98",
+      "ExcludedRemovedPackageReferences": [
+        "Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.Editor.ref.dll",
+        "Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.Runtime.ref.dll",
+        "Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.ShaderLibrary.ref.dll",
+        "Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.ref.dll",
+        "Library/Bee/artifacts/1900b0aE.dag/Unity.Searcher.Editor.ref.dll",
+        "Library/Bee/artifacts/1900b0aE.dag/Unity.ShaderGraph.Editor.ref.dll",
+        "Library/Bee/artifacts/1900b0aE.dag/UnityEngine.Advertisements.Editor.ref.dll",
+        "Library/Bee/artifacts/1900b0aE.dag/UnityEngine.Advertisements.ref.dll",
+        "Library/Bee/artifacts/1900b0aE.dag/UnityEngine.Monetization.ref.dll"
+      ],
+      "Log": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Artifacts\\UnityAssemblyCompile-9403f668e8664b4da708df21ed0f342b\\Assembly-CSharp-Editor.log",
+      "Output": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Artifacts\\UnityAssemblyCompile-9403f668e8664b4da708df21ed0f342b\\Assembly-CSharp-Editor.dll"
+    }
+  ],
+  "Succeeded": true,
+  "Scope": "Standalone C# compilation using Unity-generated response files and bundled compiler. Removed-package assembly references excluded according to package asmdefs. Outputs isolated from Unity cache. No Unity import, asset serialization, player build, gameplay or PS4 execution."
+}

@@ -1,0 +1,25 @@
+{
+  "GeneratedUtc": "2026-11-24T22:28:42.1761699Z",
+  "Method": "PS Remote Play to the user-reported PS4",
+  "PackageTitle": "Angry Birds Epic",
+  "TitleId": "ABEP00001",
+  "PackageInstalled": true,
+  "InstallationEvidence": [
+    "XMB tile displayed with title Angry Birds Epic and Start option.",
+    "/user/app/ABEP00001/app.pkg is 2,143,354,880 bytes.",
+    "/user/app/ABEP00001/app.json names the transferred PKG path.",
+    "/user/appmeta/ABEP00001/icon0.png exists."
+  ],
+  "LaunchAttempted": true,
+  "LaunchResult": "failed",
+  "ErrorCode": "CE-30008-1",
+  "ErrorMessage": "Nie można uruchomić aplikacji",
+  "RuntimeReached": null,
+  "RuntimeReachedReason": "No app startup screen or filtered runtime/klog line was captured; the error does not isolate eboot load from bootstrap/runtime transition.",
+  "UserSaveOrExistingPrefixChanged": false,
+  "KlogPort3232Reachable": true,
+  "KlogRelevantLaunchLinesCaptured": false,
+  "NextAction": "Diagnose and fix package eboot/launch path, then create a new package using the attached PS4 cover icon.",
+  "NextPackageIconSource": "Artifacts/AngryBirdsEpic-PS4-AppIcon.png",
+  "NextPackageIconSha256": "4D54B46C21DDFA79596F8EDC9EC3462364609D644A276487621476CEA1EAD1B1"
+}

@@ -1,0 +1,23 @@
+{
+  "GeneratedUtc": "2026-11-22T11:39:14.8491948Z",
+  "Checks": 4,
+  "Failures": 0,
+  "Results": [
+    {
+      "Path": "Tools/Prepare-Port.ps1",
+      "Errors": []
+    },
+    {
+      "Path": "Tools/Verify-Reference.ps1",
+      "Errors": []
+    },
+    {
+      "Path": "Tools/Package-Foundation.ps1",
+      "Errors": []
+    },
+    {
+      "Path": "Tests/PreparationGuard/Test-Guard.ps1",
+      "Errors": []
+    }
+  ]
+}

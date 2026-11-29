@@ -1,0 +1,22 @@
+{
+  "GeneratedUtc": "2026-11-26T22:30:00Z",
+  "Status": "diagnostic-build-uploaded-gameplay-unverified",
+  "Reason": "Repeated black-bar fixes were guesses. v16 adds a runtime UI dump so the exact NGUI widget can be identified instead of guessing again.",
+  "Diagnostic": "Every 5 s ConsoleControls.DumpBottomWidgets writes all active UIWidgets wider than 50% of screen whose bottom is within 12% of the screen to <Application.persistentDataPath>/epicport_bottom_ui.txt",
+  "AlsoInBuild": [
+    "All R3 wording removed from hints (R1x2 only)",
+    "Free-mode cursor driven by D-pad/arrow keys with the hand texture; no jittery right-stick axes",
+    "Oversized outline regions skipped"
+  ],
+  "StaticChecks": {
+    "UnityBuild": "Reports/build-WindowsLab-7281674c792447018d00490afe4f228f.log: built, ExitCode 0, Unity 2021.3.6f1",
+    "PackageValidation": "PkgTool digest and metadata passed; 792 player files"
+  },
+  "Package": {
+    "Path": "Artifacts\\AngryBirdsEpic-PS4-OnePkg-16.pkg",
+    "SHA256": "8DFC13D0A0959BFFA46A998A93E02F04C06312DC2BB2EA6FBC539A40D60D31F2",
+    "Bytes": 2144010240,
+    "ConsoleFileSizeConfirmed": true
+  },
+  "NextStep": "Install v16, start a game session for ~10 s, then say so. The dump file can be read over FTP from the console and the exact widget disabled in v17."
+}

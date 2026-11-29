@@ -1,0 +1,6 @@
+Assertion failed on expression: 'SUCCEEDED(hr)'
+Assertion failed on expression: 'wmiOpened'
+Assertion failed on expression: 'SUCCEEDED(hr)'
+Assertion failed on expression: 'SUCCEEDED(hr)'
+[LicensingClient] Channel doesn't exist: "LicenseClient-brun1"
+[Licensing::Module] Successfully launched the LicensingClient (PId: 4932)

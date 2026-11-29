@@ -1,0 +1,39 @@
+{
+  "GeneratedUtc": "2026-11-24T15:23:40.7348876Z",
+  "Status": "native-startup-bar-deployed-readback-verified-hardware-unobserved",
+  "Access": {
+    "WMI": "approved execution succeeded",
+    "Docker": "Linux Engine running",
+    "Approval": "require_escalated available and successfully used",
+    "FTP": "anonymous login, upload and full read-back hash verification succeeded"
+  },
+  "Implementation": [
+    "Real original progress bar over the approved FullHD startup background; later loading screens preserved",
+    "Immediate cyan acting-bird color, outlines hidden outside action choice",
+    "Cropped outline rendering and reused buffers; native font hints without box",
+    "Shop focus isolation, horizontal offer reveal and animation guard"
+  ],
+  "StaticChecks": {
+    "PreparationGuard": "6/6",
+    "LauncherPS7": "10/10",
+    "VideoCutscene": "11/11",
+    "LauncherPS51": "10/10",
+    "ConsoleFocus": "17/17",
+    "InputBridge": "14/14",
+    "ConsoleControlFlow": "14/14",
+    "LocalAssets": "10/10",
+    "ReferenceIntegrity": "28882 files, 32 planned adaptations, 0 unexpected changes"
+  },
+  "UnityImportCompilation": "Reports/build-WindowsLab-native-startup-bar.json: built with pinned Unity2021.3.6f1",
+  "WindowsBuild": "Full WindowsLab player; GPU native progress bar audit passed at 1920x1080",
+  "DesktopPlayTesting": "Earlier console-performance player hints observed; current startup progress verified with real Unity GPU rendering fixtures and lifecycle tests, not a live player boot",
+  "KnownWarning": "Missing animation state Idle",
+  "PS4Runtime": "v0.0.9 staged with full SHA-256 verified; user confirmed installation and launcher opens; marker observed in hardware log",
+  "PS4GameBuild": "Complete WindowsLab player and initialized matching Wine prefix passed local full-player hash validation",
+  "PS4GameInstallation": "native-startup-bar uploaded; 484 changed files and all 8 user/registry files read-back SHA verified. Reports/ps4-native-startup-bar-verified.json",
+  "PS4GameHardwareObservation": "No live gameplay or FPS observation of this build",
+  "ReferenceModified": false,
+  "ExistingEpicPCProfileModified": false,
+  "LicensesModified": false,
+  "CaptureCleanup": "No active capture; own player2752 closed, lab save archived and earlier lab restored"
+}

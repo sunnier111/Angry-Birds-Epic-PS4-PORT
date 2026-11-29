@@ -1,0 +1,18 @@
+{
+  "GeneratedUtc": "2026-11-24T19:29:53.0762698Z",
+  "Target": "WindowsLab",
+  "RequiredUnity": "2021.3.6f1",
+  "Project": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Game",
+  "Editor": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS3 PORT-private\\tools\\Unity2021\\2021.3.6f1\\Editor\\Unity.exe",
+  "EditorVersion": "2021.3.6f1_7da38d85baf6",
+  "Status": "failed",
+  "UnityStarted": true,
+  "ExitCode": 0,
+  "Log": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Reports\\UnityBuild-WindowsLab-6eaf9c72edb442539ec66444e2d9748d.log",
+  "Blockers": [
+    "Unity could not access WMI in this execution session.",
+    "Unity licensing IPC timed out in this execution session.",
+    "Unity fallback licensing rejected machine binding in this execution session; this does not establish the license state in the normal user session. Preserve the existing license."
+  ],
+  "Evidence": "Build invocation only; no installation, gameplay or console hardware observation. PS4Standard requires the standard Unity backend and does not establish homebrew compatibility."
+}

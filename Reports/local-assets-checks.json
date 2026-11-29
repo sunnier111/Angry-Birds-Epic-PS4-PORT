@@ -1,0 +1,58 @@
+{
+  "GeneratedUtc": "2026-11-22T10:28:32.4064209Z",
+  "Checks": 10,
+  "Failures": 0,
+  "Boundary": "Actual local asset provider/cache/loader/path code; original model DLLs; .NET 8 temporary files; Unity scheduler and index persistence test doubles",
+  "Results": [
+    {
+      "Name": "interface initialization returns the offline provider",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "metadata and an asset load through the actual local pipeline",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "missing metadata reports one terminal error with the requested name",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "single missing asset returns null rather than throwing or hanging",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "a vanished cached asset is rejected rather than returned as success",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "an already cached batch still completes exactly once",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "offline balancing continuation is invoked exactly once",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "absolute path existence and MD5 match actual file bytes",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "file URI with escaped spaces and Unicode maps to the correct local file",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "physical deletion removes only the selected fixture",
+      "Passed": true,
+      "Error": null
+    }
+  ]
+}

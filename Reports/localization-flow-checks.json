@@ -1,0 +1,118 @@
+{
+  "GeneratedUtc": "2026-11-22T10:50:11.9319696Z",
+  "Checks": 22,
+  "Failures": 0,
+  "Boundary": "Actual locale service, loaders, binary serializer, DLL models/compression and font-switch logic; Unity language/Resources/WWW/scheduler/font objects are controlled test doubles, no glyph rendering",
+  "Results": [
+    {
+      "Name": "system locale Japanese / ja-JP",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "system locale Korean / ko-KR",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "system locale ChineseSimplified / zh-CN",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "system locale ChineseTraditional / zh-TW",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "system locale Chinese / zh-CN",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "system locale Chinese / zh-TW",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "system locale Chinese / zh-HK",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "system locale Chinese / zh-MO",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "system locale Portuguese / pt-PT",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "system locale Polish / pl-PL",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "live selection and actual serializer Chinese__Simplified_",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "live selection and actual serializer Chinese__Traditional_",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "live selection and actual serializer English",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "live selection and actual serializer French",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "live selection and actual serializer German",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "live selection and actual serializer Italian",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "live selection and actual serializer Japanese",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "live selection and actual serializer Korean",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "live selection and actual serializer Portuguese__Brazil_",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "live selection and actual serializer Russian",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "live selection and actual serializer Spanish",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "font replacement references survive multiple language switches",
+      "Passed": true,
+      "Error": null
+    }
+  ]
+}

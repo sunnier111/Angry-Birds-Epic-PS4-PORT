@@ -1,0 +1,23 @@
+{
+  "Status": "matching-layout-dimensions-original-UVs",
+  "Files": [
+    {
+      "Path": "Game\\Assets\\Texture2D\\Hotspots_01.png",
+      "Width": 512,
+      "Height": 512,
+      "BitDepth": 8,
+      "ColorType": 6,
+      "SHA256": "8aecd4e1634a1ecc8adc7504334f5b8b9f2bd5d5a9bdadca1bc60b34e96ea484"
+    },
+    {
+      "Path": "PortOverlay\\Assets\\EpicPort\\Resources\\EpicConsole\\HotspotsSelected.png",
+      "Width": 512,
+      "Height": 512,
+      "BitDepth": 8,
+      "ColorType": 6,
+      "SHA256": "5b34e26b984b49183d5963d9688c4b9dedcde93d5f95e4e442469fa36c30d4f0"
+    }
+  ],
+  "SourceUserAttachment": "C:/Users/brun1/Downloads/Hotspots_01.png",
+  "PrivateOnly": true
+}

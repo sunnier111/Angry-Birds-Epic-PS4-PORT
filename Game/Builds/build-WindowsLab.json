@@ -1,0 +1,9 @@
+{
+    "StartedUtc": "2026-11-28T23:57:07.0140811Z",
+    "Result": "Succeeded",
+    "Target": "StandaloneWindows64",
+    "Output": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Game\\Builds\\WindowsLab\\EpicPortLab.exe",
+    "UnityVersion": "2021.3.6f1",
+    "SceneCount": 239,
+    "TotalBytes": 1581361664
+}

@@ -1,0 +1,4 @@
+FAIL comic exit popup receives X instead of advancing the comic: Unexpected control routing
+FAIL video exit popup cannot be skipped behind its buttons: Unexpected control routing
+FAIL a confirm pulse cannot leave a menu button held after focus loss: Unexpected control routing
+FAIL cancel takes priority over a simultaneous menu confirm: Unexpected control routing

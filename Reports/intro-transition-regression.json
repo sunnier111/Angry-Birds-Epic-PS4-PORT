@@ -1,0 +1,15 @@
+{
+  "GeneratedUtc": "2026-11-22T23:43:18.4656113Z",
+  "Source": "Game/Assets/Scripts/Assembly-CSharp/VideoCutsceneStateMgr.cs",
+  "TestProject": "Tests/VideoCutsceneTests",
+  "Before": "3/3 failures: early transition, duplicate leave null reference, null story null reference",
+  "After": "6/6 passed, including unsupported decoder and normal video completion",
+  "Scope": "Actual cutscene code, controlled Unity scheduler/video/UI and service boundaries",
+  "UnityBuild": "Reports/build-WindowsLab-video-fallback.json",
+  "PCObservation": "Reports/windows-intro-fix-observation.json",
+  "ReferenceIntegrity": "Reports/reference-integrity.json: 28882 files, 30 planned adaptations, zero unplanned changes",
+  "PS4EpicObserved": false,
+  "DecoderHardwareEvidence": "Reports/HardwareTrials/job-one/Player.log: WindowsVideoMedia 0xc00d36c4 Unsupported bytestream type",
+  "UpdateVerification": "Reports/ps4-video-fallback-verified.json",
+  "DecoderTestsBefore": "Two new error/fallback tests failed before the decoder fix; the three transition tests still passed"
+}

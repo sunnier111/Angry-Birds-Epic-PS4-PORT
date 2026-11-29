@@ -1,0 +1,36 @@
+{
+  "root": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT",
+  "detected_files": 27,
+  "words": 8834,
+  "code_files": 22,
+  "documents_fully_read": 5,
+  "game_and_sdk_indexed": false,
+  "excluded_roots": [
+    "Game",
+    "Toolchains",
+    "Reports",
+    "Artifacts"
+  ],
+  "code_files_without_symbols": [
+    "Tests\\PointerTests\\Program.cs",
+    "Tools\\EpicDataAudit\\Program.cs",
+    "Tools\\Get-OpenOrbisTools.ps1",
+    "Tools\\Invoke-Preflight.ps1",
+    "Tools\\Package-Foundation.ps1",
+    "Tools\\Test-Console.ps1",
+    "Tools\\Test-OpenOrbis.ps1",
+    "Tools\\Verify-Reference.ps1"
+  ],
+  "skipped_config_files": [
+    "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Config\\target.json",
+    "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Config\\toolchain.json"
+  ],
+  "semantic_token_usage": {
+    "status": "not exposed by host",
+    "input": null,
+    "output": null
+  },
+  "raw_dangling_endpoint_edges": 35,
+  "undirected_collapsed_edges": 2,
+  "new_builds_or_hardware_tests": false
+}

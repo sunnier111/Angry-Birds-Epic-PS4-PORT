@@ -1,0 +1,16 @@
+{
+  "GeneratedUtc": "2026-11-22T11:45:35.0328015Z",
+  "ManifestBeforeSHA256": "C7CAE0D9DCB7F6EDBE23D9ACC3038545B09FA3AFBEACEE50AEB43CC37C7C4F4B",
+  "ManifestAfterSHA256": "C7CAE0D9DCB7F6EDBE23D9ACC3038545B09FA3AFBEACEE50AEB43CC37C7C4F4B",
+  "ManifestIdentical": true,
+  "RepairReportIdentical": true,
+  "FontReportIdentical": true,
+  "FontReportBeforeSHA256": "4216B0A1C54A3BF3249D3F6CEBE5074A17F8E2B6330854CD7431E14F2B29ED8D",
+  "FontReportAfterSHA256": "4216B0A1C54A3BF3249D3F6CEBE5074A17F8E2B6330854CD7431E14F2B29ED8D",
+  "PlannedFiles": 27,
+  "PlannedHashMismatches": 0,
+  "OverlayHashMismatches": 0,
+  "GeneratedFontPrefabs": 12,
+  "GeneratedFontMismatches": 0,
+  "Verified": true
+}

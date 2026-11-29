@@ -1,0 +1,8 @@
+{
+    "Status": "passed",
+    "Width": 1920,
+    "Height": 1080,
+    "CyanPixels25": 9436,
+    "CyanPixels75": 29079,
+    "Boundary": "Unity2021 D3D11 GPU rendering of original ContentLoader sprite geometry and atlas UVs; 25% and 75% fixtures, not PS4 or live loading timing."
+}

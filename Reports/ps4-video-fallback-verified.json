@@ -1,0 +1,23 @@
+{
+  "Status": "video-fallback-update-sha256-verified",
+  "ChangedFiles": {
+    "drive_c/Games/EpicPortLab/EpicPortLab_Data/Managed/Assembly-CSharp.dll": [
+      4747264,
+      "b5562a3ddbc6970669c225184c9098889ba1cbb70260a79f03566333bcd336b7"
+    ],
+    "drive_c/Games/EpicPortLab/EpicPortLab_Data/Managed/Assembly-CSharp.pdb": [
+      2060180,
+      "e5706c652af5ba0395eb6045df956f7f61476ba1d80c745289cfc4cead4bc209"
+    ],
+    "drive_c/Games/EpicPortLab/EpicPortLab_Data/boot.config": [
+      389,
+      "f5a7b6ff88e8109cf3c940c8b209a44e064ea15fca6a403af0067d2ba8db25ee"
+    ]
+  },
+  "ProfileSHA256": "fded91dded6392872bc5023014af0c000ed86c2e1d5f93b0a2b17b3cede46d8c",
+  "PreservedConsoleUserData": true,
+  "RemovedFiles": 0,
+  "UnchangedFilesEvidence": "Reports/ps4-full-prefix-readback.json plus unchanged hashes in before/after sync manifests",
+  "SaveArchive": "Artifacts/ps4-save-before-video-fallback.tar.gz",
+  "HardwareRetest": "pending"
+}

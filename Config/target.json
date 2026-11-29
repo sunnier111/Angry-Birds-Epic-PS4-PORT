@@ -1,0 +1,10 @@
+{
+  "targetMode": "Homebrew",
+  "platform": "PS4",
+  "consoleHost": "192.168.100.212",
+  "ftpPort": 2121,
+  "reportedEnvironment": "HEN 14.00; GoldHEN v2.4b18.14 by SiSTRo",
+  "hardwareVerified": false,
+  "executionRoute": "orbis-win-experimental",
+  "engineRoute": "User selected WindowsLab through orbis-win. Keep Unity 2021.3.6f1 for the Windows player. Runtime download, matching Wine prefix and execution on this PS4 are not verified. Native Unity PS4 backend remains unavailable."
+}

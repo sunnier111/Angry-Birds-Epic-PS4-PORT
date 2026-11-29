@@ -1,0 +1,16 @@
+{
+  "GeneratedUtc": "2026-11-22T18:10:14.2581314Z",
+  "InitialLockObservation": "Sharing violation observed earlier; holder was not identified",
+  "CurrentLockObservation": "Exclusive open succeeded before autonomous Unity launch",
+  "RestartManagerStatus": 29,
+  "CimUnavailable": true,
+  "TasklistUnavailable": true,
+  "ReaFridaStatus": "capability_unavailable: missing frida_binding.node",
+  "LockDeleted": false,
+  "OtherProcessesStopped": false,
+  "LauncherFix": "Probe exclusive access instead of treating any lock file as an open editor; preserve lock file",
+  "LauncherChecks": 7,
+  "LauncherFailures": 0,
+  "AutonomousBuildReport": "Reports/build-WindowsLab-autonomous.json",
+  "HardwareObserved": false
+}

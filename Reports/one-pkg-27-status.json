@@ -1,0 +1,17 @@
+{
+  "GeneratedUtc": "2026-11-29T08:00:00Z",
+  "Status": "implemented-built-uploaded-gameplay-unverified",
+  "UserRequest": "Only chests that can actually be opened should be selectable; closed ones should not.",
+  "Approach": "HotSpotWorldMapViewBattle subscribes to ChestController.Clicked only when the hotspot has loot and is completed; FloatingTreasure does the same when its click is allowed. ConsoleControls.AddCheck now checks the private Clicked delegate via reflection and skips chests with no handler.",
+  "StaticChecks": {
+    "UnityBuild": "Reports/build-WindowsLab-9a7e06025335464aa406cb36016ef1f5.log: built, ExitCode 0, Unity 2021.3.6f1",
+    "PackageValidation": "PkgTool digest and metadata passed; 792 player files"
+  },
+  "Package": {
+    "Path": "Artifacts\\AngryBirdsEpic-PS4-OnePkg-27.pkg",
+    "SHA256": "B5C43D102E86AFA5184A706BEA72F63B12F72AB0F05F416D38ECFC4F89CEB92A",
+    "Bytes": 2143879168,
+    "ConsoleFileSizeConfirmed": true
+  },
+  "PS4HardwareObservation": "Not performed; needs install of v27 and visual check."
+}

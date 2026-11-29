@@ -1,0 +1,1695 @@
+Mono path[0] = 'C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Builds/WindowsLab/EpicPortLab_Data/Managed'
+Mono config path = 'C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Builds/WindowsLab/MonoBleedingEdge/etc'
+Found 3 interfaces on host : 0) 26.1.208.19 1) 172.23.48.1 2) 192.168.100.161
+Multi-casting "[IP] 26.1.208.19 [Port] 55317 [Flags] 2 [Guid] 4287502234 [EditorId] 2879785204 [Version] 1048832 [Id] WindowsPlayer(2,matipan) [Debug] 1 [PackageName] WindowsPlayer [ProjectName] EpicPortLab" to [225.0.0.222:54997]...
+Starting managed debugger on port 56234
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=0.0.0.0:56234
+JobSystem: Creating JobQueue using job-worker-count value 1
+Initialize engine version: 2021.3.6f1 (7da38d85baf6)
+[Subsystems] Discovering subsystems at path C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Builds/WindowsLab/EpicPortLab_Data/UnitySubsystems
+Forcing GfxDevice: Direct3D 11
+GfxDevice: creating device client; threaded=1; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce GTX 1650 (ID=0x1f82)
+    Vendor:   NVIDIA
+    VRAM:     3935 MB
+    Driver:   32.0.16.1742
+Begin MonoManager ReloadAssembly
+- Completed reload, in  2.858 seconds
+<RI> Initializing input.
+<RI> Input initialized.
+<RI> Initialized touch support.
+UnloadTime: 7.587700 ms
+15:47:20.047908: [Version] Versionnumber for this build is 2.0.25241.4080
+15:47:20.631858: [ContentLoader] Start...
+15:47:20.636369: [ABHLocaService] InjectLocaAsset
+15:47:20.636369: [ProtobufSerializedLocaLoaderImpl] InjectLocaAsset
+15:47:20.639900: [ABHLocaService] System language is: Polish
+15:47:20.640400: [ABHLocaService] CurrentLanguageKey is: English
+15:47:20.640893: [ABHLocaService] Sync loading loca for: English
+15:47:20.640893: [ProtobufSerializedLocaLoaderImpl] Loading loca: English
+15:47:20.640893: [ProtobufSerializedLocaLoaderImpl] Found matching loca: English
+15:47:20.666291: Deserialize to type SerializedLocalizedTexts
+15:47:20.685919: [ABHLocaService] Loca fully initialized. Loaded 5603 entries.
+15:47:20.783326: [ContentLoader] StartWithDeviceCompatibilityCheck
+15:47:20.783871: [ContentLoader] Starting HasNetworkConnectionCoroutine
+15:47:20.784369: [ContentLoader] InitialInternetConnectivityCheck
+15:47:20.784884: [ContentLoader] StartWithInternetConnection
+15:47:20.785870: [BeaconConnectionMgr] Init
+15:47:20.785870: [BeaconConnectionMgr] ConnectToRovioId. Initializing RCSSDK...
+15:47:20.785870: [AdjustServiceNullImpl] NullImpl Init
+15:47:20.786368: [ComScoreServiceNullImpl] NullImpl Init
+15:47:20.786368: [BeaconConnectionMgr] Initialization successful: True
+15:47:20.786368: [ContentLoader] ContinueWithSkynestLogin
+15:47:20.803371: [BeaconConnectionMgr] ConnectToRovioId
+15:47:20.803371: IdentityServiceNullImpl IdentityServiceNullImpl
+15:47:20.803371: [IdentityServiceNullImpl] OnLoggedIn
+15:47:20.803870: [ContentLoader] SkynestIdentityOnLoggedIn
+15:47:20.804374: [ContentLoader] ContinueWithBalancingDataLoading
+15:47:20.804874: [SkynestMetaDataCache]: Initializing
+15:47:20.808874: [SkynestMetaDataCache]: Initialized
+15:47:20.809874: [[DIContainerInfrastructure]] [ReplaceUnmappableCharacters] Old string: live
+15:47:20.809874: [[DIContainerInfrastructure]] [ReplaceUnmappableCharacters] New string: live
+15:47:20.809874: targetbuildgroup is now set to live
+15:47:20.810874: [ContentLoader] InitBalancingThenContinue
+15:47:20.812381: [DIContainerBalancing] Init
+15:47:20.823406: [DIContainerBalancing] Trying to decompress asset file, Info = AssetInfo (Name: live_SerializedBalancingDataContainer_2.0.0, Checksum: , Os: , DistrChnl: , AssetVers: 0, Size: 0, Path: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Builds/WindowsLab/EpicPortLab_Data/StreamingAssets/local/live_SerializedBalancingDataContainer_2.0.0.bytes)
+15:47:20.866997: [DIContainerBalancing] Loaded 3599757 bytes of possibly originally compressed and unencrypted asset data.
+15:47:20.867999: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Loading container
+15:47:20.870999: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Container successfully loaded! 54 entries found!
+15:47:20.872006: [ContentLoader] DoVersionCheckThenContinue
+15:47:20.873011: [VersionCheck] Start Check!
+15:47:20.873557: [VersionCheck] Checking the version of the latest store app with the help of the live_StoreVersionsFile.txt
+15:47:20.876586: [VersionCheck] Remote Version: 1.2.11.0 Local Version: 2.0.0.0, is store version newer: False
+15:47:20.877086: [ContentLoader] ContinueWithLocaLoading
+15:47:20.877586: [ContentLoader] ContinueWithAssetLoading, Try #0, Prio A
+15:47:20.878091: [ContentLoader] ContinueWithAssetLoading, Try #0, Prio B
+15:47:20.878091: [ContentLoader] ContinueWithAssetLoading, Try #0, Prio C
+15:47:20.878586: [ContentLoader] ContinueWithAssetLoading, Try #0, Prio D
+15:47:20.878586: [ContentLoader] ContinueWithAssetLoading, Try #0, Prio E
+15:47:20.879076: [ContentLoader] Continuing with root scene
+15:47:20.880081: [BeaconConnectionMgr] IdentityService initialized
+15:47:20.880081: [BeaconConnectionMgr] DeRegisterBeaconIdentityEventHandlers
+15:47:20.880576: [BeaconConnectionMgr] RegisterBeaconIdentityEventHandlers
+15:47:20.880576: [IdentityServiceNullImpl] OnLoggedIn
+15:47:20.880576: [BeaconConnectionMgr] BeaconIdentityOnLoggedInOrRegistered
+15:47:20.880576: [BeaconConnectionMgr] ShowLoggedInToaster - Account name = Decompiled by [3498db]Heroic (@heroic2 on discord)[-]
+15:47:20.882122: {toast_skynestloggedin}
+15:47:20.883123: Removed Last Message
+15:47:20.886624: [ContentLoader] ... Start done.
+DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+SoundManager:Awake () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/SoundManager.cs:56)
+
+[C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/SoundManager.cs line 56]
+
+15:47:20.923543: [CoreStateMgr] Starting {AppDisplayName}
+15:47:20.923543: [CoreStateMgr] Waiting for audio providers to get initialized...
+15:47:20.936062: [CoreStateMgr] ... audio providers initialized.
+15:47:20.936062: [CoreStateMgr] Start initializing balancing...
+15:47:20.937061: [CoreStateMgr] ... balancing initialized.
+15:47:20.937061: [CoreStateMgr] Initialize current player profile...
+15:47:20.937564: [DIContainerInfrastructure] InitCurrentPlayerIfNecessary
+15:47:20.939156: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for ResourceCostPerLevelBalancingData
+15:47:20.939654: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for ResourceCostPerLevelBalancingData
+15:47:20.951720: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: ResourceCostPerLevelBalancingData with 523 entries.
+15:47:20.953732: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for WorldBalancingData
+15:47:20.954238: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for WorldBalancingData
+15:47:20.965246: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: WorldBalancingData with 1 entries.
+15:47:20.993310: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for ClassSkinBalancingData
+15:47:20.993310: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for ClassSkinBalancingData
+15:47:20.994813: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: ClassSkinBalancingData with 68 entries.
+15:47:20.995812: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for EquipmentBalancingData
+15:47:20.996312: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for EquipmentBalancingData
+15:47:21.000809: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: EquipmentBalancingData with 304 entries.
+15:47:21.000809: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for CraftingItemBalancingData
+15:47:21.000809: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for CraftingItemBalancingData
+15:47:21.002860: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: CraftingItemBalancingData with 32 entries.
+15:47:21.006401: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for InventoryBalancingData
+15:47:21.006401: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for InventoryBalancingData
+15:47:21.007901: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: InventoryBalancingData with 262 entries.
+15:47:21.013459: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for ClassItemBalancingData
+15:47:21.013459: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for ClassItemBalancingData
+15:47:21.016957: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: ClassItemBalancingData with 207 entries.
+15:47:21.016957: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for CraftingRecipeBalancingData
+15:47:21.017459: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for CraftingRecipeBalancingData
+15:47:21.018956: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: CraftingRecipeBalancingData with 143 entries.
+15:47:21.018956: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for BasicItemBalancingData
+15:47:21.018956: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for BasicItemBalancingData
+15:47:21.020957: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: BasicItemBalancingData with 306 entries.
+15:47:21.020957: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for ConsumableItemBalancingData
+15:47:21.020957: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for ConsumableItemBalancingData
+15:47:21.024580: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: ConsumableItemBalancingData with 51 entries.
+15:47:21.024580: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for MasteryItemBalancingData
+15:47:21.024580: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for MasteryItemBalancingData
+15:47:21.026107: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: MasteryItemBalancingData with 47 entries.
+15:47:21.026107: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for EventItemBalancingData
+15:47:21.026107: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for EventItemBalancingData
+15:47:21.027606: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: EventItemBalancingData with 58 entries.
+15:47:21.027606: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for BannerItemBalancingData
+15:47:21.027606: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for BannerItemBalancingData
+15:47:21.033645: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: BannerItemBalancingData with 478 entries.
+15:47:21.059891: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for HotspotBalancingData
+15:47:21.059891: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for HotspotBalancingData
+15:47:21.067488: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: HotspotBalancingData with 538 entries.
+15:47:21.071951: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for SocialEnvironmentBalancingData
+15:47:21.071951: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for SocialEnvironmentBalancingData
+15:47:21.073492: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: SocialEnvironmentBalancingData with 1 entries.
+15:47:21.076041: [SocialEnvironmentGameData] InitGameData: Removing unfriended friend: NPC_Porky
+15:47:21.076041: Added FriendGameData for Id: NPC_Porky
+15:47:21.076548: [SocialEnvironmentGameData] InitGameData: Removing unfriended friend: NPC_Adventurer
+15:47:21.076548: [SocialEnvironmentGameData] InitGameData: Removing unfriended friend: NPC_Adventurer
+15:47:21.076548: Added FriendGameData for Id: NPC_Adventurer
+15:47:21.076548: [SocialEnvironmentGameData] InitGameData: Removing unfriended friend: NPC_Low
+15:47:21.076548: [SocialEnvironmentGameData] InitGameData: Removing unfriended friend: NPC_Low
+15:47:21.076548: [SocialEnvironmentGameData] InitGameData: Removing unfriended friend: NPC_Low
+15:47:21.076548: Added FriendGameData for Id: NPC_Low
+15:47:21.077092: [SocialEnvironmentGameData] InitGameData: Removing unfriended friend: NPC_High
+15:47:21.077092: [SocialEnvironmentGameData] InitGameData: Removing unfriended friend: NPC_High
+15:47:21.077092: [SocialEnvironmentGameData] InitGameData: Removing unfriended friend: NPC_High
+15:47:21.077092: [SocialEnvironmentGameData] InitGameData: Removing unfriended friend: NPC_High
+15:47:21.077092: Added FriendGameData for Id: NPC_High
+15:47:21.078591: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for BannerBalancingData
+15:47:21.078591: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for BannerBalancingData
+15:47:21.079591: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: BannerBalancingData with 3 entries.
+15:47:21.080591: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for LootTableBalancingData
+15:47:21.080591: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for LootTableBalancingData
+15:47:21.094738: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: LootTableBalancingData with 1401 entries.
+15:47:21.153037: Added public Profile for Id: NPC_Porky
+15:47:21.153037: Added public Profile for Id: NPC_Adventurer
+15:47:21.153037: Added public Profile for Id: NPC_Low
+15:47:21.153037: Added public Profile for Id: NPC_High
+15:47:21.154548: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for BirdBalancingData
+15:47:21.154548: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for BirdBalancingData
+15:47:21.156041: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: BirdBalancingData with 47 entries.
+15:47:21.159078: [DIContainerLogic] GetTimingService(): initialized the TimingService()
+15:47:21.159078: Friend Bird Level: 2
+15:47:21.160077: Friend Bird Level: 1
+15:47:21.160570: Friend Bird Level: 1
+15:47:21.169599: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for ConditionalInventoryBalancingData
+15:47:21.169599: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for ConditionalInventoryBalancingData
+15:47:21.170599: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: ConditionalInventoryBalancingData with 19 entries.
+15:47:21.195688: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for ExperienceLevelBalancingData
+15:47:21.195688: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for ExperienceLevelBalancingData
+15:47:21.197191: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: ExperienceLevelBalancingData with 69 entries.
+15:47:21.197191: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for ExperienceMasteryBalancingData
+15:47:21.197684: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for ExperienceMasteryBalancingData
+15:47:21.198184: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: ExperienceMasteryBalancingData with 70 entries.
+15:47:21.202198: Bird Equipment changed: Resources
+15:47:21.202198: Bird Equipment changed: Ingredients
+15:47:21.203208: Bird Equipment changed: Class
+15:47:21.204703: Bird Equipment changed: Skin
+15:47:21.204703: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for ClientConfigBalancingData
+15:47:21.205204: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for ClientConfigBalancingData
+15:47:21.206203: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: ClientConfigBalancingData with 3 entries.
+15:47:21.207703: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for BuyableShopOfferBalancingData
+15:47:21.207703: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for BuyableShopOfferBalancingData
+15:47:21.214748: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: BuyableShopOfferBalancingData with 369 entries.
+15:47:21.219748: Weeks since Launch: 649
+15:47:21.224799: [CoreStateMgr] ... current player profile initialized.
+15:47:21.224799: [CoreStateMgr] Initialize sound settings...
+15:47:21.236318: [CoreStateMgr] Initialize online services...
+15:47:21.236818: [AdjustServiceNullImpl] NullImpl Init
+15:47:21.236818: [AdServiceNullImpl] Init null impl of ad service
+15:47:21.237318: [PurchasingServiceNullImpl] Initialize com.rovio.gold
+15:47:21.237818: OnInitSuccessfulMsg called null
+15:47:21.237818: [CoreStateMgr] Start initializing loca...
+15:47:21.238821: [ABHLocaService] System language is: Polish
+15:47:21.238821: [ABHLocaService] CurrentLanguageKey is: English
+15:47:21.238821: [ABHLocaService] Asynch loading loca for: English
+15:47:21.239324: [ProtobufSerializedSkynestLocaLoaderImpl] LoadAsync
+15:47:21.246842: [ProtobufSerializedSkynestLocaLoaderImpl] LoadAsync, Starting www call to download english loca
+15:47:21.283983: [ProtobufSerializedSkynestLocaLoaderImpl] LoadAsync, on www progress: '0'
+15:47:21.284442: [CoreStateMgr] Starting loca outer loop.
+15:47:21.300951: [ProtobufSerializedSkynestLocaLoaderImpl] Loading loca: English
+15:47:21.310551: Deserialize to type SerializedLocalizedTexts
+15:47:21.321779: [ABHLocaService] Loca fully initialized. Loaded 5662 entries.
+15:47:21.365063: [CoreStateMgr] ... loca initialized.
+15:47:21.365827: [CoreStateMgr] Initialize achievement service...
+15:47:21.365827: [CoreStateMgr] Start initial scene setup...
+15:47:21.367327: [SceneLoadingMgr] AddLevel: Toaster
+15:47:21.367327: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.368330: [SceneLoadingMgr] async loading returned
+15:47:21.417122: [SceneLoadingMgr] AddLevel Toaster finished async
+15:47:21.417637: [SceneLoadingMgr] AddLevel: LoadingScreen
+15:47:21.417637: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.418123: [SceneLoadingMgr] async loading returned
+15:47:21.418123: [SceneLoadingMgr] AddLevel: DisplayElements
+15:47:21.418123: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.418123: [SceneLoadingMgr] async loading returned
+15:47:21.418123: [SceneLoadingMgr] AddLevel: StorySequence
+15:47:21.418123: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.418123: [SceneLoadingMgr] async loading returned
+15:47:21.418123: [SceneLoadingMgr] AddLevel: InfoOverlays
+15:47:21.418123: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.418123: [SceneLoadingMgr] async loading returned
+15:47:21.418123: [SceneLoadingMgr] AddLevel: Popup_NetworkFailure
+15:47:21.418123: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.418123: [SceneLoadingMgr] async loading returned
+15:47:21.418123: [SceneLoadingMgr] AddLevel: Window_Root
+15:47:21.418123: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.418123: [SceneLoadingMgr] async loading returned
+15:47:21.418123: [SceneLoadingMgr] AddLevel: Popup_Root
+15:47:21.418123: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.418622: [SceneLoadingMgr] async loading returned
+15:47:21.418622: [SceneLoadingMgr] AddLevel: Popup_FeatureUnlocked
+15:47:21.418622: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.418622: [SceneLoadingMgr] async loading returned
+15:47:21.418622: [SceneLoadingMgr] AddLevel: Popup_Invitation
+15:47:21.418622: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.418622: [SceneLoadingMgr] async loading returned
+15:47:21.418622: [SceneLoadingMgr] AddLevel: Popup_SpecialOffer
+15:47:21.418622: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.418622: [SceneLoadingMgr] async loading returned
+15:47:21.418622: [SceneLoadingMgr] AddLevel: Popup_SpecialGachaOffer
+15:47:21.418622: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.418622: [SceneLoadingMgr] async loading returned
+15:47:21.418622: [SceneLoadingMgr] AddLevel: Popup_MissingResources
+15:47:21.418622: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.418622: [SceneLoadingMgr] async loading returned
+15:47:21.418622: [SceneLoadingMgr] AddLevel: Popup_RateApp
+15:47:21.418622: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.418622: [SceneLoadingMgr] async loading returned
+15:47:21.418622: [SceneLoadingMgr] AddLevel: Popup_LocalNotifications
+15:47:21.419123: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.419123: [SceneLoadingMgr] async loading returned
+15:47:21.419123: [SceneLoadingMgr] AddLevel: Popup_LevelUp
+15:47:21.419123: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.419123: [SceneLoadingMgr] async loading returned
+15:47:21.419123: [SceneLoadingMgr] AddLevel: Popup_MasteryUp
+15:47:21.419123: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.419123: [SceneLoadingMgr] async loading returned
+15:47:21.419123: [SceneLoadingMgr] AddLevel: Popup_ArenaLocked
+15:47:21.419123: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.419123: [SceneLoadingMgr] async loading returned
+15:47:21.419123: [SceneLoadingMgr] AddLevel: Popup_EventLocked
+15:47:21.419123: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.419123: [SceneLoadingMgr] async loading returned
+15:47:21.419123: [SceneLoadingMgr] AddLevel: Popup_UseVoucherCode
+15:47:21.419123: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.419123: [SceneLoadingMgr] async loading returned
+15:47:21.419123: [SceneLoadingMgr] AddLevel: Popup_EnergyLow
+15:47:21.419123: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.419623: [SceneLoadingMgr] async loading returned
+15:47:21.419623: [SceneLoadingMgr] AddLevel: Popup_EnergyMissing
+15:47:21.419623: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.419623: [SceneLoadingMgr] async loading returned
+15:47:21.419623: [SceneLoadingMgr] AddLevel: Popup_CurrencyMissing
+15:47:21.419623: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.419623: [SceneLoadingMgr] async loading returned
+15:47:21.419623: [SceneLoadingMgr] AddLevel: Popup_EnterName
+15:47:21.419623: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.419623: [SceneLoadingMgr] async loading returned
+15:47:21.419623: [SceneLoadingMgr] AddLevel: Window_WP8Achievements
+15:47:21.419623: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.419623: [SceneLoadingMgr] async loading returned
+15:47:21.419623: [SceneLoadingMgr] AddLevel: Popup_SeasonFinished
+15:47:21.419623: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.419623: [SceneLoadingMgr] async loading returned
+15:47:21.419623: [SceneLoadingMgr] AddLevel: Popup_DailyQuest
+15:47:21.419623: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.419623: [SceneLoadingMgr] async loading returned
+15:47:21.419623: [SceneLoadingMgr] AddLevel: Window_SetItemInfo
+15:47:21.420123: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.420123: [SceneLoadingMgr] async loading returned
+15:47:21.420123: [SceneLoadingMgr] AddLevel: Popup_ShopOfferInfo
+15:47:21.420123: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.420123: [SceneLoadingMgr] async loading returned
+15:47:21.420123: [SceneLoadingMgr] AddLevel: Popup_EliteChestUnlock
+15:47:21.420123: [SceneLoadingMgr] async loading start, additive: True
+15:47:21.420123: [SceneLoadingMgr] async loading returned
+15:47:21.608509: Loading screen set: LoadingScreen (LoadingScreenMgr)
+15:47:21.611009: [SceneLoadingMgr] AddLevel LoadingScreen finished async
+15:47:21.656666: set start up XP to 0,2        7/35
+15:47:21.666200: [SceneLoadingMgr] AddLevel DisplayElements finished async
+15:47:21.686814: [SceneLoadingMgr] AddLevel StorySequence finished async
+15:47:21.708862: [SceneLoadingMgr] AddLevel InfoOverlays finished async
+15:47:21.737447: [SceneLoadingMgr] AddLevel Popup_NetworkFailure finished async
+15:47:21.750538: [SceneLoadingMgr] AddLevel Window_Root finished async
+15:47:21.767075: [SceneLoadingMgr] AddLevel Popup_Root finished async
+15:47:21.785634: [SceneLoadingMgr] AddLevel Popup_FeatureUnlocked finished async
+15:47:21.800711: [SceneLoadingMgr] AddLevel Popup_Invitation finished async
+15:47:21.818234: [SceneLoadingMgr] AddLevel Popup_SpecialOffer finished async
+15:47:21.835285: [SceneLoadingMgr] AddLevel Popup_SpecialGachaOffer finished async
+15:47:21.850337: [SceneLoadingMgr] AddLevel Popup_MissingResources finished async
+15:47:21.866885: [SceneLoadingMgr] AddLevel Popup_RateApp finished async
+15:47:21.883436: [SceneLoadingMgr] AddLevel Popup_LocalNotifications finished async
+15:47:21.900958: [SceneLoadingMgr] AddLevel Popup_LevelUp finished async
+15:47:21.919541: [SceneLoadingMgr] AddLevel Popup_MasteryUp finished async
+15:47:21.934574: [SceneLoadingMgr] AddLevel Popup_ArenaLocked finished async
+15:47:21.950095: [SceneLoadingMgr] AddLevel Popup_EventLocked finished async
+15:47:21.967635: [SceneLoadingMgr] AddLevel Popup_UseVoucherCode finished async
+15:47:21.983736: [SceneLoadingMgr] AddLevel Popup_EnergyLow finished async
+15:47:22.000843: [SceneLoadingMgr] AddLevel Popup_EnergyMissing finished async
+15:47:22.016883: [SceneLoadingMgr] AddLevel Popup_CurrencyMissing finished async
+15:47:22.033413: [SceneLoadingMgr] AddLevel Popup_EnterName finished async
+15:47:22.051016: [SceneLoadingMgr] AddLevel Window_WP8Achievements finished async
+15:47:22.069072: [SceneLoadingMgr] AddLevel Popup_SeasonFinished finished async
+15:47:22.082748: [DailyLoginUI] InitItemsOnce: starting delay of 1s...
+15:47:22.083248: [AdServiceNullImpl] AddPlacement: RewardVideo.DailyBonus
+15:47:22.085256: [SceneLoadingMgr] AddLevel Popup_DailyQuest finished async
+15:47:22.100842: [SceneLoadingMgr] AddLevel Window_SetItemInfo finished async
+15:47:22.117518: [SceneLoadingMgr] AddLevel Popup_ShopOfferInfo finished async
+15:47:22.135731: [SceneLoadingMgr] AddLevel Popup_EliteChestUnlock finished async
+15:47:22.136265: [CoreStateMgr] ... initial scene setup done.
+15:47:22.149301: [DIContainerLogic] Initialized the ProfileMerger. Using the real impl? True
+15:47:22.152334: [AppResumeService] OnAppResumed...
+15:47:22.152827: [AppResumeService] Check and Synch for Profile Update
+15:47:22.175402: StartSession: Analytics system is not available in editor. StartSession
+15:47:22.175402: StartSession: Analytics system is not available in editor. StartSession appkey: 
+15:47:22.175402: StartSession: Analytics system is not available in editor. StartSession
+15:47:22.175402: StartSession: Analytics system is not available in editor. StartSession appkey: 
+15:47:22.175402: [AdServiceNullImpl] Start a new ad session
+15:47:22.175902: [AppResumeService] Starting new session 0
+15:47:22.175902: [AppResumeService] Beacon Activate called
+Unloading 28 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 45 unused Assets / (1.7 MB). Loaded Objects now: 15103.
+Memory consumption went from 72.6 MB to 70.9 MB.
+Total: 5.866200 ms (FindLiveObjects: 1.040600 ms CreateObjectMapping: 0.422600 ms MarkObjects: 4.351000 ms  DeleteObjects: 0.051700 ms)
+
+15:47:22.187942: Unloaded Files
+15:47:22.191986: Instantiate new Tutorial Mgr
+15:47:22.194034: [CoreStateMgr] Loading time for '01_FirstAwake' was 2,042752 seconds.
+15:47:22.194034: [CoreStateMgr] Loading time for '02_FirstStart' was 0,6165748 seconds.
+15:47:22.194034: [CoreStateMgr] Loading time for '03_DeviceCompatibility' was 0,1471453 seconds.
+15:47:22.194034: [CoreStateMgr] Loading time for '04_InternetConnection' was 0,001141548 seconds.
+15:47:22.194034: [CoreStateMgr] Loading time for '06_BalancingLoaded' was 0,02669239 seconds.
+15:47:22.194034: [CoreStateMgr] Loading time for '07_BalancingInitialized' was 0,05998087 seconds.
+15:47:22.194495: [CoreStateMgr] Loading time for '08_VersionChecked' was 0,005665779 seconds.
+15:47:22.194495: [CoreStateMgr] Loading time for '0X_BattlegroundsDownloaded' was 0,0006313324 seconds.
+15:47:22.194495: [CoreStateMgr] Loading time for '10_AudioDownloaded' was 0,000838995 seconds.
+15:47:22.194495: [CoreStateMgr] Loading time for '11_RootLoaded' was 0,04490805 seconds.
+15:47:22.194495: [CoreStateMgr] Loading time for '12_AudioInitialized' was 0,01247954 seconds.
+15:47:22.194495: [CoreStateMgr] Loading time for '13_LocaInitialized' was 0,4296572 seconds.
+15:47:22.194495: [CoreStateMgr] Loading time for '14_GenericScenesLoaded' was 0,770412 seconds.
+15:47:22.194495: [CoreStateMgr] Loading time for '15_RootDone' was 0,05689383 seconds.
+15:47:22.194495: StartSession: Analytics system is not available in editor. Init appkey: PJF8VW2Y44656TFZF5Z4
+15:47:22.194495: [AnalyticsSystemMultipleImpl] Add: AnalyticsSystemNullImpl
+15:47:22.194495: [AnalyticsSystemMultipleImpl] Add: AnalyticsSystemNullImpl
+15:47:22.195551: [AnalyticsSystemMultipleImpl] StartSession: Starting session without appkey...
+15:47:22.195551: StartSession: Analytics system is not available in editor. StartSession
+15:47:22.195551: StartSession: Analytics system is not available in editor. StartSession appkey: PJF8VW2Y44656TFZF5Z4
+15:47:22.195551: [AnalyticsSystemMultipleImpl] StartSession: Starting session for AnalyticsSystemNullImpl. success = False
+15:47:22.195551: [AnalyticsSystemMultipleImpl] StartSession: Starting session for AnalyticsSystemNullImpl. success = False
+15:47:22.195551: [AnalyticsSystemNullImpl] analytics system is not available in editor. Event: StartupLoading
+15:47:22.195551: [CoreStateMgr] Loading tracking sent.
+15:47:22.196057: [CoreStateMgr] ReportInstallTime: Not reporting because install time reported 0
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+DebugLog:ForceWarn (System.Type,object) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:31)
+CoreStateMgr:ReportInstallTime () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CoreStateMgr.cs:1290)
+CoreStateMgr/<Start>d__112:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CoreStateMgr.cs:459)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 31)
+
+15:47:22.196057: [CoreStateMgr] Install time reported.
+15:47:22.197057: [CustomMessageService] Start Init!
+15:47:22.197057: [CustomMessageService] Need to retrieve the live_CustomMessages.txt
+15:47:22.197556: [AssetsServiceLocalImpl] [ReplaceUnmappableCharacters] Old string: live_CustomMessages.txt
+15:47:22.197556: [AssetsServiceLocalImpl] [ReplaceUnmappableCharacters] New string: live_CustomMessages.txt
+15:47:22.202574: [CustomMessageService] ParseCustomMessage: message_151android_crash_gift_01;message_151android_crash_gift is a valid Message: message_151android_crash_gift_01, message_151android_crash_gift
+15:47:22.203073: [CustomMessageService] Adding message_151android_crash_gift_01, message_151android_crash_gift to the SocialEnvironmentGameData via AddIncomingMessage
+15:47:22.203578: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for CustomMessageBalancingData
+15:47:22.203578: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for CustomMessageBalancingData
+15:47:22.204579: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: CustomMessageBalancingData with 11 entries.
+15:47:22.206578: <b>AddMessage: CustomMessageGameData, sent at 0</b>
+15:47:22.206578: Added pending Message: message_151android_crash_gift_01
+15:47:22.207077: [CoreStateMgr] Custom message service initialized.
+15:47:22.207077: [CoreStateMgr] ... start done.
+15:47:22.213132: [ContentLoader] WaitAndGotoRootScene: Core State Manager initialized!
+15:47:22.883897: [AnalyticsSystemNullImpl] analytics system is not available in editor. Event: GameLoadInit
+15:47:22.884905: [SceneLoadingMgr] LoadGameSceneCoroutine WorldMap_Generated start
+[AndroidTools] _DisableBackButton True
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 0.249000 ms
+Unloading 4 unused Assets / (0.9 KB). Loaded Objects now: 14978.
+Memory consumption went from 70.7 MB to 70.7 MB.
+Total: 4.276000 ms (FindLiveObjects: 0.592700 ms CreateObjectMapping: 0.106800 ms MarkObjects: 3.543700 ms  DeleteObjects: 0.032400 ms)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (0 B). Loaded Objects now: 14978.
+Memory consumption went from 70.7 MB to 70.7 MB.
+Total: 6.009300 ms (FindLiveObjects: 0.526900 ms CreateObjectMapping: 0.192600 ms MarkObjects: 5.274300 ms  DeleteObjects: 0.015000 ms)
+
+15:47:22.936687: Unloaded Assets!
+15:47:22.938185: [SceneLoadingMgr] AddLevel: WorldMap_Generated
+15:47:22.938185: [SceneLoadingMgr] async loading start, additive: False
+15:47:22.938185: [SceneLoadingMgr] async loading returned
+15:47:22.938185: [SceneLoadingMgr] LoadGameSceneCoroutine WorldMap_Generated adding additional ui scenes
+15:47:22.938185: [SceneLoadingMgr] LoadGameSceneCoroutine WorldMap_Generated adding additional ui scenes done
+15:47:23.167634: [SocialEnvironmentGameData] ReceivedFriends: received 0 friendIds, already have 4 NPCs, 0 Players
+Unloading 6 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 0.135000 ms
+15:47:23.382783: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type BirdBalancingData and nameid pig_prince_porky_firstencounter not found in cache and container...
+15:47:23.383282: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for PigBalancingData
+15:47:23.383282: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for PigBalancingData
+15:47:23.390821: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: PigBalancingData with 471 entries.
+DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+GenericAssetProvider:InstantiateObject (string,UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Quaternion,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/GenericAssetProvider.cs:334)
+CharacterControllerWorldMap:InstantiateAsset () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:158)
+CharacterControllerWorldMap:RecreateAssetController () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:129)
+CharacterControllerWorldMap:SetModel (ABH.GameDatas.Interfaces.ICharacter,bool,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:67)
+CharacterControllerWorldMap:SetModel (string,bool,bool,single) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:91)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:528)
+ActionTree:Load () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:249)
+WorldMapConditionalActionTreePlayer:Awake () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/WorldMapConditionalActionTreePlayer.cs:14)
+
+[C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs line 158]
+
+15:47:23.468661: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type BirdBalancingData and nameid pig_yellow_cage not found in cache and container...
+15:47:23.469160: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] GetBalancingData requested nameid for InventoryBalancingData was empty! Returning null...
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+DebugLog:Error (System.Type,string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:57)
+DIContainerBalancing/<>c:<Init>b__34_1 (string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DIContainerBalancing.cs:201)
+Chimera.Library.Components.Services.BalancingDataLoaderServiceProtobufImpl:GetBalancingData<ABH.Shared.BalancingData.InventoryBalancingData> (string)
+ABH.GameDatas.GameDataBase`2<ABH.Shared.BalancingData.InventoryBalancingData, ABH.Shared.Models.InventoryData>:.ctor (string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABH/GameDatas/GameDataBase.cs:44)
+ABH.GameDatas.InventoryGameData:.ctor (string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABH/GameDatas/InventoryGameData.cs:26)
+ABH.GameDatas.PigGameData:CreateNewInstance (string,int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABH/GameDatas/PigGameData.cs:419)
+ABH.GameDatas.PigGameData:.ctor (string,int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABH/GameDatas/PigGameData.cs:372)
+CharacterControllerWorldMap:SetModel (string,bool,bool,single) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:85)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:528)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:Load () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:249)
+WorldMapConditionalActionTreePlayer:Awake () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/WorldMapConditionalActionTreePlayer.cs:14)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 57)
+
+DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+GenericAssetProvider:InstantiateObject (string,UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Quaternion,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/GenericAssetProvider.cs:334)
+CharacterControllerWorldMap:InstantiateAsset () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:158)
+CharacterControllerWorldMap:RecreateAssetController () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:129)
+CharacterControllerWorldMap:SetModel (ABH.GameDatas.Interfaces.ICharacter,bool,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:67)
+CharacterControllerWorldMap:SetModel (string,bool,bool,single) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:91)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:528)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:Load () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:249)
+WorldMapConditionalActionTreePlayer:Awake () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/WorldMapConditionalActionTreePlayer.cs:14)
+
+[C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs line 158]
+
+DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+GenericAssetProvider:InstantiateObject (string,UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Quaternion,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/GenericAssetProvider.cs:334)
+CharacterContainerAssetController:SetModel (ABH.GameDatas.Interfaces.ICharacter,bool,bool,bool,bool,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterContainerAssetController.cs:190)
+CharacterControllerWorldMap:InstantiateAsset () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:162)
+CharacterControllerWorldMap:RecreateAssetController () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:129)
+CharacterControllerWorldMap:SetModel (ABH.GameDatas.Interfaces.ICharacter,bool,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:67)
+CharacterControllerWorldMap:SetModel (string,bool,bool,single) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:91)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:528)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:Load () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:249)
+WorldMapConditionalActionTreePlayer:Awake () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/WorldMapConditionalActionTreePlayer.cs:14)
+
+[C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterContainerAssetController.cs line 190]
+
+DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+GenericAssetProvider:InstantiateObject (string,UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Quaternion,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/GenericAssetProvider.cs:334)
+CharacterContainerAssetController:SetModel (ABH.GameDatas.Interfaces.ICharacter,bool,bool,bool,bool,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterContainerAssetController.cs:198)
+CharacterControllerWorldMap:InstantiateAsset () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:162)
+CharacterControllerWorldMap:RecreateAssetController () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:129)
+CharacterControllerWorldMap:SetModel (ABH.GameDatas.Interfaces.ICharacter,bool,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:67)
+CharacterControllerWorldMap:SetModel (string,bool,bool,single) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:91)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:528)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:Load () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:249)
+WorldMapConditionalActionTreePlayer:Awake () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/WorldMapConditionalActionTreePlayer.cs:14)
+
+[C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterContainerAssetController.cs line 198]
+
+15:47:23.540807: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type BirdBalancingData and nameid pig_minion_rogue not found in cache and container...
+DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+GenericAssetProvider:InstantiateObject (string,UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Quaternion,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/GenericAssetProvider.cs:334)
+CharacterControllerWorldMap:InstantiateAsset () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:158)
+CharacterControllerWorldMap:RecreateAssetController () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:129)
+CharacterControllerWorldMap:SetModel (ABH.GameDatas.Interfaces.ICharacter,bool,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:67)
+CharacterControllerWorldMap:SetModel (string,bool,bool,single) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:91)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:528)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:Load () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:249)
+WorldMapConditionalActionTreePlayer:Awake () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/WorldMapConditionalActionTreePlayer.cs:14)
+
+[C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs line 158]
+
+15:47:23.562851: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type BirdBalancingData and nameid pig_minion_rogue not found in cache and container...
+DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+GenericAssetProvider:InstantiateObject (string,UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Quaternion,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/GenericAssetProvider.cs:334)
+CharacterControllerWorldMap:InstantiateAsset () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:158)
+CharacterControllerWorldMap:RecreateAssetController () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:129)
+CharacterControllerWorldMap:SetModel (ABH.GameDatas.Interfaces.ICharacter,bool,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:67)
+CharacterControllerWorldMap:SetModel (string,bool,bool,single) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:91)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:528)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:Load () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:249)
+WorldMapConditionalActionTreePlayer:Awake () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/WorldMapConditionalActionTreePlayer.cs:14)
+
+[C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs line 158]
+
+15:47:23.572873: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type BirdBalancingData and nameid pig_minion_rogue not found in cache and container...
+DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+GenericAssetProvider:InstantiateObject (string,UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Quaternion,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/GenericAssetProvider.cs:334)
+CharacterControllerWorldMap:InstantiateAsset () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:158)
+CharacterControllerWorldMap:RecreateAssetController () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:129)
+CharacterControllerWorldMap:SetModel (ABH.GameDatas.Interfaces.ICharacter,bool,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:67)
+CharacterControllerWorldMap:SetModel (string,bool,bool,single) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:91)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:528)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:Load () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:249)
+WorldMapConditionalActionTreePlayer:Awake () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/WorldMapConditionalActionTreePlayer.cs:14)
+
+[C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs line 158]
+
+15:47:23.589974: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type BirdBalancingData and nameid pig_minion_rogue not found in cache and container...
+DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+GenericAssetProvider:InstantiateObject (string,UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Quaternion,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/GenericAssetProvider.cs:334)
+CharacterControllerWorldMap:InstantiateAsset () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:158)
+CharacterControllerWorldMap:RecreateAssetController () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:129)
+CharacterControllerWorldMap:SetModel (ABH.GameDatas.Interfaces.ICharacter,bool,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:67)
+CharacterControllerWorldMap:SetModel (string,bool,bool,single) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:91)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:528)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:Load () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:249)
+WorldMapConditionalActionTreePlayer:Awake () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/WorldMapConditionalActionTreePlayer.cs:14)
+
+[C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs line 158]
+
+15:47:23.608027: [AdServiceNullImpl] AddPlacement: RewardVideo.BattleBuff
+15:47:23.608527: [SceneLoadingMgr] AddLevel: Window_LeaderBoard_Tabs
+15:47:23.608527: [SceneLoadingMgr] async loading start, additive: True
+15:47:23.608527: [SceneLoadingMgr] async loading returned
+15:47:23.609027: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for ScoreBalancingData
+15:47:23.609027: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for ScoreBalancingData
+15:47:23.610527: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: ScoreBalancingData with 1 entries.
+15:47:23.610527: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for PigTypePowerLevelBalancingData
+15:47:23.610527: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for PigTypePowerLevelBalancingData
+15:47:23.611021: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: PigTypePowerLevelBalancingData with 19 entries.
+15:47:23.631599: [WorldMapStateMgr] SetNextProgressNodeActive: searching next progress node!
+DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+GenericAssetProvider:InstantiateObject (string,UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Quaternion,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/GenericAssetProvider.cs:334)
+CharacterControllerWorldMap:InstantiateAsset () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:158)
+CharacterControllerWorldMap:RecreateAssetController () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:129)
+CharacterControllerWorldMap:SetModel (ABH.GameDatas.Interfaces.ICharacter,bool,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs:67)
+WorldMapStateMgr:LoadBirdsIntoScene () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/WorldMapStateMgr.cs:629)
+WorldMapStateMgr:Awake () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/WorldMapStateMgr.cs:208)
+
+[C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerWorldMap.cs line 158]
+
+15:47:23.695796: [SceneLoadingMgr] AddLevel: Menu_WorldMap
+15:47:23.696296: [SceneLoadingMgr] async loading start, additive: True
+15:47:23.696296: [SceneLoadingMgr] async loading returned
+15:47:24.076435: [SceneLoadingMgr] AddLevel WorldMap_Generated finished async
+Unloading 3 unused Assets / (16.5 KB). Loaded Objects now: 33322.
+Memory consumption went from 106.6 MB to 106.6 MB.
+Total: 12.070100 ms (FindLiveObjects: 1.310500 ms CreateObjectMapping: 0.407400 ms MarkObjects: 10.238200 ms  DeleteObjects: 0.113500 ms)
+
+DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+GenericAssetProvider:InstantiateObject (string,UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Quaternion,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/GenericAssetProvider.cs:334)
+InstantiateAndTriggerParticleSystemByAnimation:PlayAndInstantiateParticleSystem (string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/InstantiateAndTriggerParticleSystemByAnimation.cs:34)
+
+[C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/InstantiateAndTriggerParticleSystemByAnimation.cs line 34]
+
+15:47:24.155288: [SceneLoadingMgr] AddLevel Window_LeaderBoard_Tabs finished async
+15:47:24.168609: Deregistered credits_animate, still left: scene_loading
+15:47:24.168609: Deregistered credits_animate, still left: worldmap_loading
+15:47:24.170610: [SceneLoadingMgr] LoadGameSceneCoroutine WorldMap_Generated waiting for !Application.isLoadingLevel done
+15:47:24.170610: [SceneLoadingMgr] LoadGameSceneCoroutine WorldMap_Generated waiting for ForceLoading done
+15:47:24.170610: Loading Duration of Level WorldMap_Generated is: 1,27
+15:47:24.170610: [AnalyticsSystemNullImpl] analytics system is not available in editor. Event: SceneLoading
+15:47:24.172143: [SceneLoadingMgr] LoadGameSceneCoroutine WorldMap_Generated end
+15:47:24.172143: [SceneLoadingMgr] AddLevel Menu_WorldMap finished async
+15:47:24.173644: MenuWorldMap loaded!
+15:47:24.174143: Deregistered worldmap_loading, still left: scene_loading
+15:47:24.233339: Event Balancing Service not initialized!
+15:47:24.233836: WORLDMAP ENTERED
+15:47:24.242020: [Tutorial] Try Start Tutorial: point_out_next_hotspot Step: ABH.Tutorial.Steps.PointOutNextHotspotTutorialStep
+15:47:24.332575: Check Resource Node Cooldown
+15:47:24.333582: Inactive Resource Nodes Count: 0
+15:47:25.149934: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for SalesManagerBalancingData
+15:47:25.149934: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for SalesManagerBalancingData
+15:47:25.151931: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: SalesManagerBalancingData with 20 entries.
+15:47:25.155970: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for PremiumShopOfferBalancingData
+15:47:25.155970: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for PremiumShopOfferBalancingData
+15:47:25.157472: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: PremiumShopOfferBalancingData with 32 entries.
+15:47:25.157472: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_coins_few not found in cache and container...
+15:47:25.157472: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_coins_medium not found in cache and container...
+15:47:25.157472: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_coins_lots not found in cache and container...
+15:47:25.157970: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_coins_few not found in cache and container...
+15:47:25.157970: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_coins_medium not found in cache and container...
+15:47:25.157970: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_coins_lots not found in cache and container...
+15:47:25.160048: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_class_red_paladin_02 not found in cache and container...
+15:47:25.160048: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_class_yellow_thunderbird_02 not found in cache and container...
+15:47:25.160048: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_class_white_bard_02 not found in cache and container...
+15:47:25.160551: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_class_black_seadog_02 not found in cache and container...
+15:47:25.160551: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_class_blue_skulkers_02 not found in cache and container...
+15:47:25.160551: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_class_red_skin_paladin not found in cache and container...
+15:47:25.161050: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_class_yellow_skin_thunderbird not found in cache and container...
+15:47:25.161050: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_class_white_skin_bard not found in cache and container...
+15:47:25.161050: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_class_blues_skin_skulkers not found in cache and container...
+15:47:25.161050: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type BuyableShopOfferBalancingData and nameid offer_class_blues_skin_skulkers not found in cache and container...
+15:47:25.164137: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for EnchantingBalancingData
+15:47:25.164137: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for EnchantingBalancingData
+15:47:25.166135: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: EnchantingBalancingData with 88 entries.
+15:47:25.168630: [ProfileStringSerializedImpl`1] SaveProfile start
+15:47:25.169130: [ProfileStringSerializedImpl] Current Player Activity Indicator: 1
+15:47:25.169130: Serializing type ABH.Shared.Models.PlayerData
+15:47:25.196727: [ProfileStringSerializedImpl`1] SaveProfile done, success = True
+[AndroidTools] _DisableBackButton False
+15:47:25.819157: [EventSystemStateMgr] No EventManagerGameData found!
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+DebugLog:Warn (System.Type,string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:87)
+EventSystemStateMgr:UpdateEventRewardStatus () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/EventSystemStateMgr.cs:520)
+BaseLocationStateManager/<HandleFeatureUnlocksAndLevelUps>d__43:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BaseLocationStateManager.cs:151)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 87)
+
+15:47:25.822177: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for ShopBalancingData
+15:47:25.822177: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for ShopBalancingData
+15:47:25.823185: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: ShopBalancingData with 56 entries.
+15:47:25.823691: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for GachaShopOfferBalancingData
+15:47:25.824190: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for GachaShopOfferBalancingData
+15:47:25.826689: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: GachaShopOfferBalancingData with 232 entries.
+[EpicConsole] Focus: Level Hotspot_004_Battleground
+15:47:25.869257: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_coins_few not found in cache and container...
+15:47:25.869257: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_coins_medium not found in cache and container...
+15:47:25.869257: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_coins_lots not found in cache and container...
+15:47:25.869773: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_coins_few not found in cache and container...
+15:47:25.869773: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_coins_medium not found in cache and container...
+15:47:25.869773: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_coins_lots not found in cache and container...
+15:47:25.870757: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_class_red_paladin_02 not found in cache and container...
+15:47:25.870757: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_class_yellow_thunderbird_02 not found in cache and container...
+15:47:25.871760: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_class_white_bard_02 not found in cache and container...
+15:47:25.871760: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_class_black_seadog_02 not found in cache and container...
+15:47:25.871760: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_class_blue_skulkers_02 not found in cache and container...
+15:47:25.871760: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_class_red_skin_paladin not found in cache and container...
+15:47:25.872266: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_class_yellow_skin_thunderbird not found in cache and container...
+15:47:25.872266: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_class_white_skin_bard not found in cache and container...
+15:47:25.872266: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type PremiumShopOfferBalancingData and nameid offer_class_blues_skin_skulkers not found in cache and container...
+15:47:25.872266: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Balancingdata of type BuyableShopOfferBalancingData and nameid offer_class_blues_skin_skulkers not found in cache and container...
+15:47:25.874266: [ProfileStringSerializedImpl`1] SaveProfile start
+15:47:25.874266: [ProfileStringSerializedImpl] Current Player Activity Indicator: 1
+15:47:25.874266: Serializing type ABH.Shared.Models.PlayerData
+15:47:25.889277: [ProfileStringSerializedImpl`1] SaveProfile done, success = True
+15:47:25.890776: [RateAppController] IsPopUpAvailable: NOPE! No Reason to show a Rape App Topup!
+15:47:25.890776: [NotificationPopupController] IsPopUpAvailable: NOPE! No Reason to show a Notification App Topup!
+15:47:26.416688: WORLDMAP UI ENTERED
+15:47:26.419735: Try spawn Golden Pig
+15:47:26.420693: Failed to Spawn Golden Pig because of insufficient Timers
+15:47:27.565824: [CronJob] <b>Executing CronJob...</b>
+15:47:27.566324: ABH.Services.Logic.SocialServiceReAddResendMessges: Number of pending Messages = 1
+15:47:27.566324: <b>AddMessage: CustomMessageGameData, sent at 0</b>
+15:47:27.566324: Added pending Message: message_151android_crash_gift_01
+15:47:27.566324: [BeaconPurchaseProcessor] CheckForVoucherChanges, m_fetchWalletRunning == False
+15:47:27.566823: OnFetchSuccessMsg called null
+15:47:27.566823: [BeaconPurchaseProcessor] OnFetchWalletSuccess, managedString = null
+15:47:27.567823: [BeaconPurchaseProcessor] ProcessWallet: Could not cast PurchasingService to PurchasingServiceBeaconImpl, aborting!
+15:47:27.567823: [CronJob] using the ProfileMerger for SyncProfileAndResolveConflict
+15:47:27.599256: [EnergyUpdateMgr] <b>Executing EnergyUpdateMgr...</b>
+15:47:27.604355: [ProfileStringSerializedImpl`1] SaveProfile start
+15:47:27.604355: [ProfileStringSerializedImpl] Current Player Activity Indicator: 1
+15:47:27.604355: Serializing type ABH.Shared.Models.PlayerData
+15:47:27.618448: [ProfileStringSerializedImpl`1] SaveProfile done, success = True
+15:47:27.619449: [EnergyUpdateMgr] <b>Executing EnergyUpdateMgr... done</b>
+15:47:27.750805: trying to add object to dictionary with name Container_BirdCage that is already used in dictionary 
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+DebugLog:Warn (object) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:97)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:339)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree/<WaitTillNextNode>d__42:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:865)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 97)
+
+15:47:27.751805: trying to add object to dictionary with name BirdCage_Yellow that is already used in dictionary 
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+DebugLog:Warn (object) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:97)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:517)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree/<WaitTillNextNode>d__42:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:865)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 97)
+
+15:47:27.753305: trying to add object to dictionary with name RoguePig_Cage_1 that is already used in dictionary 
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+DebugLog:Warn (object) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:97)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:517)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree/<WaitTillNextNode>d__42:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:865)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 97)
+
+15:47:27.754305: trying to add object to dictionary with name RoguePig_Cage_2 that is already used in dictionary 
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+DebugLog:Warn (object) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:97)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:517)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree/<WaitTillNextNode>d__42:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:865)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 97)
+
+15:47:27.755805: trying to add object to dictionary with name Container_BirdCage that is already used in dictionary 
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+DebugLog:Warn (object) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:97)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:675)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree/<WaitTillNextNode>d__42:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:865)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 97)
+
+15:47:27.756805: trying to add object to dictionary with name RoguePig_GoldenPig that is already used in dictionary 
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+DebugLog:Warn (object) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:97)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:517)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree/<WaitTillNextNode>d__42:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:865)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 97)
+
+15:47:27.757804: trying to add object to dictionary with name PigSack_GoldenPig that is already used in dictionary 
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+DebugLog:Warn (object) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:97)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:339)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree/<WaitTillNextNode>d__42:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:865)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 97)
+
+15:47:27.759810: trying to add object to dictionary with name RoguePig_Anvil that is already used in dictionary 
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+DebugLog:Warn (object) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:97)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:517)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree/<WaitTillNextNode>d__42:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:865)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 97)
+
+15:47:27.760810: trying to add object to dictionary with name PigSack_Anvil that is already used in dictionary 
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+DebugLog:Warn (object) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:97)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:339)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree/<WaitTillNextNode>d__42:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:865)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 97)
+
+15:47:27.762321: trying to add object to dictionary with name Bubble_Goal that is already used in dictionary 
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+DebugLog:Warn (object) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs:97)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:309)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree:Load (int) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:772)
+ActionTree:NextNode () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:175)
+ActionTree/<WaitTillNextNode>d__42:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ActionTree.cs:865)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/DebugLog.cs Line: 97)
+
+15:47:28.350636: [CoreStateMgr] App lost focus!
+15:47:41.917054: [CoreStateMgr] App got focus!
+[EpicConsole] Focus: Control Button_GetCurrency
+15:47:46.147953: [EnergyUpdateMgr] <b>Executing EnergyUpdateMgr...</b>
+DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+GenericAssetProvider:InstantiateObject (string,UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Quaternion,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/GenericAssetProvider.cs:334)
+InstantiateAndTriggerParticleSystemByAnimation:PlayAndInstantiateParticleSystem (string) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/InstantiateAndTriggerParticleSystemByAnimation.cs:34)
+
+[C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/InstantiateAndTriggerParticleSystemByAnimation.cs line 34]
+
+15:47:50.798936: [CoreStateMgr] App lost focus!
+15:48:43.998028: [CoreStateMgr] App got focus!
+[EpicConsole] Focus: Level Hotspot_004_Battleground
+15:48:44.345163: [EnergyUpdateMgr] <b>Executing EnergyUpdateMgr...</b>
+[EpicConsole] Focus: Level Hotspot_002_Battleground
+[EpicConsole] Focus: Level Hotspot_004_Battleground
+15:48:49.361035: [EnergyUpdateMgr] <b>Executing EnergyUpdateMgr...</b>
+15:48:52.383492: Hotspot Clicked!
+15:48:52.395078: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for BattleBalancingData
+15:48:52.395548: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for BattleBalancingData
+15:48:52.453743: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: BattleBalancingData with 3846 entries.
+15:48:52.454748: Possible follow up Battle: battle_003_resolved
+15:48:52.455248: Possible follow up Battle: battle_003_bird2_resolved
+15:48:52.455248: Possible follow up Battle: battle_003_bird3_resolved
+15:48:52.456248: Started Battle ID: battle_003
+15:48:52.456248: [SceneLoadingMgr] LoadGameSceneCoroutine Battleground_SouthBeach_02 start
+[AndroidTools] _DisableBackButton True
+15:48:52.456747: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for LoadingHintBalancingData
+15:48:52.456747: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for LoadingHintBalancingData
+15:48:52.458248: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: LoadingHintBalancingData with 51 entries.
+Unloading 9 Unused Serialized files (Serialized files now loaded: 0)
+15:48:54.034841: [AdServiceNullImpl] RemoveRenderer: MainMenuPopup
+15:48:54.036342: Clean up Worldmap
+15:48:54.037341: [AnalyticsSystemNullImpl] analytics system is not available in editor. Event: WorldMapLeft
+UnloadTime: 10.652800 ms
+Unloading 3236 unused Assets / (3.3 MB). Loaded Objects now: 16457.
+Memory consumption went from 101.6 MB to 98.3 MB.
+Total: 23.068400 ms (FindLiveObjects: 0.921200 ms CreateObjectMapping: 0.227300 ms MarkObjects: 19.913200 ms  DeleteObjects: 2.006100 ms)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (3.5 MB). Loaded Objects now: 16457.
+Memory consumption went from 98.1 MB to 94.6 MB.
+Total: 20.409900 ms (FindLiveObjects: 0.734900 ms CreateObjectMapping: 0.328100 ms MarkObjects: 19.274600 ms  DeleteObjects: 0.071700 ms)
+
+15:48:54.100171: Unloaded Assets!
+15:48:54.101751: [SceneLoadingMgr] AddLevel: Battleground_SouthBeach_02
+15:48:54.101751: [SceneLoadingMgr] async loading start, additive: False
+15:48:54.101751: [SceneLoadingMgr] async loading returned
+15:48:54.101751: [SceneLoadingMgr] LoadGameSceneCoroutine Battleground_SouthBeach_02 adding additional ui scenes
+15:48:54.101751: [SceneLoadingMgr] LoadGameSceneCoroutine Battleground_SouthBeach_02 adding additional ui scenes done
+Unloading 19 Unused Serialized files (Serialized files now loaded: 0)
+15:48:54.394472: [EnergyUpdateMgr] <b>Executing EnergyUpdateMgr...</b>
+UnloadTime: 0.186500 ms
+15:48:54.440973: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for SkillBalancingData
+15:48:54.440973: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for SkillBalancingData
+15:48:54.450994: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: SkillBalancingData with 687 entries.
+15:48:54.457016: Autobattle active in Client Config: True
+15:48:54.458009: Autobattle unlocked: False
+15:48:54.460044: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for BattleParticipantTableBalancingData
+15:48:54.460044: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for BattleParticipantTableBalancingData
+15:48:54.474036: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: BattleParticipantTableBalancingData with 1520 entries.
+ABH.Services.Logic.BattleService: Generating wave: bpart_003
+15:48:54.477536: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing data in container for PowerLevelBalancingData
+15:48:54.477536: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Looking for serialized balancing from bytes stream data for PowerLevelBalancingData
+15:48:54.478540: [BalancingDataLoaderServiceProtobufImpl] [BalancingDataLoaderServiceProtobufImpl] Adding to serialized balancing data container: PowerLevelBalancingData with 70 entries.
+ABH.Services.Logic.BattleService: Added Combatant: pig_brute_brute_bird1
+15:48:54.483066: [ProfileStringSerializedImpl`1] SaveProfile start
+15:48:54.483066: [ProfileStringSerializedImpl] Current Player Activity Indicator: 1
+15:48:54.483066: Serializing type ABH.Shared.Models.PlayerData
+15:48:54.498197: [ProfileStringSerializedImpl`1] SaveProfile done, success = True
+15:48:54.514357: [SceneLoadingMgr] AddLevel: Menu_Battleground
+15:48:54.514357: [SceneLoadingMgr] async loading start, additive: True
+15:48:54.514357: [SceneLoadingMgr] async loading returned
+15:48:54.517350: [SceneLoadingMgr] AddLevel Battleground_SouthBeach_02 finished async
+15:48:54.517350: [SceneLoadingMgr] AddLevel: Popup_BattlePaused
+15:48:54.517350: [SceneLoadingMgr] async loading start, additive: True
+15:48:54.517350: [SceneLoadingMgr] async loading returned
+Unloading 2 unused Assets / (0 B). Loaded Objects now: 18809.
+Memory consumption went from 98.4 MB to 98.4 MB.
+Total: 22.468700 ms (FindLiveObjects: 0.917400 ms CreateObjectMapping: 0.360000 ms MarkObjects: 21.132800 ms  DeleteObjects: 0.049200 ms)
+
+15:48:54.542495: [AdServiceNullImpl] AddPlacement: LevelStartInterstitial
+15:48:54.600180: [SceneLoadingMgr] AddLevel Menu_Battleground finished async
+15:48:54.615759: [SceneLoadingMgr] LoadGameSceneCoroutine Battleground_SouthBeach_02 waiting for !Application.isLoadingLevel done
+15:48:54.615759: [SceneLoadingMgr] LoadGameSceneCoroutine Battleground_SouthBeach_02 waiting for ForceLoading done
+15:48:54.615759: Loading Duration of Level Battleground_SouthBeach_02 is: 0,6
+15:48:54.615759: [AnalyticsSystemNullImpl] analytics system is not available in editor. Event: SceneLoading
+15:48:54.615759: [SceneLoadingMgr] LoadGameSceneCoroutine Battleground_SouthBeach_02 end
+15:48:54.615759: [SceneLoadingMgr] AddLevel Popup_BattlePaused finished async
+15:48:54.630493: [AdServiceNullImpl] ShowAd: LevelStartInterstitial
+15:48:54.632530: [BattleProgressBar] No additional loot wheels availiable
+15:48:54.633530: [AdServiceNullImpl] AddPlacement: RewardVideo.Consumable
+15:48:54.637529: [BattleMgr] Start: Battle started!
+15:48:54.638530: [BattleMgr] ExecuteActionTree: START ACTION TREE BattlegroundSetup
+15:48:54.645569: Next id < 0 
+15:48:54.646070: [BattleMgr] Start: Setting up initial positions for combatants
+15:48:54.650598: Plane Degree: 59,47029
+DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+GenericAssetProvider:InstantiateObject (string,UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Quaternion,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/GenericAssetProvider.cs:334)
+CharacterControllerBattleGround:RecreateAssetController () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerBattleGround.cs:131)
+CharacterControllerBattleGroundBase:SetModel (ABH.GameDatas.Interfaces.ICombatant,BattleMgrBase) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerBattleGroundBase.cs:188)
+BattleMgrBase/<PlaceCharacter>d__95:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BattleMgrBase.cs:538)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+BattleMgrBase/<SetupInitialPositions>d__86:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BattleMgrBase.cs:253)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+BattleMgr/<Start>d__29:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BattleMgr.cs:262)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+[C:\buildslave\unity\build\Runtime\SceneManager\SceneManager.cpp line 646]
+
+15:48:54.675215: Character: bird_red (x:-100.00, y:-175.00, width:200.00, height:200.00) Row: 0
+15:48:54.675215: ExtentDeltaPerCharacter 213,3231
+15:48:54.675713: Character: bird_red yPos: -75 Row: 0
+15:48:54.679670: Plane Degree: 59,47029
+DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+GenericAssetProvider:InstantiateObject (string,UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Quaternion,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/GenericAssetProvider.cs:334)
+CharacterControllerBattleGround:RecreateAssetController () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerBattleGround.cs:131)
+CharacterControllerBattleGroundBase:SetModel (ABH.GameDatas.Interfaces.ICombatant,BattleMgrBase) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/CharacterControllerBattleGroundBase.cs:188)
+BattleMgrBase/<PlaceCharacter>d__95:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BattleMgrBase.cs:538)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+BattleMgrBase/<SetupInitialPositions>d__86:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BattleMgrBase.cs:254)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+[C:\buildslave\unity\build\Runtime\SceneManager\SceneManager.cpp line 646]
+
+15:48:54.695720: Character: pig_brute_brute_bird1 (x:-165.00, y:-280.00, width:330.00, height:300.00) Row: 0
+15:48:54.695720: ExtentDeltaPerCharacter 163,3231
+15:48:54.695720: Character: pig_brute_brute_bird1 yPos: -130 Row: 0
+You can't place widgets on a layer different than the UIPanel that manages them.
+If you want to move widgets to a different layer, parent them to a new panel instead.
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
+UnityEngine.Debug:LogWarning (object,UnityEngine.Object)
+UIWidget:CheckLayer () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/UIWidget.cs:1014)
+UIWidget:CreatePanel () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/UIWidget.cs:999)
+UIWidget:OnUpdate () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/UIWidget.cs:1245)
+UISprite:OnUpdate () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/UISprite.cs:495)
+UIRect:Update () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/UIRect.cs:489)
+UIWidget:OnInit () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/UIWidget.cs:1059)
+UISprite:OnInit () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/UISprite.cs:486)
+UIRect:Start () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/UIRect.cs:460)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/UIWidget.cs Line: 1014)
+
+You can't place widgets on a layer different than the UIPanel that manages them.
+If you want to move widgets to a different layer, parent them to a new panel instead.
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
+UnityEngine.Debug:LogWarning (object,UnityEngine.Object)
+UIWidget:CheckLayer () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/UIWidget.cs:1014)
+UIWidget:CreatePanel () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/UIWidget.cs:999)
+UIWidget:OnUpdate () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/UIWidget.cs:1245)
+UISprite:OnUpdate () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/UISprite.cs:495)
+UIRect:Update () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/UIRect.cs:489)
+UIWidget:OnInit () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/UIWidget.cs:1059)
+UISprite:OnInit () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/UISprite.cs:486)
+UIRect:Start () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/UIRect.cs:460)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/UIWidget.cs Line: 1014)
+
+You can't place widgets on a layer different than the UIPanel that manages them.
+If you want to move widgets to a different layer, parent them to a new panel instead.
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
+UnityEngine.Debug:LogWarning (object,UnityEngine.Object)
+UIWidget:CheckLayer () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/UIWidget.cs:1014)
+UIWidget:CreatePanel () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/UIWidget.cs:999)
+UIWidget:OnUpdate () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/UIWidget.cs:1245)
+UISprite:OnUpdate () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/UISprite.cs:495)
+UIRect:Update () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/UIRect.cs:489)
+UIWidget:OnInit () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/UIWidget.cs:1059)
+UISprite:OnInit () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/UISprite.cs:486)
+UIRect:Start () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/UIRect.cs:460)
+
+(Filename: C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/UIWidget.cs Line: 1014)
+
+15:48:56.229364: Deregistered scene_loading, still left: battle_init
+[AndroidTools] _DisableBackButton False
+[EpicConsole] Focus: Target pig_brute_brute_bird1
+15:48:56.712758: [BattleService] AddPassiveEffects: starting...
+15:48:56.713263: BattleLog: Start wave: 0
+15:48:56.713263: BattleLog: Env effect: env_increase_rage_gain
+15:48:56.714285: Trigger environmental skill: env_increase_rage_gain; Target: Red
+15:48:56.717297: BattleLog: IncreaseRage
+ABH.Services.Logic.BattleService: Effect: IncreaseRageGain, Owner: bird_red
+ABH.Services.Logic.BattleService: Added E: IncreaseRageGain to bird_red
+15:48:56.717798: BattleLog: Start wave: 0
+15:48:56.717798: BattleLog: Env effect: env_increase_rage_gain
+15:48:56.721843: [BattleService] AddPassiveEffects: finished!
+15:48:57.227560: [BattleMgr] Start: Init complete
+15:48:57.227560: BattleLog: IncreaseRage
+ABH.Services.Logic.BattleService: Effect: IncreaseRageGain, Owner: bird_red
+15:48:57.232082: Knocked Out Ones: 0
+15:48:57.232598: [BattleService] AddPassiveEffects: starting...
+15:48:57.232598: BattleLog: Start wave: 0
+15:48:57.232598: BattleLog: Env effect: env_increase_rage_gain
+15:48:57.232598: Trigger environmental skill: env_increase_rage_gain; Target: Red
+ABH.Services.Logic.BattleService: Removed E: IncreaseRageGain to bird_red
+15:48:57.233103: BattleLog: IncreaseRage
+ABH.Services.Logic.BattleService: Effect: IncreaseRageGain, Owner: bird_red
+ABH.Services.Logic.BattleService: Added E: IncreaseRageGain to bird_red
+15:48:57.233103: BattleLog: Start wave: 0
+15:48:57.233103: BattleLog: Env effect: env_increase_rage_gain
+15:48:57.233103: [BattleService] AddPassiveEffects: finished!
+15:48:57.244630: [BattleMgr] DoNextTurn: Start Birds Turn!
+15:48:57.244630: [BattleUIStateMgr] ShowTurnIndicator: None, Birds
+15:48:57.245628: [BattleUIStateMgr] ShowTurnIndicator: activate in hierarchy
+15:48:57.245628: [BattleUIStateMgr] ShowTurnIndicator: Changing animation state
+15:48:57.246130: BattleLog: IncreaseRage
+ABH.Services.Logic.BattleService: Effect: IncreaseRageGain, Owner: bird_red
+ABH.Services.Logic.BattleService: Apply Perk: Vigor with param: 5
+ABH.Services.Logic.BattleService: Perk Damage delta: 0,00
+15:48:57.248630: BattleLog: IncreaseRage
+ABH.Services.Logic.BattleService: Effect: IncreaseRageGain, Owner: bird_red
+ABH.Services.Logic.BattleService: Execute Action: OnReceiveRage IncreaseRage
+ABH.Services.Logic.BattleService: E: IncreaseRage Tr: OnReceiveRage Own: bird_red_01
+ABH.Services.Logic.BattleService: Rage increase by: 120%
+15:48:57.249630: BattleLog: IncreaseRage
+ABH.Services.Logic.BattleService: Effect: IncreaseRageGain, Owner: bird_red
+ABH.Services.Logic.BattleService: Rage Increase: 0%
+15:48:57.263742: [BattleMgr] CheckForStageProgressOrBattleEnd: winning faction none
+15:48:57.278744: [BattleMgr] Start Turn Combatant: Red No Combos: 1
+15:48:57.279242: BattleLog: IncreaseRage
+ABH.Services.Logic.BattleService: Effect: IncreaseRageGain, Owner: bird_red
+15:48:57.279242: BattleLog: IncreaseRage
+ABH.Services.Logic.BattleService: Effect: IncreaseRageGain, Owner: bird_red
+ABH.Services.Logic.BattleService: CombatHand: bird_red begin start new Combo!
+15:48:57.284298: BattleLog: IncreaseRage
+ABH.Services.Logic.BattleService: Effect: IncreaseRageGain, Owner: bird_red
+15:48:57.285298: [BattleMgr] DoNextTurn: Birds Turn!
+15:48:57.494573: BattleLog: IncreaseRage
+ABH.Services.Logic.BattleService: Effect: IncreaseRageGain, Owner: bird_red
+15:48:57.494573: Register for input: bird_red
+15:48:57.495610: Waiting for input: bird_red
+[EpicConsole] Focus: Actor bird_red
+[EpicConsole] Focus: Target pig_brute_brute_bird1
+15:48:59.411030: [ContentLoader] HasNetworkConnectionCoroutine
+15:48:59.411030: [EnergyUpdateMgr] <b>Executing EnergyUpdateMgr...</b>
+[EpicConsole] Focus: Actor bird_red
+[EpicConsole] Bird selected: bird_red
+[EpicConsole] Focus: Target pig_brute_brute_bird1
+15:49:02.483596: RayCastHit! pig_brute_brute_bird1
+15:49:02.483596: Acting Character: Red
+15:49:02.483596: Targeted Character: Brute
+15:49:02.484096: User activated active skill, clicked: pig_brute_brute_bird1
+15:49:02.484096: Character triggered offensive skill
+[EpicConsole] Battle action accepted
+[EpicConsole] Focus: Actor bird_red
+15:49:02.486089: Input processed: bird_red
+15:49:02.486596: Try to start turn! bird_red
+15:49:02.488596: BattleLog: IncreaseRage
+ABH.Services.Logic.BattleService: Effect: IncreaseRageGain, Owner: bird_red
+DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+GenericAssetProvider:InstantiateObject (string,UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Quaternion,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/GenericAssetProvider.cs:334)
+BattleMgrBase:InstantiateEffectOnCharacter (ABH.GameDatas.Interfaces.ICombatant,VisualEffect,VisualEffectSetting,CharacterControllerBattleGroundBase) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BattleMgrBase.cs:1254)
+BattleMgrBase/<InstantiateEffects>d__121:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BattleMgrBase.cs:1170)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+BattleMgrBase:InstantiateEffect (ABH.GameDatas.Interfaces.ICombatant,VisualEffect,VisualEffectSetting,System.Collections.Generic.List`1<ABH.GameDatas.Interfaces.ICombatant>,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BattleMgrBase.cs:1058)
+ABH.GameDatas.Battle.SkillBattleDataBase:SpawnVisualEffects (VisualEffectSpawnTiming,VisualEffectSetting,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABH/GameDatas/Battle/SkillBattleDataBase.cs:268)
+ABH.GameDatas.Battle.AttackSkillTemplate:BoneAnimationUserTrigger (SmoothMoves.UserTriggerEvent) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABH/GameDatas/Battle/AttackSkillTemplate.cs:107)
+SmoothMoves.BoneAnimation:AnimationEventTrigger (SmoothMoves.TriggerFrame)
+SmoothMoves.BoneAnimation:AnimationEvent_Triggered (UnityEngine.AnimationEvent)
+
+[C:\buildslave\unity\build\Runtime\SceneManager\SceneManager.cpp line 646]
+
+DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+GenericAssetProvider:InstantiateObject (string,UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Quaternion,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/GenericAssetProvider.cs:334)
+BattleMgrBase:InstantiateEffectOnCharacter (ABH.GameDatas.Interfaces.ICombatant,VisualEffect,VisualEffectSetting,CharacterControllerBattleGroundBase) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BattleMgrBase.cs:1254)
+BattleMgrBase/<InstantiateEffects>d__121:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BattleMgrBase.cs:1170)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+[C:\buildslave\unity\build\Runtime\SceneManager\SceneManager.cpp line 646]
+
+DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+GenericAssetProvider:InstantiateObject (string,UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Quaternion,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/GenericAssetProvider.cs:334)
+BattleMgrBase:InstantiateEffectOnCharacter (ABH.GameDatas.Interfaces.ICombatant,VisualEffect,VisualEffectSetting,CharacterControllerBattleGroundBase) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BattleMgrBase.cs:1254)
+BattleMgrBase/<InstantiateEffects>d__121:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BattleMgrBase.cs:1170)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+BattleMgrBase:InstantiateEffect (ABH.GameDatas.Interfaces.ICombatant,VisualEffect,VisualEffectSetting,System.Collections.Generic.List`1<ABH.GameDatas.Interfaces.ICombatant>,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BattleMgrBase.cs:1058)
+ABH.GameDatas.Battle.SkillBattleDataBase:SpawnVisualEffects (VisualEffectSpawnTiming,VisualEffectSetting,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABH/GameDatas/Battle/SkillBattleDataBase.cs:268)
+ABH.GameDatas.Battle.AttackSkillTemplate:BoneAnimationUserTrigger (SmoothMoves.UserTriggerEvent) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABH/GameDatas/Battle/AttackSkillTemplate.cs:95)
+SmoothMoves.BoneAnimation:AnimationEventTrigger (SmoothMoves.TriggerFrame)
+SmoothMoves.BoneAnimation:AnimationEvent_Triggered (UnityEngine.AnimationEvent)
+
+[C:\buildslave\unity\build\Runtime\SceneManager\SceneManager.cpp line 646]
+
+DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+GenericAssetProvider:InstantiateObject (string,UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Quaternion,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/GenericAssetProvider.cs:334)
+BattleMgrBase:InstantiateEffectOnCharacter (ABH.GameDatas.Interfaces.ICombatant,VisualEffect,VisualEffectSetting,CharacterControllerBattleGroundBase) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BattleMgrBase.cs:1254)
+BattleMgrBase/<InstantiateEffects>d__121:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BattleMgrBase.cs:1170)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+BattleMgrBase:InstantiateEffect (ABH.GameDatas.Interfaces.ICombatant,VisualEffect,VisualEffectSetting,System.Collections.Generic.List`1<ABH.GameDatas.Interfaces.ICombatant>,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BattleMgrBase.cs:1058)
+ABH.GameDatas.Battle.SkillBattleDataBase:SpawnVisualEffects (VisualEffectSpawnTiming,VisualEffectSetting,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABH/GameDatas/Battle/SkillBattleDataBase.cs:268)
+ABH.GameDatas.Battle.AttackSkillTemplate:BoneAnimationUserTrigger (SmoothMoves.UserTriggerEvent) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABH/GameDatas/Battle/AttackSkillTemplate.cs:95)
+SmoothMoves.BoneAnimation:AnimationEventTrigger (SmoothMoves.TriggerFrame)
+SmoothMoves.BoneAnimation:AnimationEvent_Triggered (UnityEngine.AnimationEvent)
+
+[C:\buildslave\unity\build\Runtime\SceneManager\SceneManager.cpp line 646]
+
+DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+GenericAssetProvider:InstantiateObject (string,UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Quaternion,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/GenericAssetProvider.cs:334)
+BattleMgrBase:InstantiateEffectOnCharacter (ABH.GameDatas.Interfaces.ICombatant,VisualEffect,VisualEffectSetting,CharacterControllerBattleGroundBase) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BattleMgrBase.cs:1254)
+BattleMgrBase/<InstantiateEffects>d__121:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BattleMgrBase.cs:1170)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+BattleMgrBase:InstantiateEffect (ABH.GameDatas.Interfaces.ICombatant,VisualEffect,VisualEffectSetting,System.Collections.Generic.List`1<ABH.GameDatas.Interfaces.ICombatant>,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BattleMgrBase.cs:1058)
+ABH.GameDatas.Battle.SkillBattleDataBase:SpawnVisualEffects (VisualEffectSpawnTiming,VisualEffectSetting,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABH/GameDatas/Battle/SkillBattleDataBase.cs:268)
+ABH.GameDatas.Battle.AttackSkillTemplate:BoneAnimationUserTrigger (SmoothMoves.UserTriggerEvent) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABH/GameDatas/Battle/AttackSkillTemplate.cs:95)
+SmoothMoves.BoneAnimation:AnimationEventTrigger (SmoothMoves.TriggerFrame)
+SmoothMoves.BoneAnimation:AnimationEvent_Triggered (UnityEngine.AnimationEvent)
+
+[C:\buildslave\unity\build\Runtime\SceneManager\SceneManager.cpp line 646]
+
+15:49:02.884148: BattleLog: IncreaseRage
+ABH.Services.Logic.BattleService: Effect: IncreaseRageGain, Owner: bird_red
+15:49:02.884647: BattleLog: IncreaseRage
+ABH.Services.Logic.BattleService: Effect: IncreaseRageGain, Owner: bird_red
+15:49:02.885147: BattleLog: IncreaseRage
+ABH.Services.Logic.BattleService: Effect: IncreaseRageGain, Owner: bird_red
+ABH.Services.Logic.BattleService: Execute Action: OnReceiveRage IncreaseRage
+ABH.Services.Logic.BattleService: E: IncreaseRage Tr: OnReceiveRage Own: bird_red_01
+ABH.Services.Logic.BattleService: Rage increase by: 120%
+ABH.Services.Logic.BattleService: Rage Increase: 22%
+ABH.Services.Logic.BattleService: Final Damage received: 28 to: pig_brute_brute_bird1
+15:49:02.889147: BattleLog: Taunt
+ABH.Services.Logic.BattleService: Effect: Force_Target, Owner: pig_brute_brute_bird1
+ABH.Services.Logic.BattleService: Added E: Force_Target to pig_brute_brute_bird1
+DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+GenericAssetProvider:InstantiateObject (string,UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Quaternion,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/GenericAssetProvider.cs:334)
+BattleMgrBase:InstantiateEffectOnCharacter (ABH.GameDatas.Interfaces.ICombatant,VisualEffect,VisualEffectSetting,CharacterControllerBattleGroundBase) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BattleMgrBase.cs:1254)
+BattleMgrBase/<InstantiateEffects>d__121:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BattleMgrBase.cs:1170)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+BattleMgrBase:InstantiateEffect (ABH.GameDatas.Interfaces.ICombatant,VisualEffect,VisualEffectSetting,System.Collections.Generic.List`1<ABH.GameDatas.Interfaces.ICombatant>,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/BattleMgrBase.cs:1058)
+ABH.GameDatas.Battle.BattleEffectGameData:SpawnVisualEffects (VisualEffectSpawnTiming,VisualEffectSetting,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABH/GameDatas/Battle/BattleEffectGameData.cs:301)
+ABH.GameDatas.Battle.BattleEffectGameData:AddEffect (bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABH/GameDatas/Battle/BattleEffectGameData.cs:283)
+ABH.GameDatas.Battle.Skills.SimpleAttackWithTauntSkill:ShareableActionPart (ABH.GameDatas.Battle.BattleGameData,ABH.GameDatas.Interfaces.ICombatant,ABH.GameDatas.Interfaces.ICombatant,bool) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABH/GameDatas/Battle/Skills/SimpleAttackWithTauntSkill.cs:106)
+ABH.GameDatas.Battle.Skills.SimpleAttackWithTauntSkill:<Init>b__9_1 (single,ABH.GameDatas.Battle.BattleGameData,ABH.GameDatas.Interfaces.ICombatant,ABH.GameDatas.Interfaces.ICombatant) (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABH/GameDatas/Battle/Skills/SimpleAttackWithTauntSkill.cs:49)
+ABH.GameDatas.Battle.AttackSkillTemplate/<DoAction>d__32:MoveNext () (at C:/Users/brun1/Documents/ChatGPT/PS4 PORT/Game/Assets/Scripts/Assembly-CSharp/ABH/GameDatas/Battle/AttackSkillTemplate.cs:460)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+[C:\buildslave\unity\build\Runtime\SceneManager\SceneManager.cpp line 646]
+
+15:49:03.077556: BattleLog: IncreaseRage
+ABH.Services.Logic.BattleService: Effect: IncreaseRageGain, Owner: bird_red
+15:49:03.078094: BattleLog: IncreaseRage
+ABH.Services.Logic.BattleService: Effect: IncreaseRageGain, Owner: bird_red
+15:49:03.078094: Character finished his turn: bird_red
+15:49:03.862058: [BattleMgr] StartCombatantTurn: Set combatant turn ended: bird_red
+15:49:03.862567: [BattleMgr] CheckForStageProgressOrBattleEnd: winning faction none
+15:49:03.877136: [BattleMgr] StartCombatantTurn: Set combatant has acted: bird_red
+15:49:03.878136: BattleLog: IncreaseRage
+ABH.Services.Logic.BattleService: Effect: IncreaseRageGain, Owner: bird_red
+15:49:03.879635: BattleLog: IncreaseRage
+ABH.Services.Logic.BattleService: Effect: IncreaseRageGain, Owner: bird_red
+15:49:04.093950: [BattleMgr] DoNextTurn: Pigs Turn started
+15:49:04.094443: [BattleMgr] [Initiative] Characters by Initiative: bird_red Init: 1; pig_brute_brute_bird1 Init: 10; 
+15:49:04.094443: [BattleUIStateMgr] ShowTurnIndicator: Birds, Pigs
+15:49:04.095444: [BattleUIStateMgr] ShowTurnIndicator: Changing animation state
+15:49:04.095444: BattleLog: Taunt
+ABH.Services.Logic.BattleService: Effect: Force_Target, Owner: pig_brute_brute_bird1
+15:49:04.110758: [BattleMgr] CheckForStageProgressOrBattleEnd: winning faction none
+15:49:04.128080: [BattleMgr] Start Turn Combatant: Brute No Combos: 1
+15:49:04.128080: BattleLog: Taunt
+ABH.Services.Logic.BattleService: Effect: Force_Target, Owner: pig_brute_brute_bird1
+15:49:04.128080: BattleLog: Taunt
+ABH.Services.Logic.BattleService: Effect: Force_Target, Owner: pig_brute_brute_bird1
+ABH.Services.Logic.BattleService: CombatHand: pig_brute_brute_bird1 begin start new Combo!
+15:49:04.128586: BattleLog: Taunt
+ABH.Services.Logic.BattleService: Effect: Force_Target, Owner: pig_brute_brute_bird1
+ABH.Services.Logic.BattleService: Execute Action: OnTarget Taunt
+ABH.Services.Logic.BattleService: E: Taunt Tr: OnTarget Own: pig_brute_brute_bird1_10
+ABH.Services.Logic.BattleService: Triggered by: bird_red_01
+ABH.Services.Logic.BattleService: Taunted! New AttackTarget is: bird_red
+15:49:04.132677: BattleLog: Taunt
+ABH.Services.Logic.BattleService: Effect: Force_Target, Owner: pig_brute_brute_bird1
+15:49:04.132677: BattleLog: Charge
+ABH.Services.Logic.BattleService: Effect: Charge_Smash, Owner: pig_brute_brute_bird1
+ABH.Services.Logic.BattleService: Added E: Charge_Smash to pig_brute_brute_bird1
+15:49:04.410868: [EnergyUpdateMgr] <b>Executing EnergyUpdateMgr...</b>
+15:49:04.880120: BattleLog: Taunt
+ABH.Services.Logic.BattleService: Effect: Force_Target, Owner: pig_brute_brute_bird1
+15:49:04.880120: BattleLog: Charge
+ABH.Services.Logic.BattleService: Effect: Charge_Smash, Owner: pig_brute_brute_bird1
+ABH.Services.Logic.BattleService: Execute Action: OnCharge Charge
+ABH.Services.Logic.BattleService: E: Charge Tr: OnCharge Own: pig_brute_brute_bird1_10
+ABH.Services.Logic.BattleService: Charge turns left: 3
+15:49:05.894331: BattleLog: Taunt
+ABH.Services.Logic.BattleService: Effect: Force_Target, Owner: pig_brute_brute_bird1
+15:49:05.894331: BattleLog: Charge
+ABH.Services.Logic.BattleService: Effect: Charge_Smash, Owner: pig_brute_brute_bird1
+15:49:05.894331: BattleLog: IncreaseRage
+ABH.Services.Logic.BattleService: Effect: IncreaseRageGain, Owner: bird_red
+15:49:05.910719: BattleLog: Taunt
+ABH.Services.Logic.BattleService: Effect: Force_Target, Owner: pig_brute_brute_bird1
+15:49:05.910719: BattleLog: Charge
+ABH.Services.Logic.BattleService: Effect: Charge_Smash, Owner: pig_brute_brute_bird1
+15:49:05.910719: Character finished his turn: pig_brute_brute_bird1
+Setting up 6 worker threads for Enlighten.
+15:49:06.518521: [AdServiceNullImpl] HidePlacement: LevelStartInterstitial
+PlayerConnection::CleanupMemory Statistics:
+[ALLOC_TEMP_TLS] TLS Allocator
+  StackAllocators : 
+    [ALLOC_TEMP_MAIN]
+      Peak usage frame count: [4.0 KB-8.0 KB]: 605 frames, [8.0 KB-16.0 KB]: 2276 frames, [16.0 KB-32.0 KB]: 1 frames, [32.0 KB-64.0 KB]: 18 frames, [64.0 KB-128.0 KB]: 3339 frames, [128.0 KB-256.0 KB]: 2 frames, [256.0 KB-0.5 MB]: 1 frames, [0.5 MB-1.0 MB]: 1 frames, [1.0 MB-2.0 MB]: 4 frames, [2.0 MB-4.0 MB]: 1 frames, [4.0 MB-8.0 MB]: 1 frames
+      Initial Block Size 4.0 MB
+      Current Block Size 4.6 MB
+      Peak Allocated Bytes 4.6 MB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 8]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 10]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 6]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_AUDIO_FMOD (WASAPI) feeder thread]
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 168 B
+      Overflow Count 0
+    [ALLOC_TEMP_AUDIO_FMOD mixer thread]
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 1]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 11]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 3]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_BatchDeleteObjects]
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_AUDIO_FMOD stream thread]
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 15]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 2]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 369 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 7]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Loading.PreloadManager]
+      Initial Block Size 256.0 KB
+      Current Block Size 0.5 MB
+      Peak Allocated Bytes 497.9 KB
+      Overflow Count 2026
+    [ALLOC_TEMP_Profiler.Dispatcher]
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 12]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_AssetGarbageCollectorHelper] x 11
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 5]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 13]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 0]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 4]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 0]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 288 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 9]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 14]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_EnlightenWorker] x 6
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_UnityGfxDeviceWorker]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 2.1 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Loading.AsyncRead]
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 412 B
+      Overflow Count 0
+[ALLOC_MEMORYPROFILER]
+  Peak usage frame count: [64.0 KB-128.0 KB]: 2 frames, [128.0 KB-256.0 KB]: 20 frames, [256.0 KB-0.5 MB]: 17 frames, [0.5 MB-1.0 MB]: 76 frames, [1.0 MB-2.0 MB]: 6134 frames
+  Requested Block Size 1.0 MB
+  Peak Block count 2
+  Peak Allocated memory 1.9 MB
+  Peak Large allocation bytes 0 B
+[ALLOC_DEFAULT] Dual Thread Allocator
+  Peak main deferred allocation count 1328
+    [ALLOC_BUCKET]
+      Large Block size 4.0 MB
+      Used Block count 1
+      Peak Allocated bytes 1.7 MB
+      Failed Allocations. Bucket layout:
+        16B: 103 Subsections = 35157 buckets. Failed count: 76069
+        32B: 13 Subsections = 3328 buckets. Failed count: 76610
+        48B: 23 Subsections = 4710 buckets. Failed count: 18384
+        64B: 29 Subsections = 4949 buckets. Failed count: 18127
+        80B: 22 Subsections = 3218 buckets. Failed count: 4407
+        96B: 61 Subsections = 7808 buckets. Failed count: 18758
+        112B: 4 Subsections = 455 buckets. Failed count: 12916
+        128B: 1 Subsections = 102 buckets. Failed count: 5045
+    [ALLOC_DEFAULT_MAIN]
+      Peak usage frame count: [16.0 MB-32.0 MB]: 154 frames, [32.0 MB-64.0 MB]: 6095 frames
+      Requested Block Size 16.0 MB
+      Peak Block count 3
+      Peak Allocated memory 34.4 MB
+      Peak Large allocation bytes 0 B
+    [ALLOC_DEFAULT_THREAD]
+      Peak usage frame count: [4.0 MB-8.0 MB]: 16 frames, [8.0 MB-16.0 MB]: 89 frames, [16.0 MB-32.0 MB]: 6144 frames
+      Requested Block Size 16.0 MB
+      Peak Block count 3
+      Peak Allocated memory 24.1 MB
+      Peak Large allocation bytes 0 B
+[ALLOC_TEMP_JOB_1_FRAME]
+  Initial Block Size 2.0 MB
+  Used Block Count 1
+  Overflow Count (too large) 0
+  Overflow Count (full) 0
+[ALLOC_TEMP_JOB_2_FRAMES]
+  Initial Block Size 2.0 MB
+  Used Block Count 1
+  Overflow Count (too large) 0
+  Overflow Count (full) 0
+[ALLOC_TEMP_JOB_4_FRAMES (JobTemp)]
+  Initial Block Size 2.0 MB
+  Used Block Count 2
+  Overflow Count (too large) 0
+  Overflow Count (full) 0
+[ALLOC_TEMP_JOB_ASYNC (Background)]
+  Initial Block Size 1.0 MB
+  Used Block Count 3
+  Overflow Count (too large) 0
+  Overflow Count (full) 0
+[ALLOC_GFX] Dual Thread Allocator
+  Peak main deferred allocation count 154
+    [ALLOC_BUCKET]
+      Large Block size 4.0 MB
+      Used Block count 1
+      Peak Allocated bytes 1.7 MB
+      Failed Allocations. Bucket layout:
+        16B: 103 Subsections = 35157 buckets. Failed count: 76069
+        32B: 13 Subsections = 3328 buckets. Failed count: 76610
+        48B: 23 Subsections = 4710 buckets. Failed count: 18384
+        64B: 29 Subsections = 4949 buckets. Failed count: 18127
+        80B: 22 Subsections = 3218 buckets. Failed count: 4407
+        96B: 61 Subsections = 7808 buckets. Failed count: 18758
+        112B: 4 Subsections = 455 buckets. Failed count: 12916
+        128B: 1 Subsections = 102 buckets. Failed count: 5045
+    [ALLOC_GFX_MAIN]
+      Peak usage frame count: [64.0 KB-128.0 KB]: 127 frames, [128.0 KB-256.0 KB]: 26 frames, [256.0 KB-0.5 MB]: 705 frames, [0.5 MB-1.0 MB]: 5390 frames, [2.0 MB-4.0 MB]: 1 frames
+      Requested Block Size 16.0 MB
+      Peak Block count 1
+      Peak Allocated memory 2.7 MB
+      Peak Large allocation bytes 0 B
+    [ALLOC_GFX_THREAD]
+      Peak usage frame count: [2.0 KB-4.0 KB]: 18 frames, [4.0 KB-8.0 KB]: 20 frames, [8.0 KB-16.0 KB]: 8 frames, [32.0 KB-64.0 KB]: 59 frames, [64.0 KB-128.0 KB]: 21 frames, [128.0 KB-256.0 KB]: 722 frames, [256.0 KB-0.5 MB]: 5386 frames, [0.5 MB-1.0 MB]: 15 frames
+      Requested Block Size 16.0 MB
+      Peak Block count 1
+      Peak Allocated memory 0.6 MB
+      Peak Large allocation bytes 0 B
+[ALLOC_CACHEOBJECTS] Dual Thread Allocator
+  Peak main deferred allocation count 1751
+    [ALLOC_BUCKET]
+      Large Block size 4.0 MB
+      Used Block count 1
+      Peak Allocated bytes 1.7 MB
+      Failed Allocations. Bucket layout:
+        16B: 103 Subsections = 35157 buckets. Failed count: 76069
+        32B: 13 Subsections = 3328 buckets. Failed count: 76610
+        48B: 23 Subsections = 4710 buckets. Failed count: 18384
+        64B: 29 Subsections = 4949 buckets. Failed count: 18127
+        80B: 22 Subsections = 3218 buckets. Failed count: 4407
+        96B: 61 Subsections = 7808 buckets. Failed count: 18758
+        112B: 4 Subsections = 455 buckets. Failed count: 12916
+        128B: 1 Subsections = 102 buckets. Failed count: 5045
+    [ALLOC_CACHEOBJECTS_MAIN]
+      Peak usage frame count: [8.0 MB-16.0 MB]: 647 frames, [16.0 MB-32.0 MB]: 5602 frames
+      Requested Block Size 4.0 MB
+      Peak Block count 4
+      Peak Allocated memory 17.4 MB
+      Peak Large allocation bytes 9.0 MB
+    [ALLOC_CACHEOBJECTS_THREAD]
+      Peak usage frame count: [8.0 MB-16.0 MB]: 23 frames, [16.0 MB-32.0 MB]: 6216 frames, [32.0 MB-64.0 MB]: 10 frames
+      Requested Block Size 4.0 MB
+      Peak Block count 7
+      Peak Allocated memory 32.6 MB
+      Peak Large allocation bytes 7.3 MB
+[ALLOC_TYPETREE] Dual Thread Allocator
+  Peak main deferred allocation count 0
+    [ALLOC_BUCKET]
+      Large Block size 4.0 MB
+      Used Block count 1
+      Peak Allocated bytes 1.7 MB
+      Failed Allocations. Bucket layout:
+        16B: 103 Subsections = 35157 buckets. Failed count: 76069
+        32B: 13 Subsections = 3328 buckets. Failed count: 76610
+        48B: 23 Subsections = 4710 buckets. Failed count: 18384
+        64B: 29 Subsections = 4949 buckets. Failed count: 18127
+        80B: 22 Subsections = 3218 buckets. Failed count: 4407
+        96B: 61 Subsections = 7808 buckets. Failed count: 18758
+        112B: 4 Subsections = 455 buckets. Failed count: 12916
+        128B: 1 Subsections = 102 buckets. Failed count: 5045
+    [ALLOC_TYPETREE_MAIN]
+      Peak usage frame count: [4.0 KB-8.0 KB]: 43 frames, [8.0 KB-16.0 KB]: 8 frames, [16.0 KB-32.0 KB]: 6198 frames
+      Requested Block Size 2.0 MB
+      Peak Block count 1
+      Peak Allocated memory 18.5 KB
+      Peak Large allocation bytes 0 B
+    [ALLOC_TYPETREE_THREAD]
+      Peak usage frame count: [8.0 KB-16.0 KB]: 2 frames, [16.0 KB-32.0 KB]: 14 frames, [64.0 KB-128.0 KB]: 6233 frames
+      Requested Block Size 2.0 MB
+      Peak Block count 1
+      Peak Allocated memory 102.0 KB
+      Peak Large allocation bytes 0 B
+[ALLOC_PROFILER]
+  Peak usage frame count: [16.0 KB-32.0 KB]: 119 frames, [32.0 KB-64.0 KB]: 6130 frames
+  Requested Block Size 16.0 MB
+  Peak Block count 1
+  Peak Allocated memory 51.1 KB
+  Peak Large allocation bytes 0 B
+    [ALLOC_PROFILER_BUCKET]
+      Large Block size 4.0 MB
+      Used Block count 1
+      Peak Allocated bytes 425 B
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1795531746710,"processId":2752,"allocatedMemory":6209523,"memoryLabels":[{"Default":9421},{"Permanent":10160},{"NewDelete":11864},{"Thread":4229060},{"Manager":16880},{"VertexData":12},{"Geometry":560},{"Texture":16},{"Shader":67176},{"Material":24},{"GfxDevice":49488},{"Animation":240},{"Audio":3960},{"Physics":304},{"Serialization":744},{"Input":14208},{"JobScheduler":200},{"Mono":40},{"ScriptingNativeRuntime":216},{"BaseObject":1617364},{"Resource":688},{"Renderer":1960},{"Transform":16},{"File":840},{"WebCam":40},{"Culling":40},{"Terrain":953},{"Wind":24},{"STL":48},{"String":3878},{"DynamicArray":30868},{"HashMap":7680},{"Utility":4064},{"PoolAlloc":1368},{"TypeTree":1792},{"ScriptManager":80},{"RuntimeInitializeOnLoadManager":80},{"SpriteAtlas":128},{"GI":3688},{"Unet":16},{"Director":7776},{"WebRequest":688},{"VR":45521},{"SceneManager":424},{"Video":32},{"LazyScriptCache":40},{"NativeArray":12},{"Camera":25},{"Secure":1},{"SerializationCache":624},{"APIUpdating":5872},{"Subsystems":392},{"VirtualTexturing":57888},{"AssetReference":40}]}

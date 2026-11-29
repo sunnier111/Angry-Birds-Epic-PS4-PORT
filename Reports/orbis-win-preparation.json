@@ -1,0 +1,32 @@
+{
+  "Route": "WindowsLab through orbis-win on PS4; experimental",
+  "Status": "blocked",
+  "Game": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Game\\Builds\\WindowsLab",
+  "Library": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Artifacts\\orbis-win-library",
+  "RuntimePackage": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Toolchains\\orbis-win-runtime\\IV0000-GLDS10043_00-GLDS100430000000.pkg",
+  "Architecture": null,
+  "PinnedRelease": "v0.0.9",
+  "Files": [],
+  "Blockers": [
+    "Missing Windows Mono player file: EpicPortLab.exe",
+    "Missing Windows Mono player file: UnityPlayer.dll",
+    "Missing Windows Mono player file: EpicPortLab_Data/globalgamemanagers",
+    "Missing Windows Mono player file: EpicPortLab_Data/Managed/Assembly-CSharp.dll",
+    "Missing Windows Mono player file: MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll",
+    "Incomplete Wine prefix: system.reg",
+    "Incomplete Wine prefix: user.reg",
+    "Incomplete Wine prefix: userdef.reg",
+    "Incomplete Wine prefix: drive_c/windows/system32/ntdll.dll",
+    "Windows player has not been staged into the Wine prefix.",
+    "Missing upstream-compatible application profile; no unverified profile generated."
+  ],
+  "UnityBuildPerformed": false,
+  "PrefixCreated": false,
+  "RuntimeExecuted": false,
+  "ConsoleTransferred": false,
+  "HardwareVerified": false,
+  "Limitations": [
+    "Input checks do not validate the upstream profile parser, complete player dependencies, Wine revision, DXVK, Mono compatibility or gameplay.",
+    "Create the prefix with the Wine revision matching the installed runtime release; use upstream tools for transfer, never a symlink-following generic upload."
+  ]
+}

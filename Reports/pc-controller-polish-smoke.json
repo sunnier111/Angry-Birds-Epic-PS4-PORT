@@ -1,0 +1,11 @@
+{
+  "Status": "desktop-controller-polish-smoke-passed",
+  "BuildReport": "Reports/build-WindowsLab-controller-polish.json",
+  "Log": "Reports/PC-controller-polish.log",
+  "Observed": ["Original bird ability details opened", "Confirm while details open did not attack", "Circle closed details without opening a back popup", "Enemy focus remained stable", "Original enemy details opened", "After closing details, bird-target-confirm performed an accepted battle action"],
+  "Screenshots": ["Reports/controller-polish-info.png", "Reports/controller-polish-enemy-info.png"],
+  "NotObserved": ["Full battle completion in this smoke test", "Real confirmation popup in player: initial tutorial ignored back", "Physical PS4 controller", "PS4 hardware run"],
+  "KnownWarning": "Could not find an animation state for the animation [Idle] remains",
+  "SaveSafety": "Fresh isolated lab save archived to Artifacts/pc-controller-polish-smoke-save; previous isolated lab restored; original EpicPC profile untouched",
+  "Cleanup": "Exact test PID 24448 closed; node_repl reset to end capture"
+}

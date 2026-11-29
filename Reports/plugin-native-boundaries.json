@@ -1,0 +1,2775 @@
+{
+  "GeneratedUtc": "2026-11-22T10:36:06.156Z",
+  "Scope": "All 12 DLL files supplied in Assets/Plugins. Static managed metadata only; not runtime compatibility or native engine availability.",
+  "PInvokeDeclarations": 0,
+  "Files": [
+    {
+      "File": "ABH.Chimera.Library.Components.dll",
+      "Evidence": {
+        "evidence_id": "ev_cc90639c6db336906eac30ca73ae0a4111999a9751c2153f8ef1ba5612c6e380",
+        "subject": {
+          "name": "ABH.Chimera.Library.Components.dll",
+          "digest": {
+            "sha256": "460451765575c42abd2936bb1f2d7f5c47bc597c48b363b6acf95f73e69a7d31"
+          },
+          "local_path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\ABH.Chimera.Library.Components.dll",
+          "format": "pe",
+          "architecture": "x86"
+        },
+        "provider": {
+          "id": "rea-dotnet-static",
+          "name": "REA managed static analysis provider",
+          "version": "1"
+        },
+        "analysis_profile": null,
+        "predicate_type": "rea.analysis",
+        "operation": "inspect_managed_native_boundaries",
+        "parameters": {
+          "path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\ABH.Chimera.Library.Components.dll"
+        },
+        "raw_result": null,
+        "normalized_result": {
+          "artifact": {
+            "path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\ABH.Chimera.Library.Components.dll",
+            "sha256": "460451765575c42abd2936bb1f2d7f5c47bc597c48b363b6acf95f73e69a7d31",
+            "byte_length": 150528,
+            "format": "pe"
+          },
+          "module": {
+            "name": "ABH.Chimera.Library.Components.dll",
+            "generation": 0,
+            "mvid": "0a280682-2c3d-4d17-8b09-61abb879b2f5",
+            "enc_id": null,
+            "enc_base_id": null,
+            "token": "0x00000001",
+            "row_offset": 79608
+          },
+          "metadata": {
+            "status": "complete",
+            "version": "v2.0.50727",
+            "table_row_counts": {
+              "Module": 1,
+              "TypeRef": 121,
+              "TypeDef": 132,
+              "Field": 578,
+              "MethodDef": 764,
+              "Param": 937,
+              "InterfaceImpl": 30,
+              "MemberRef": 234,
+              "Constant": 145,
+              "CustomAttribute": 138,
+              "ClassLayout": 19,
+              "StandAloneSig": 148,
+              "EventMap": 5,
+              "Event": 6,
+              "PropertyMap": 39,
+              "Property": 116,
+              "MethodSemantics": 190,
+              "MethodImpl": 5,
+              "TypeSpec": 34,
+              "FieldRVA": 88,
+              "Assembly": 1,
+              "AssemblyRef": 6,
+              "NestedClass": 35,
+              "GenericParam": 31,
+              "MethodSpec": 10,
+              "GenericParamConstraint": 7
+            }
+          },
+          "identity_scope": {
+            "token_identity": "build-local",
+            "requires_artifact_sha256": "460451765575c42abd2936bb1f2d7f5c47bc597c48b363b6acf95f73e69a7d31",
+            "requires_mvid": "0a280682-2c3d-4d17-8b09-61abb879b2f5"
+          },
+          "cli_native": {
+            "il_only": true,
+            "requires_32bit": false,
+            "strong_name_signed": false,
+            "native_entry_point": false,
+            "ready_to_run_signature": false,
+            "managed_native_header_rva": 0,
+            "managed_native_header_size": 0
+          },
+          "module_refs": [],
+          "pinvoke_imports": [],
+          "native_implementations": [
+            {
+              "token": "0x0600005c",
+              "row_offset": 86934,
+              "name": ".ctor",
+              "rva": 0,
+              "flags": 6278,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x0600005d",
+              "row_offset": 86948,
+              "name": "Invoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x0600005e",
+              "row_offset": 86962,
+              "name": "BeginInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x0600005f",
+              "row_offset": 86976,
+              "name": "EndInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060001c8",
+              "row_offset": 92030,
+              "name": ".ctor",
+              "rva": 0,
+              "flags": 6278,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060001c9",
+              "row_offset": 92044,
+              "name": "Invoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060001ca",
+              "row_offset": 92058,
+              "name": "BeginInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060001cb",
+              "row_offset": 92072,
+              "name": "EndInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060001cc",
+              "row_offset": 92086,
+              "name": ".ctor",
+              "rva": 0,
+              "flags": 6278,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060001cd",
+              "row_offset": 92100,
+              "name": "Invoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060001ce",
+              "row_offset": 92114,
+              "name": "BeginInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060001cf",
+              "row_offset": 92128,
+              "name": "EndInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000291",
+              "row_offset": 94844,
+              "name": ".ctor",
+              "rva": 0,
+              "flags": 6278,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000292",
+              "row_offset": 94858,
+              "name": "Invoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000293",
+              "row_offset": 94872,
+              "name": "BeginInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000294",
+              "row_offset": 94886,
+              "name": "EndInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            }
+          ],
+          "summary": {
+            "module_ref_count": 0,
+            "pinvoke_import_count": 0,
+            "native_implementation_count": 16,
+            "ready_to_run": false,
+            "mixed_mode_or_native_header": false
+          },
+          "coverage": {
+            "state": "complete",
+            "issues": []
+          },
+          "limitations": [
+            "P/Invoke rows prove managed import declarations only; this inspection does not verify that a native library, export, thunk, or provider-qualified function exists.",
+            "Managed metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+            "ReadyToRun, NativeAOT, C++/CLI, and IL2CPP native semantics require separately selected native-provider evidence; this tool does not translate managed tokens into native addresses."
+          ]
+        },
+        "confidence": "observed",
+        "authority": "shipped-artifact",
+        "environment": null,
+        "limitations": [
+          "P/Invoke rows prove managed import declarations only; this inspection does not verify that a native library, export, thunk, or provider-qualified function exists.",
+          "Managed metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+          "ReadyToRun, NativeAOT, C++/CLI, and IL2CPP native semantics require separately selected native-provider evidence; this tool does not translate managed tokens into native addresses."
+        ],
+        "relationship_coverage": null,
+        "locations": [
+          {
+            "kind": "file-offset",
+            "offset": 79608
+          }
+        ],
+        "evidence_links": []
+      }
+    },
+    {
+      "File": "ABHSharedClient.dll",
+      "Evidence": {
+        "evidence_id": "ev_650c6096299d2e6bbc5b46bf4482e5715e5e7442b2f3f2bfd654ab0f6deed73f",
+        "subject": {
+          "name": "ABHSharedClient.dll",
+          "digest": {
+            "sha256": "c5f5cc31f4bc789f05b5baaffbd7a8bebf077804b5d02c9461556247c07374c7"
+          },
+          "local_path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\ABHSharedClient.dll",
+          "format": "pe",
+          "architecture": "x86"
+        },
+        "provider": {
+          "id": "rea-dotnet-static",
+          "name": "REA managed static analysis provider",
+          "version": "1"
+        },
+        "analysis_profile": null,
+        "predicate_type": "rea.analysis",
+        "operation": "inspect_managed_native_boundaries",
+        "parameters": {
+          "path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\ABHSharedClient.dll"
+        },
+        "raw_result": null,
+        "normalized_result": {
+          "artifact": {
+            "path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\ABHSharedClient.dll",
+            "sha256": "c5f5cc31f4bc789f05b5baaffbd7a8bebf077804b5d02c9461556247c07374c7",
+            "byte_length": 253952,
+            "format": "pe"
+          },
+          "module": {
+            "name": "ABHSharedClient.dll",
+            "generation": 0,
+            "mvid": "d273dfdb-618f-4a7d-8c67-43fd8102d3bb",
+            "enc_id": null,
+            "enc_base_id": null,
+            "token": "0x00000001",
+            "row_offset": 23384
+          },
+          "metadata": {
+            "status": "complete",
+            "version": "v2.0.50727",
+            "table_row_counts": {
+              "Module": 1,
+              "TypeRef": 41,
+              "TypeDef": 187,
+              "Field": 1744,
+              "MethodDef": 2636,
+              "Param": 1252,
+              "InterfaceImpl": 110,
+              "MemberRef": 47,
+              "Constant": 457,
+              "CustomAttribute": 5134,
+              "StandAloneSig": 6,
+              "PropertyMap": 127,
+              "Property": 1242,
+              "MethodSemantics": 2481,
+              "TypeSpec": 6,
+              "Assembly": 1,
+              "AssemblyRef": 4,
+              "NestedClass": 1
+            }
+          },
+          "identity_scope": {
+            "token_identity": "build-local",
+            "requires_artifact_sha256": "c5f5cc31f4bc789f05b5baaffbd7a8bebf077804b5d02c9461556247c07374c7",
+            "requires_mvid": "d273dfdb-618f-4a7d-8c67-43fd8102d3bb"
+          },
+          "cli_native": {
+            "il_only": true,
+            "requires_32bit": false,
+            "strong_name_signed": false,
+            "native_entry_point": false,
+            "ready_to_run_signature": false,
+            "managed_native_header_rva": 0,
+            "managed_native_header_size": 0
+          },
+          "module_refs": [],
+          "pinvoke_imports": [],
+          "native_implementations": [],
+          "summary": {
+            "module_ref_count": 0,
+            "pinvoke_import_count": 0,
+            "native_implementation_count": 0,
+            "ready_to_run": false,
+            "mixed_mode_or_native_header": false
+          },
+          "coverage": {
+            "state": "complete",
+            "issues": []
+          },
+          "limitations": [
+            "P/Invoke rows prove managed import declarations only; this inspection does not verify that a native library, export, thunk, or provider-qualified function exists.",
+            "Managed metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+            "ReadyToRun, NativeAOT, C++/CLI, and IL2CPP native semantics require separately selected native-provider evidence; this tool does not translate managed tokens into native addresses."
+          ]
+        },
+        "confidence": "observed",
+        "authority": "shipped-artifact",
+        "environment": null,
+        "limitations": [
+          "P/Invoke rows prove managed import declarations only; this inspection does not verify that a native library, export, thunk, or provider-qualified function exists.",
+          "Managed metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+          "ReadyToRun, NativeAOT, C++/CLI, and IL2CPP native semantics require separately selected native-provider evidence; this tool does not translate managed tokens into native addresses."
+        ],
+        "relationship_coverage": null,
+        "locations": [
+          {
+            "kind": "file-offset",
+            "offset": 23384
+          }
+        ],
+        "evidence_links": []
+      }
+    },
+    {
+      "File": "ABH.Shared.Models.Serialization.dll",
+      "Evidence": {
+        "evidence_id": "ev_38c064f8d6e63f04418b3cdc89f20e2b53d22149c2dbc1e281d96c09256b8738",
+        "subject": {
+          "name": "ABH.Shared.Models.Serialization.dll",
+          "digest": {
+            "sha256": "f75c6c64929a95a7286d29fc8c128e4c15b414bb2bc7d9f283d44a1bf0a1823f"
+          },
+          "local_path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\ABH.Shared.Models.Serialization.dll",
+          "format": "pe",
+          "architecture": "x86"
+        },
+        "provider": {
+          "id": "rea-dotnet-static",
+          "name": "REA managed static analysis provider",
+          "version": "1"
+        },
+        "analysis_profile": null,
+        "predicate_type": "rea.analysis",
+        "operation": "inspect_managed_native_boundaries",
+        "parameters": {
+          "path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\ABH.Shared.Models.Serialization.dll"
+        },
+        "raw_result": null,
+        "normalized_result": {
+          "artifact": {
+            "path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\ABH.Shared.Models.Serialization.dll",
+            "sha256": "f75c6c64929a95a7286d29fc8c128e4c15b414bb2bc7d9f283d44a1bf0a1823f",
+            "byte_length": 318976,
+            "format": "pe"
+          },
+          "module": {
+            "name": "ABH.Shared.Models.Serialization.dll",
+            "generation": 0,
+            "mvid": "df0c5ca0-4d70-41c5-acdd-061928cded5e",
+            "enc_id": null,
+            "enc_base_id": null,
+            "token": "0x00000001",
+            "row_offset": 228780
+          },
+          "metadata": {
+            "status": "complete",
+            "version": "v2.0.50727",
+            "table_row_counts": {
+              "Module": 1,
+              "TypeRef": 204,
+              "TypeDef": 2,
+              "Field": 1,
+              "MethodDef": 440,
+              "Param": 877,
+              "MemberRef": 2937,
+              "StandAloneSig": 238,
+              "MethodImpl": 3,
+              "TypeSpec": 115,
+              "Assembly": 1,
+              "AssemblyRef": 4
+            }
+          },
+          "identity_scope": {
+            "token_identity": "build-local",
+            "requires_artifact_sha256": "f75c6c64929a95a7286d29fc8c128e4c15b414bb2bc7d9f283d44a1bf0a1823f",
+            "requires_mvid": "df0c5ca0-4d70-41c5-acdd-061928cded5e"
+          },
+          "cli_native": {
+            "il_only": true,
+            "requires_32bit": false,
+            "strong_name_signed": false,
+            "native_entry_point": false,
+            "ready_to_run_signature": false,
+            "managed_native_header_rva": 0,
+            "managed_native_header_size": 0
+          },
+          "module_refs": [],
+          "pinvoke_imports": [],
+          "native_implementations": [],
+          "summary": {
+            "module_ref_count": 0,
+            "pinvoke_import_count": 0,
+            "native_implementation_count": 0,
+            "ready_to_run": false,
+            "mixed_mode_or_native_header": false
+          },
+          "coverage": {
+            "state": "complete",
+            "issues": []
+          },
+          "limitations": [
+            "P/Invoke rows prove managed import declarations only; this inspection does not verify that a native library, export, thunk, or provider-qualified function exists.",
+            "Managed metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+            "ReadyToRun, NativeAOT, C++/CLI, and IL2CPP native semantics require separately selected native-provider evidence; this tool does not translate managed tokens into native addresses."
+          ]
+        },
+        "confidence": "observed",
+        "authority": "shipped-artifact",
+        "environment": null,
+        "limitations": [
+          "P/Invoke rows prove managed import declarations only; this inspection does not verify that a native library, export, thunk, or provider-qualified function exists.",
+          "Managed metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+          "ReadyToRun, NativeAOT, C++/CLI, and IL2CPP native semantics require separately selected native-provider evidence; this tool does not translate managed tokens into native addresses."
+        ],
+        "relationship_coverage": null,
+        "locations": [
+          {
+            "kind": "file-offset",
+            "offset": 228780
+          }
+        ],
+        "evidence_links": []
+      }
+    },
+    {
+      "File": "protobuf-net.dll",
+      "Evidence": {
+        "evidence_id": "ev_a0a5a9ef359c647180904b296250bb3e35eeef7598e42e9b219c6fc1f43017e0",
+        "subject": {
+          "name": "protobuf-net.dll",
+          "digest": {
+            "sha256": "9d4ed08c8e733bed198262e44889eaa924c7834845411f97beae624d174f8560"
+          },
+          "local_path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\protobuf-net.dll",
+          "format": "pe",
+          "architecture": "x86"
+        },
+        "provider": {
+          "id": "rea-dotnet-static",
+          "name": "REA managed static analysis provider",
+          "version": "1"
+        },
+        "analysis_profile": null,
+        "predicate_type": "rea.analysis",
+        "operation": "inspect_managed_native_boundaries",
+        "parameters": {
+          "path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\protobuf-net.dll"
+        },
+        "raw_result": null,
+        "normalized_result": {
+          "artifact": {
+            "path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\protobuf-net.dll",
+            "sha256": "9d4ed08c8e733bed198262e44889eaa924c7834845411f97beae624d174f8560",
+            "byte_length": 150528,
+            "format": "pe"
+          },
+          "module": {
+            "name": "protobuf-net.dll",
+            "generation": 0,
+            "mvid": "53830d74-8196-486c-863c-e4b63f1a6c5b",
+            "enc_id": null,
+            "enc_base_id": null,
+            "token": "0x00000001",
+            "row_offset": 70252
+          },
+          "metadata": {
+            "status": "complete",
+            "version": "v2.0.50727",
+            "table_row_counts": {
+              "Module": 1,
+              "TypeRef": 185,
+              "TypeDef": 99,
+              "Field": 393,
+              "MethodDef": 939,
+              "Param": 1293,
+              "InterfaceImpl": 46,
+              "MemberRef": 396,
+              "Constant": 137,
+              "CustomAttribute": 31,
+              "DeclSecurity": 1,
+              "StandAloneSig": 192,
+              "PropertyMap": 60,
+              "Property": 205,
+              "MethodSemantics": 227,
+              "MethodImpl": 136,
+              "TypeSpec": 6,
+              "Assembly": 1,
+              "AssemblyRef": 3,
+              "NestedClass": 16,
+              "MethodSpec": 1
+            }
+          },
+          "identity_scope": {
+            "token_identity": "build-local",
+            "requires_artifact_sha256": "9d4ed08c8e733bed198262e44889eaa924c7834845411f97beae624d174f8560",
+            "requires_mvid": "53830d74-8196-486c-863c-e4b63f1a6c5b"
+          },
+          "cli_native": {
+            "il_only": true,
+            "requires_32bit": false,
+            "strong_name_signed": true,
+            "native_entry_point": false,
+            "ready_to_run_signature": false,
+            "managed_native_header_rva": 0,
+            "managed_native_header_size": 0
+          },
+          "module_refs": [],
+          "pinvoke_imports": [],
+          "native_implementations": [
+            {
+              "token": "0x06000068",
+              "row_offset": 76558,
+              "name": ".ctor",
+              "rva": 0,
+              "flags": 6278,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000069",
+              "row_offset": 76572,
+              "name": "Invoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x0600006a",
+              "row_offset": 76586,
+              "name": "BeginInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x0600006b",
+              "row_offset": 76600,
+              "name": "EndInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x0600006c",
+              "row_offset": 76614,
+              "name": ".ctor",
+              "rva": 0,
+              "flags": 6278,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x0600006d",
+              "row_offset": 76628,
+              "name": "Invoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x0600006e",
+              "row_offset": 76642,
+              "name": "BeginInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x0600006f",
+              "row_offset": 76656,
+              "name": "EndInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060000a3",
+              "row_offset": 77384,
+              "name": ".ctor",
+              "rva": 0,
+              "flags": 6278,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060000a4",
+              "row_offset": 77398,
+              "name": "Invoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060000a5",
+              "row_offset": 77412,
+              "name": "BeginInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060000a6",
+              "row_offset": 77426,
+              "name": "EndInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060000c2",
+              "row_offset": 77818,
+              "name": ".ctor",
+              "rva": 0,
+              "flags": 6278,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060000c3",
+              "row_offset": 77832,
+              "name": "Invoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060000c4",
+              "row_offset": 77846,
+              "name": "BeginInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060000c5",
+              "row_offset": 77860,
+              "name": "EndInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000131",
+              "row_offset": 79372,
+              "name": ".ctor",
+              "rva": 0,
+              "flags": 6278,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000132",
+              "row_offset": 79386,
+              "name": "Invoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000133",
+              "row_offset": 79400,
+              "name": "BeginInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000134",
+              "row_offset": 79414,
+              "name": "EndInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            }
+          ],
+          "summary": {
+            "module_ref_count": 0,
+            "pinvoke_import_count": 0,
+            "native_implementation_count": 20,
+            "ready_to_run": false,
+            "mixed_mode_or_native_header": false
+          },
+          "coverage": {
+            "state": "complete",
+            "issues": []
+          },
+          "limitations": [
+            "P/Invoke rows prove managed import declarations only; this inspection does not verify that a native library, export, thunk, or provider-qualified function exists.",
+            "Managed metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+            "ReadyToRun, NativeAOT, C++/CLI, and IL2CPP native semantics require separately selected native-provider evidence; this tool does not translate managed tokens into native addresses."
+          ]
+        },
+        "confidence": "observed",
+        "authority": "shipped-artifact",
+        "environment": null,
+        "limitations": [
+          "P/Invoke rows prove managed import declarations only; this inspection does not verify that a native library, export, thunk, or provider-qualified function exists.",
+          "Managed metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+          "ReadyToRun, NativeAOT, C++/CLI, and IL2CPP native semantics require separately selected native-provider evidence; this tool does not translate managed tokens into native addresses."
+        ],
+        "relationship_coverage": null,
+        "locations": [
+          {
+            "kind": "file-offset",
+            "offset": 70252
+          }
+        ],
+        "evidence_links": []
+      }
+    },
+    {
+      "File": "SmoothMoves_Runtime.dll",
+      "Evidence": {
+        "evidence_id": "ev_acec66205ac8447de23a5d8551738f9f4ecdec01d82821ac798beb6dbcc80881",
+        "subject": {
+          "name": "SmoothMoves_Runtime.dll",
+          "digest": {
+            "sha256": "1125b0608d763be2335f2a1364f38feccbe93b76125c670af68967340058353d"
+          },
+          "local_path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\SmoothMoves_Runtime.dll",
+          "format": "pe",
+          "architecture": "x86"
+        },
+        "provider": {
+          "id": "rea-dotnet-static",
+          "name": "REA managed static analysis provider",
+          "version": "1"
+        },
+        "analysis_profile": null,
+        "predicate_type": "rea.analysis",
+        "operation": "inspect_managed_native_boundaries",
+        "parameters": {
+          "path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\SmoothMoves_Runtime.dll"
+        },
+        "raw_result": null,
+        "normalized_result": {
+          "artifact": {
+            "path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\SmoothMoves_Runtime.dll",
+            "sha256": "1125b0608d763be2335f2a1364f38feccbe93b76125c670af68967340058353d",
+            "byte_length": 79872,
+            "format": "pe"
+          },
+          "module": {
+            "name": "SmoothMoves_Runtime.dll",
+            "generation": 0,
+            "mvid": "a57f74d3-07a9-486b-a608-4a5786144f93",
+            "enc_id": null,
+            "enc_base_id": null,
+            "token": "0x00000001",
+            "row_offset": 42212
+          },
+          "metadata": {
+            "status": "complete",
+            "version": "v2.0.50727",
+            "table_row_counts": {
+              "Module": 1,
+              "TypeRef": 74,
+              "TypeDef": 58,
+              "Field": 421,
+              "MethodDef": 439,
+              "Param": 659,
+              "InterfaceImpl": 5,
+              "MemberRef": 320,
+              "Constant": 34,
+              "CustomAttribute": 78,
+              "StandAloneSig": 73,
+              "PropertyMap": 8,
+              "Property": 28,
+              "MethodSemantics": 35,
+              "MethodImpl": 5,
+              "TypeSpec": 39,
+              "Assembly": 1,
+              "AssemblyRef": 2,
+              "NestedClass": 11,
+              "MethodSpec": 12
+            }
+          },
+          "identity_scope": {
+            "token_identity": "build-local",
+            "requires_artifact_sha256": "1125b0608d763be2335f2a1364f38feccbe93b76125c670af68967340058353d",
+            "requires_mvid": "a57f74d3-07a9-486b-a608-4a5786144f93"
+          },
+          "cli_native": {
+            "il_only": true,
+            "requires_32bit": false,
+            "strong_name_signed": false,
+            "native_entry_point": false,
+            "ready_to_run_signature": false,
+            "managed_native_header_rva": 0,
+            "managed_native_header_size": 0
+          },
+          "module_refs": [],
+          "pinvoke_imports": [],
+          "native_implementations": [
+            {
+              "token": "0x0600015a",
+              "row_offset": 50834,
+              "name": ".ctor",
+              "rva": 0,
+              "flags": 6278,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x0600015b",
+              "row_offset": 50848,
+              "name": "Invoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x0600015c",
+              "row_offset": 50862,
+              "name": "BeginInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x0600015d",
+              "row_offset": 50876,
+              "name": "EndInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x0600015f",
+              "row_offset": 50904,
+              "name": ".ctor",
+              "rva": 0,
+              "flags": 6278,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000160",
+              "row_offset": 50918,
+              "name": "Invoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000161",
+              "row_offset": 50932,
+              "name": "BeginInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000162",
+              "row_offset": 50946,
+              "name": "EndInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060001b3",
+              "row_offset": 52080,
+              "name": ".ctor",
+              "rva": 0,
+              "flags": 6278,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060001b4",
+              "row_offset": 52094,
+              "name": "Invoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060001b5",
+              "row_offset": 52108,
+              "name": "BeginInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060001b6",
+              "row_offset": 52122,
+              "name": "EndInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            }
+          ],
+          "summary": {
+            "module_ref_count": 0,
+            "pinvoke_import_count": 0,
+            "native_implementation_count": 12,
+            "ready_to_run": false,
+            "mixed_mode_or_native_header": false
+          },
+          "coverage": {
+            "state": "complete",
+            "issues": []
+          },
+          "limitations": [
+            "P/Invoke rows prove managed import declarations only; this inspection does not verify that a native library, export, thunk, or provider-qualified function exists.",
+            "Managed metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+            "ReadyToRun, NativeAOT, C++/CLI, and IL2CPP native semantics require separately selected native-provider evidence; this tool does not translate managed tokens into native addresses."
+          ]
+        },
+        "confidence": "observed",
+        "authority": "shipped-artifact",
+        "environment": null,
+        "limitations": [
+          "P/Invoke rows prove managed import declarations only; this inspection does not verify that a native library, export, thunk, or provider-qualified function exists.",
+          "Managed metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+          "ReadyToRun, NativeAOT, C++/CLI, and IL2CPP native semantics require separately selected native-provider evidence; this tool does not translate managed tokens into native addresses."
+        ],
+        "relationship_coverage": null,
+        "locations": [
+          {
+            "kind": "file-offset",
+            "offset": 42212
+          }
+        ],
+        "evidence_links": []
+      }
+    },
+    {
+      "File": "P31RestKit.dll",
+      "Evidence": {
+        "evidence_id": "ev_2ce7c9c5cd2486efc42bfb8fc79859c87255ba271bf010d5c30ed6f9165b37f5",
+        "subject": {
+          "name": "P31RestKit.dll",
+          "digest": {
+            "sha256": "cad28cf22e353d4299f09e1ec0e0a1276ecb7dd3ce28bf282955ff56fdea9031"
+          },
+          "local_path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\P31RestKit.dll",
+          "format": "pe",
+          "architecture": "x86"
+        },
+        "provider": {
+          "id": "rea-dotnet-static",
+          "name": "REA managed static analysis provider",
+          "version": "1"
+        },
+        "analysis_profile": null,
+        "predicate_type": "rea.analysis",
+        "operation": "inspect_managed_native_boundaries",
+        "parameters": {
+          "path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\P31RestKit.dll"
+        },
+        "raw_result": null,
+        "normalized_result": {
+          "artifact": {
+            "path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\P31RestKit.dll",
+            "sha256": "cad28cf22e353d4299f09e1ec0e0a1276ecb7dd3ce28bf282955ff56fdea9031",
+            "byte_length": 39936,
+            "format": "pe"
+          },
+          "module": {
+            "name": "P31RestKit.dll",
+            "generation": 0,
+            "mvid": "d7351726-398e-4521-8297-f4165d610d56",
+            "enc_id": null,
+            "enc_base_id": null,
+            "token": "0x00000001",
+            "row_offset": 16628
+          },
+          "metadata": {
+            "status": "complete",
+            "version": "v2.0.50727",
+            "table_row_counts": {
+              "Module": 1,
+              "TypeRef": 148,
+              "TypeDef": 35,
+              "Field": 86,
+              "MethodDef": 167,
+              "Param": 194,
+              "InterfaceImpl": 1,
+              "MemberRef": 268,
+              "Constant": 37,
+              "CustomAttribute": 23,
+              "StandAloneSig": 51,
+              "EventMap": 1,
+              "Event": 1,
+              "PropertyMap": 3,
+              "Property": 8,
+              "MethodSemantics": 10,
+              "TypeSpec": 28,
+              "Assembly": 1,
+              "AssemblyRef": 4,
+              "NestedClass": 14,
+              "GenericParam": 7,
+              "MethodSpec": 7
+            }
+          },
+          "identity_scope": {
+            "token_identity": "build-local",
+            "requires_artifact_sha256": "cad28cf22e353d4299f09e1ec0e0a1276ecb7dd3ce28bf282955ff56fdea9031",
+            "requires_mvid": "d7351726-398e-4521-8297-f4165d610d56"
+          },
+          "cli_native": {
+            "il_only": true,
+            "requires_32bit": false,
+            "strong_name_signed": false,
+            "native_entry_point": false,
+            "ready_to_run_signature": false,
+            "managed_native_header_rva": 0,
+            "managed_native_header_size": 0
+          },
+          "module_refs": [],
+          "pinvoke_imports": [],
+          "native_implementations": [
+            {
+              "token": "0x06000072",
+              "row_offset": 20114,
+              "name": ".ctor",
+              "rva": 0,
+              "flags": 6278,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000073",
+              "row_offset": 20128,
+              "name": "Invoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000074",
+              "row_offset": 20142,
+              "name": "BeginInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000075",
+              "row_offset": 20156,
+              "name": "EndInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000078",
+              "row_offset": 20198,
+              "name": ".ctor",
+              "rva": 0,
+              "flags": 6278,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000079",
+              "row_offset": 20212,
+              "name": "Invoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x0600007a",
+              "row_offset": 20226,
+              "name": "BeginInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x0600007b",
+              "row_offset": 20240,
+              "name": "EndInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x0600007c",
+              "row_offset": 20254,
+              "name": ".ctor",
+              "rva": 0,
+              "flags": 6278,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x0600007d",
+              "row_offset": 20268,
+              "name": "Invoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x0600007e",
+              "row_offset": 20282,
+              "name": "BeginInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x0600007f",
+              "row_offset": 20296,
+              "name": "EndInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000088",
+              "row_offset": 20422,
+              "name": ".ctor",
+              "rva": 0,
+              "flags": 6278,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000089",
+              "row_offset": 20436,
+              "name": "Invoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x0600008a",
+              "row_offset": 20450,
+              "name": "BeginInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x0600008b",
+              "row_offset": 20464,
+              "name": "EndInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            }
+          ],
+          "summary": {
+            "module_ref_count": 0,
+            "pinvoke_import_count": 0,
+            "native_implementation_count": 16,
+            "ready_to_run": false,
+            "mixed_mode_or_native_header": false
+          },
+          "coverage": {
+            "state": "complete",
+            "issues": []
+          },
+          "limitations": [
+            "P/Invoke rows prove managed import declarations only; this inspection does not verify that a native library, export, thunk, or provider-qualified function exists.",
+            "Managed metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+            "ReadyToRun, NativeAOT, C++/CLI, and IL2CPP native semantics require separately selected native-provider evidence; this tool does not translate managed tokens into native addresses."
+          ]
+        },
+        "confidence": "observed",
+        "authority": "shipped-artifact",
+        "environment": null,
+        "limitations": [
+          "P/Invoke rows prove managed import declarations only; this inspection does not verify that a native library, export, thunk, or provider-qualified function exists.",
+          "Managed metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+          "ReadyToRun, NativeAOT, C++/CLI, and IL2CPP native semantics require separately selected native-provider evidence; this tool does not translate managed tokens into native addresses."
+        ],
+        "relationship_coverage": null,
+        "locations": [
+          {
+            "kind": "file-offset",
+            "offset": 16628
+          }
+        ],
+        "evidence_links": []
+      }
+    },
+    {
+      "File": "Facebook.Unity.dll",
+      "Evidence": {
+        "evidence_id": "ev_c99f7fe5d7658362e36e49bfe8719073bfb5630c8bab08cc63d50ea6ea8db169",
+        "subject": {
+          "name": "Facebook.Unity.dll",
+          "digest": {
+            "sha256": "f3e4a272756d44be85bf2c1906de2824b848bccd546481f12b978be4292a300f"
+          },
+          "local_path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\Facebook.Unity.dll",
+          "format": "pe",
+          "architecture": "x86"
+        },
+        "provider": {
+          "id": "rea-dotnet-static",
+          "name": "REA managed static analysis provider",
+          "version": "1"
+        },
+        "analysis_profile": null,
+        "predicate_type": "rea.analysis",
+        "operation": "inspect_managed_native_boundaries",
+        "parameters": {
+          "path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\Facebook.Unity.dll"
+        },
+        "raw_result": null,
+        "normalized_result": {
+          "artifact": {
+            "path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\Facebook.Unity.dll",
+            "sha256": "f3e4a272756d44be85bf2c1906de2824b848bccd546481f12b978be4292a300f",
+            "byte_length": 108032,
+            "format": "pe"
+          },
+          "module": {
+            "name": "Facebook.Unity.dll",
+            "generation": 0,
+            "mvid": "48bbf2c9-e771-4eb9-95d1-b1bc27d8fabd",
+            "enc_id": null,
+            "enc_base_id": null,
+            "token": "0x00000001",
+            "row_offset": 24200
+          },
+          "metadata": {
+            "status": "complete",
+            "version": "v2.0.50727",
+            "table_row_counts": {
+              "Module": 1,
+              "TypeRef": 107,
+              "TypeDef": 116,
+              "Field": 210,
+              "MethodDef": 690,
+              "Param": 914,
+              "InterfaceImpl": 109,
+              "MemberRef": 284,
+              "Constant": 182,
+              "CustomAttribute": 241,
+              "StandAloneSig": 104,
+              "PropertyMap": 56,
+              "Property": 135,
+              "MethodSemantics": 187,
+              "MethodImpl": 6,
+              "TypeSpec": 56,
+              "Assembly": 1,
+              "AssemblyRef": 5,
+              "NestedClass": 18,
+              "GenericParam": 16,
+              "MethodSpec": 61,
+              "GenericParamConstraint": 11
+            }
+          },
+          "identity_scope": {
+            "token_identity": "build-local",
+            "requires_artifact_sha256": "f3e4a272756d44be85bf2c1906de2824b848bccd546481f12b978be4292a300f",
+            "requires_mvid": "48bbf2c9-e771-4eb9-95d1-b1bc27d8fabd"
+          },
+          "cli_native": {
+            "il_only": true,
+            "requires_32bit": false,
+            "strong_name_signed": false,
+            "native_entry_point": false,
+            "ready_to_run_signature": false,
+            "managed_native_header_rva": 0,
+            "managed_native_header_size": 0
+          },
+          "module_refs": [],
+          "pinvoke_imports": [],
+          "native_implementations": [
+            {
+              "token": "0x06000059",
+              "row_offset": 28968,
+              "name": ".ctor",
+              "rva": 0,
+              "flags": 6278,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x0600005a",
+              "row_offset": 28982,
+              "name": "Invoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x0600005b",
+              "row_offset": 28996,
+              "name": "BeginInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x0600005c",
+              "row_offset": 29010,
+              "name": "EndInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x0600015e",
+              "row_offset": 32622,
+              "name": ".ctor",
+              "rva": 0,
+              "flags": 6278,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x0600015f",
+              "row_offset": 32636,
+              "name": "Invoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000160",
+              "row_offset": 32650,
+              "name": "BeginInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000161",
+              "row_offset": 32664,
+              "name": "EndInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060001b2",
+              "row_offset": 33798,
+              "name": ".ctor",
+              "rva": 0,
+              "flags": 6278,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060001b3",
+              "row_offset": 33812,
+              "name": "Invoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060001b4",
+              "row_offset": 33826,
+              "name": "BeginInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060001b5",
+              "row_offset": 33840,
+              "name": "EndInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060001c0",
+              "row_offset": 33994,
+              "name": ".ctor",
+              "rva": 0,
+              "flags": 6278,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060001c1",
+              "row_offset": 34008,
+              "name": "Invoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060001c2",
+              "row_offset": 34022,
+              "name": "BeginInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060001c3",
+              "row_offset": 34036,
+              "name": "EndInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060001f9",
+              "row_offset": 34792,
+              "name": ".ctor",
+              "rva": 0,
+              "flags": 6278,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060001fa",
+              "row_offset": 34806,
+              "name": "Invoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060001fb",
+              "row_offset": 34820,
+              "name": "BeginInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060001fc",
+              "row_offset": 34834,
+              "name": "EndInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060002af",
+              "row_offset": 37340,
+              "name": ".ctor",
+              "rva": 0,
+              "flags": 6278,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060002b0",
+              "row_offset": 37354,
+              "name": "Invoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060002b1",
+              "row_offset": 37368,
+              "name": "BeginInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060002b2",
+              "row_offset": 37382,
+              "name": "EndInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            }
+          ],
+          "summary": {
+            "module_ref_count": 0,
+            "pinvoke_import_count": 0,
+            "native_implementation_count": 24,
+            "ready_to_run": false,
+            "mixed_mode_or_native_header": false
+          },
+          "coverage": {
+            "state": "complete",
+            "issues": []
+          },
+          "limitations": [
+            "P/Invoke rows prove managed import declarations only; this inspection does not verify that a native library, export, thunk, or provider-qualified function exists.",
+            "Managed metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+            "ReadyToRun, NativeAOT, C++/CLI, and IL2CPP native semantics require separately selected native-provider evidence; this tool does not translate managed tokens into native addresses."
+          ]
+        },
+        "confidence": "observed",
+        "authority": "shipped-artifact",
+        "environment": null,
+        "limitations": [
+          "P/Invoke rows prove managed import declarations only; this inspection does not verify that a native library, export, thunk, or provider-qualified function exists.",
+          "Managed metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+          "ReadyToRun, NativeAOT, C++/CLI, and IL2CPP native semantics require separately selected native-provider evidence; this tool does not translate managed tokens into native addresses."
+        ],
+        "relationship_coverage": null,
+        "locations": [
+          {
+            "kind": "file-offset",
+            "offset": 24200
+          }
+        ],
+        "evidence_links": []
+      }
+    },
+    {
+      "File": "Facebook.Unity.Android.dll",
+      "Evidence": {
+        "evidence_id": "ev_c5288c6131915f73984702476a50b902e46f45eb644e52e183b220b2aa7bb015",
+        "subject": {
+          "name": "Facebook.Unity.Android.dll",
+          "digest": {
+            "sha256": "b8a22ddb496545efc2ab8ccd0ef7ff1997c1afc622063ec4fcd235c991d02231"
+          },
+          "local_path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\Facebook.Unity.Android.dll",
+          "format": "pe",
+          "architecture": "x86"
+        },
+        "provider": {
+          "id": "rea-dotnet-static",
+          "name": "REA managed static analysis provider",
+          "version": "1"
+        },
+        "analysis_profile": null,
+        "predicate_type": "rea.analysis",
+        "operation": "inspect_managed_native_boundaries",
+        "parameters": {
+          "path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\Facebook.Unity.Android.dll"
+        },
+        "raw_result": null,
+        "normalized_result": {
+          "artifact": {
+            "path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\Facebook.Unity.Android.dll",
+            "sha256": "b8a22ddb496545efc2ab8ccd0ef7ff1997c1afc622063ec4fcd235c991d02231",
+            "byte_length": 3584,
+            "format": "pe"
+          },
+          "module": {
+            "name": "Facebook.Unity.Android.dll",
+            "generation": 0,
+            "mvid": "573c0b4f-e286-4410-a108-5a867093e4bc",
+            "enc_id": null,
+            "enc_base_id": null,
+            "token": "0x00000001",
+            "row_offset": 840
+          },
+          "metadata": {
+            "status": "complete",
+            "version": "v2.0.50727",
+            "table_row_counts": {
+              "Module": 1,
+              "TypeRef": 11,
+              "TypeDef": 2,
+              "Field": 2,
+              "MethodDef": 3,
+              "Param": 3,
+              "InterfaceImpl": 1,
+              "MemberRef": 7,
+              "Constant": 1,
+              "CustomAttribute": 3,
+              "Assembly": 1,
+              "AssemblyRef": 3,
+              "GenericParam": 1,
+              "MethodSpec": 1
+            }
+          },
+          "identity_scope": {
+            "token_identity": "build-local",
+            "requires_artifact_sha256": "b8a22ddb496545efc2ab8ccd0ef7ff1997c1afc622063ec4fcd235c991d02231",
+            "requires_mvid": "573c0b4f-e286-4410-a108-5a867093e4bc"
+          },
+          "cli_native": {
+            "il_only": true,
+            "requires_32bit": false,
+            "strong_name_signed": false,
+            "native_entry_point": false,
+            "ready_to_run_signature": false,
+            "managed_native_header_rva": 0,
+            "managed_native_header_size": 0
+          },
+          "module_refs": [],
+          "pinvoke_imports": [],
+          "native_implementations": [],
+          "summary": {
+            "module_ref_count": 0,
+            "pinvoke_import_count": 0,
+            "native_implementation_count": 0,
+            "ready_to_run": false,
+            "mixed_mode_or_native_header": false
+          },
+          "coverage": {
+            "state": "complete",
+            "issues": []
+          },
+          "limitations": [
+            "P/Invoke rows prove managed import declarations only; this inspection does not verify that a native library, export, thunk, or provider-qualified function exists.",
+            "Managed metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+            "ReadyToRun, NativeAOT, C++/CLI, and IL2CPP native semantics require separately selected native-provider evidence; this tool does not translate managed tokens into native addresses."
+          ]
+        },
+        "confidence": "observed",
+        "authority": "shipped-artifact",
+        "environment": null,
+        "limitations": [
+          "P/Invoke rows prove managed import declarations only; this inspection does not verify that a native library, export, thunk, or provider-qualified function exists.",
+          "Managed metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+          "ReadyToRun, NativeAOT, C++/CLI, and IL2CPP native semantics require separately selected native-provider evidence; this tool does not translate managed tokens into native addresses."
+        ],
+        "relationship_coverage": null,
+        "locations": [
+          {
+            "kind": "file-offset",
+            "offset": 840
+          }
+        ],
+        "evidence_links": []
+      }
+    },
+    {
+      "File": "Facebook.Unity.IOS.dll",
+      "Evidence": {
+        "evidence_id": "ev_7d20c4da210c9fc06b4f869800f8d8b1b679064deae14a16b2fae1da2228420a",
+        "subject": {
+          "name": "Facebook.Unity.IOS.dll",
+          "digest": {
+            "sha256": "c91d68e7b9efc12e9b72963f1c03e90eb91ea57127517131e5e50ffd504c2b7d"
+          },
+          "local_path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\Facebook.Unity.IOS.dll",
+          "format": "pe",
+          "architecture": "x86"
+        },
+        "provider": {
+          "id": "rea-dotnet-static",
+          "name": "REA managed static analysis provider",
+          "version": "1"
+        },
+        "analysis_profile": null,
+        "predicate_type": "rea.analysis",
+        "operation": "inspect_managed_native_boundaries",
+        "parameters": {
+          "path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\Facebook.Unity.IOS.dll"
+        },
+        "raw_result": null,
+        "normalized_result": {
+          "artifact": {
+            "path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\Facebook.Unity.IOS.dll",
+            "sha256": "c91d68e7b9efc12e9b72963f1c03e90eb91ea57127517131e5e50ffd504c2b7d",
+            "byte_length": 3072,
+            "format": "pe"
+          },
+          "module": {
+            "name": "Facebook.Unity.IOS.dll",
+            "generation": 0,
+            "mvid": "f80cef74-8b31-46aa-b3de-090c271329aa",
+            "enc_id": null,
+            "enc_base_id": null,
+            "token": "0x00000001",
+            "row_offset": 752
+          },
+          "metadata": {
+            "status": "complete",
+            "version": "v2.0.50727",
+            "table_row_counts": {
+              "Module": 1,
+              "TypeRef": 4,
+              "TypeDef": 2,
+              "MethodDef": 1,
+              "MemberRef": 2,
+              "CustomAttribute": 1,
+              "Assembly": 1,
+              "AssemblyRef": 1
+            }
+          },
+          "identity_scope": {
+            "token_identity": "build-local",
+            "requires_artifact_sha256": "c91d68e7b9efc12e9b72963f1c03e90eb91ea57127517131e5e50ffd504c2b7d",
+            "requires_mvid": "f80cef74-8b31-46aa-b3de-090c271329aa"
+          },
+          "cli_native": {
+            "il_only": true,
+            "requires_32bit": false,
+            "strong_name_signed": false,
+            "native_entry_point": false,
+            "ready_to_run_signature": false,
+            "managed_native_header_rva": 0,
+            "managed_native_header_size": 0
+          },
+          "module_refs": [],
+          "pinvoke_imports": [],
+          "native_implementations": [],
+          "summary": {
+            "module_ref_count": 0,
+            "pinvoke_import_count": 0,
+            "native_implementation_count": 0,
+            "ready_to_run": false,
+            "mixed_mode_or_native_header": false
+          },
+          "coverage": {
+            "state": "complete",
+            "issues": []
+          },
+          "limitations": [
+            "P/Invoke rows prove managed import declarations only; this inspection does not verify that a native library, export, thunk, or provider-qualified function exists.",
+            "Managed metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+            "ReadyToRun, NativeAOT, C++/CLI, and IL2CPP native semantics require separately selected native-provider evidence; this tool does not translate managed tokens into native addresses."
+          ]
+        },
+        "confidence": "observed",
+        "authority": "shipped-artifact",
+        "environment": null,
+        "limitations": [
+          "P/Invoke rows prove managed import declarations only; this inspection does not verify that a native library, export, thunk, or provider-qualified function exists.",
+          "Managed metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+          "ReadyToRun, NativeAOT, C++/CLI, and IL2CPP native semantics require separately selected native-provider evidence; this tool does not translate managed tokens into native addresses."
+        ],
+        "relationship_coverage": null,
+        "locations": [
+          {
+            "kind": "file-offset",
+            "offset": 752
+          }
+        ],
+        "evidence_links": []
+      }
+    },
+    {
+      "File": "Facebook.Unity.Settings.dll",
+      "Evidence": {
+        "evidence_id": "ev_a48d037e37764eb40261a407dd1a7a0a83e318261159ce290f8cd4ce1f213671",
+        "subject": {
+          "name": "Facebook.Unity.Settings.dll",
+          "digest": {
+            "sha256": "9612900d4faa4766bc2d6d9cfe54f3a21c92deaf65c8fdc5b7753d81725e1fe9"
+          },
+          "local_path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\Facebook.Unity.Settings.dll",
+          "format": "pe",
+          "architecture": "x86"
+        },
+        "provider": {
+          "id": "rea-dotnet-static",
+          "name": "REA managed static analysis provider",
+          "version": "1"
+        },
+        "analysis_profile": null,
+        "predicate_type": "rea.analysis",
+        "operation": "inspect_managed_native_boundaries",
+        "parameters": {
+          "path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\Facebook.Unity.Settings.dll"
+        },
+        "raw_result": null,
+        "normalized_result": {
+          "artifact": {
+            "path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\Facebook.Unity.Settings.dll",
+            "sha256": "9612900d4faa4766bc2d6d9cfe54f3a21c92deaf65c8fdc5b7753d81725e1fe9",
+            "byte_length": 7680,
+            "format": "pe"
+          },
+          "module": {
+            "name": "Facebook.Unity.Settings.dll",
+            "generation": 0,
+            "mvid": "9688257e-b4a1-4621-8d14-ac934bf9e453",
+            "enc_id": null,
+            "enc_base_id": null,
+            "token": "0x00000001",
+            "row_offset": 1864
+          },
+          "metadata": {
+            "status": "complete",
+            "version": "v2.0.50727",
+            "table_row_counts": {
+              "Module": 1,
+              "TypeRef": 19,
+              "TypeDef": 4,
+              "Field": 19,
+              "MethodDef": 41,
+              "Param": 21,
+              "MemberRef": 23,
+              "Constant": 4,
+              "CustomAttribute": 17,
+              "StandAloneSig": 1,
+              "PropertyMap": 1,
+              "Property": 18,
+              "MethodSemantics": 30,
+              "TypeSpec": 4,
+              "Assembly": 1,
+              "AssemblyRef": 2,
+              "NestedClass": 2,
+              "MethodSpec": 1
+            }
+          },
+          "identity_scope": {
+            "token_identity": "build-local",
+            "requires_artifact_sha256": "9612900d4faa4766bc2d6d9cfe54f3a21c92deaf65c8fdc5b7753d81725e1fe9",
+            "requires_mvid": "9688257e-b4a1-4621-8d14-ac934bf9e453"
+          },
+          "cli_native": {
+            "il_only": true,
+            "requires_32bit": false,
+            "strong_name_signed": false,
+            "native_entry_point": false,
+            "ready_to_run_signature": false,
+            "managed_native_header_rva": 0,
+            "managed_native_header_size": 0
+          },
+          "module_refs": [],
+          "pinvoke_imports": [],
+          "native_implementations": [
+            {
+              "token": "0x06000025",
+              "row_offset": 2662,
+              "name": ".ctor",
+              "rva": 0,
+              "flags": 6278,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000026",
+              "row_offset": 2676,
+              "name": "Invoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000027",
+              "row_offset": 2690,
+              "name": "BeginInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000028",
+              "row_offset": 2704,
+              "name": "EndInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            }
+          ],
+          "summary": {
+            "module_ref_count": 0,
+            "pinvoke_import_count": 0,
+            "native_implementation_count": 4,
+            "ready_to_run": false,
+            "mixed_mode_or_native_header": false
+          },
+          "coverage": {
+            "state": "complete",
+            "issues": []
+          },
+          "limitations": [
+            "P/Invoke rows prove managed import declarations only; this inspection does not verify that a native library, export, thunk, or provider-qualified function exists.",
+            "Managed metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+            "ReadyToRun, NativeAOT, C++/CLI, and IL2CPP native semantics require separately selected native-provider evidence; this tool does not translate managed tokens into native addresses."
+          ]
+        },
+        "confidence": "observed",
+        "authority": "shipped-artifact",
+        "environment": null,
+        "limitations": [
+          "P/Invoke rows prove managed import declarations only; this inspection does not verify that a native library, export, thunk, or provider-qualified function exists.",
+          "Managed metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+          "ReadyToRun, NativeAOT, C++/CLI, and IL2CPP native semantics require separately selected native-provider evidence; this tool does not translate managed tokens into native addresses."
+        ],
+        "relationship_coverage": null,
+        "locations": [
+          {
+            "kind": "file-offset",
+            "offset": 1864
+          }
+        ],
+        "evidence_links": []
+      }
+    },
+    {
+      "File": "MicroSystemRuntimeSerialization.dll",
+      "Evidence": {
+        "evidence_id": "ev_d8c9bb10305d43c8430cacbdab0ca1dbefbbccc2d17b33b8e7726e9adc7f75d9",
+        "subject": {
+          "name": "MicroSystemRuntimeSerialization.dll",
+          "digest": {
+            "sha256": "f724f2744adeb1be831a016628234e7f817921d5af52fe368123e74d95f30b85"
+          },
+          "local_path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\MicroSystemRuntimeSerialization.dll",
+          "format": "pe",
+          "architecture": "x86"
+        },
+        "provider": {
+          "id": "rea-dotnet-static",
+          "name": "REA managed static analysis provider",
+          "version": "1"
+        },
+        "analysis_profile": null,
+        "predicate_type": "rea.analysis",
+        "operation": "inspect_managed_native_boundaries",
+        "parameters": {
+          "path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\MicroSystemRuntimeSerialization.dll"
+        },
+        "raw_result": null,
+        "normalized_result": {
+          "artifact": {
+            "path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\MicroSystemRuntimeSerialization.dll",
+            "sha256": "f724f2744adeb1be831a016628234e7f817921d5af52fe368123e74d95f30b85",
+            "byte_length": 7680,
+            "format": "pe"
+          },
+          "module": {
+            "name": "MicroSystemRuntimeSerialization.dll",
+            "generation": 0,
+            "mvid": "0d8b3e6e-ffb3-4f87-afd1-9e38667b06ff",
+            "enc_id": null,
+            "enc_base_id": null,
+            "token": "0x00000001",
+            "row_offset": 1716
+          },
+          "metadata": {
+            "status": "complete",
+            "version": "v2.0.50727",
+            "table_row_counts": {
+              "Module": 1,
+              "TypeRef": 34,
+              "TypeDef": 6,
+              "Field": 22,
+              "MethodDef": 18,
+              "Param": 29,
+              "MemberRef": 20,
+              "Constant": 5,
+              "CustomAttribute": 15,
+              "StandAloneSig": 5,
+              "PropertyMap": 2,
+              "Property": 4,
+              "MethodSemantics": 5,
+              "Assembly": 1,
+              "AssemblyRef": 1
+            }
+          },
+          "identity_scope": {
+            "token_identity": "build-local",
+            "requires_artifact_sha256": "f724f2744adeb1be831a016628234e7f817921d5af52fe368123e74d95f30b85",
+            "requires_mvid": "0d8b3e6e-ffb3-4f87-afd1-9e38667b06ff"
+          },
+          "cli_native": {
+            "il_only": true,
+            "requires_32bit": false,
+            "strong_name_signed": false,
+            "native_entry_point": false,
+            "ready_to_run_signature": false,
+            "managed_native_header_rva": 0,
+            "managed_native_header_size": 0
+          },
+          "module_refs": [],
+          "pinvoke_imports": [],
+          "native_implementations": [
+            {
+              "token": "0x06000008",
+              "row_offset": 2244,
+              "name": ".ctor",
+              "rva": 0,
+              "flags": 6278,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000009",
+              "row_offset": 2258,
+              "name": "Invoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x0600000a",
+              "row_offset": 2272,
+              "name": "BeginInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x0600000b",
+              "row_offset": 2286,
+              "name": "EndInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            }
+          ],
+          "summary": {
+            "module_ref_count": 0,
+            "pinvoke_import_count": 0,
+            "native_implementation_count": 4,
+            "ready_to_run": false,
+            "mixed_mode_or_native_header": false
+          },
+          "coverage": {
+            "state": "complete",
+            "issues": []
+          },
+          "limitations": [
+            "P/Invoke rows prove managed import declarations only; this inspection does not verify that a native library, export, thunk, or provider-qualified function exists.",
+            "Managed metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+            "ReadyToRun, NativeAOT, C++/CLI, and IL2CPP native semantics require separately selected native-provider evidence; this tool does not translate managed tokens into native addresses."
+          ]
+        },
+        "confidence": "observed",
+        "authority": "shipped-artifact",
+        "environment": null,
+        "limitations": [
+          "P/Invoke rows prove managed import declarations only; this inspection does not verify that a native library, export, thunk, or provider-qualified function exists.",
+          "Managed metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+          "ReadyToRun, NativeAOT, C++/CLI, and IL2CPP native semantics require separately selected native-provider evidence; this tool does not translate managed tokens into native addresses."
+        ],
+        "relationship_coverage": null,
+        "locations": [
+          {
+            "kind": "file-offset",
+            "offset": 1716
+          }
+        ],
+        "evidence_links": []
+      }
+    },
+    {
+      "File": "Newtonsoft.Json.MonoTouch.dll",
+      "Evidence": {
+        "evidence_id": "ev_0f1ba26b731f096013c0bcf6c9b27bc92f8e8a38fe570ce7ad7cb49331577d8b",
+        "subject": {
+          "name": "Newtonsoft.Json.MonoTouch.dll",
+          "digest": {
+            "sha256": "239593418190ae7bcca1b82ffef0463cb095a86c35e6e163dc996fca3b6dc9d1"
+          },
+          "local_path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\Newtonsoft.Json.MonoTouch.dll",
+          "format": "pe",
+          "architecture": "x86"
+        },
+        "provider": {
+          "id": "rea-dotnet-static",
+          "name": "REA managed static analysis provider",
+          "version": "1"
+        },
+        "analysis_profile": null,
+        "predicate_type": "rea.analysis",
+        "operation": "inspect_managed_native_boundaries",
+        "parameters": {
+          "path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\Newtonsoft.Json.MonoTouch.dll"
+        },
+        "raw_result": null,
+        "normalized_result": {
+          "artifact": {
+            "path": "C:\\Users\\brun1\\Downloads\\EpicPCv2.0.0-decomp\\Assets\\Plugins\\Newtonsoft.Json.MonoTouch.dll",
+            "sha256": "239593418190ae7bcca1b82ffef0463cb095a86c35e6e163dc996fca3b6dc9d1",
+            "byte_length": 195584,
+            "format": "pe"
+          },
+          "module": {
+            "name": "Newtonsoft.Json.MonoTouch.dll",
+            "generation": 0,
+            "mvid": "0328e096-df3d-4a2d-94d4-ef4b690a8bcf",
+            "enc_id": null,
+            "enc_base_id": null,
+            "token": "0x00000001",
+            "row_offset": 82840
+          },
+          "metadata": {
+            "status": "complete",
+            "version": "v2.0.50727",
+            "table_row_counts": {
+              "Module": 1,
+              "TypeRef": 183,
+              "TypeDef": 139,
+              "Field": 469,
+              "MethodDef": 1199,
+              "Param": 1215,
+              "InterfaceImpl": 78,
+              "MemberRef": 722,
+              "Constant": 158,
+              "CustomAttribute": 381,
+              "StandAloneSig": 362,
+              "EventMap": 2,
+              "Event": 2,
+              "PropertyMap": 53,
+              "Property": 213,
+              "MethodSemantics": 324,
+              "MethodImpl": 76,
+              "TypeSpec": 180,
+              "Assembly": 1,
+              "AssemblyRef": 4,
+              "NestedClass": 25,
+              "GenericParam": 55,
+              "MethodSpec": 65,
+              "GenericParamConstraint": 8
+            }
+          },
+          "identity_scope": {
+            "token_identity": "build-local",
+            "requires_artifact_sha256": "239593418190ae7bcca1b82ffef0463cb095a86c35e6e163dc996fca3b6dc9d1",
+            "requires_mvid": "0328e096-df3d-4a2d-94d4-ef4b690a8bcf"
+          },
+          "cli_native": {
+            "il_only": true,
+            "requires_32bit": false,
+            "strong_name_signed": false,
+            "native_entry_point": false,
+            "ready_to_run_signature": false,
+            "managed_native_header_rva": 0,
+            "managed_native_header_size": 0
+          },
+          "module_refs": [],
+          "pinvoke_imports": [],
+          "native_implementations": [
+            {
+              "token": "0x060003fc",
+              "row_offset": 102974,
+              "name": ".ctor",
+              "rva": 0,
+              "flags": 6278,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060003fd",
+              "row_offset": 102988,
+              "name": "Invoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060003fe",
+              "row_offset": 103002,
+              "name": "BeginInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x060003ff",
+              "row_offset": 103016,
+              "name": "EndInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000453",
+              "row_offset": 104192,
+              "name": ".ctor",
+              "rva": 0,
+              "flags": 6278,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000454",
+              "row_offset": 104206,
+              "name": "Invoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000455",
+              "row_offset": 104220,
+              "name": "BeginInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            },
+            {
+              "token": "0x06000456",
+              "row_offset": 104234,
+              "name": "EndInvoke",
+              "rva": 0,
+              "flags": 454,
+              "impl_flags": 3,
+              "code_type": "runtime",
+              "managed_kind": "managed",
+              "pinvoke_declared": false,
+              "boundary_kind": "runtime-provided",
+              "body_interpretation": "not-file-backed"
+            }
+          ],
+          "summary": {
+            "module_ref_count": 0,
+            "pinvoke_import_count": 0,
+            "native_implementation_count": 8,
+            "ready_to_run": false,
+            "mixed_mode_or_native_header": false
+          },
+          "coverage": {
+            "state": "complete",
+            "issues": []
+          },
+          "limitations": [
+            "P/Invoke rows prove managed import declarations only; this inspection does not verify that a native library, export, thunk, or provider-qualified function exists.",
+            "Managed metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+            "ReadyToRun, NativeAOT, C++/CLI, and IL2CPP native semantics require separately selected native-provider evidence; this tool does not translate managed tokens into native addresses."
+          ]
+        },
+        "confidence": "observed",
+        "authority": "shipped-artifact",
+        "environment": null,
+        "limitations": [
+          "P/Invoke rows prove managed import declarations only; this inspection does not verify that a native library, export, thunk, or provider-qualified function exists.",
+          "Managed metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+          "ReadyToRun, NativeAOT, C++/CLI, and IL2CPP native semantics require separately selected native-provider evidence; this tool does not translate managed tokens into native addresses."
+        ],
+        "relationship_coverage": null,
+        "locations": [
+          {
+            "kind": "file-offset",
+            "offset": 82840
+          }
+        ],
+        "evidence_links": []
+      }
+    }
+  ]
+}

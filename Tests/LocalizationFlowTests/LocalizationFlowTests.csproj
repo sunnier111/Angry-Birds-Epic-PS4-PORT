@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType><TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GameDir Condition="'$(GameDir)' == ''">../../Game</GameDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(GameDir)/Assets/Scripts/Assembly-CSharp/ABHLocaService.cs" Link="ABHLocaService.cs" />
+    <Compile Include="$(GameDir)/Assets/Scripts/Assembly-CSharp/ProtobufSerializedLocaLoaderImpl.cs" Link="ProtobufSerializedLocaLoaderImpl.cs" />
+    <Compile Include="$(GameDir)/Assets/Scripts/Assembly-CSharp/ProtobufSerializedSkynestLocaLoaderImpl.cs" Link="ProtobufSerializedSkynestLocaLoaderImpl.cs" />
+    <Compile Include="$(GameDir)/Assets/Scripts/Assembly-CSharp/BinarySerializerProtoBufPrecompiledImpl.cs" Link="BinarySerializerProtoBufPrecompiledImpl.cs" />
+    <Compile Include="$(GameDir)/Assets/Scripts/Assembly-CSharp/ILocaLoader.cs" Link="ILocaLoader.cs" />
+    <Compile Include="$(GameDir)/Assets/Scripts/Assembly-CSharp/AssetInfoExtensions.cs" Link="AssetInfoExtensions.cs" />
+    <Compile Include="$(GameDir)/Assets/Scripts/Assembly-CSharp/FontInitializer.cs" Link="FontInitializer.cs" />
+    <Compile Include="$(GameDir)/Assets/Scripts/Assembly-CSharp/FontSet.cs" Link="FontSet.cs" />
+    <Compile Include="$(GameDir)/Assets/Scripts/Assembly-CSharp/FontPair.cs" Link="FontPair.cs" />
+    <Compile Include="$(GameDir)/Assets/Scripts/Assembly-CSharp/LocaConfig.cs" Link="LocaConfig.cs" />
+    <Compile Include="$(GameDir)/Assets/Scripts/Assembly-CSharp/ChBgLib/Text/LocaHelper.cs" Link="LocaHelper.cs" />
+    <Compile Include="$(GameDir)/Assets/Scripts/Assembly-CSharp/CraftingMenuType.cs" Link="CraftingMenuType.cs" />
+    <Compile Include="$(GameDir)/Assets/Scripts/Assembly-CSharp/ShopMenuType.cs" Link="ShopMenuType.cs" />
+    <Reference Include="ABHSharedClient"><HintPath>$(GameDir)/Assets/Plugins/ABHSharedClient.dll</HintPath></Reference>
+    <Reference Include="ABH.Chimera.Library.Components"><HintPath>$(GameDir)/Assets/Plugins/ABH.Chimera.Library.Components.dll</HintPath></Reference>
+    <Reference Include="ABH.Shared.Models.Serialization"><HintPath>$(GameDir)/Assets/Plugins/ABH.Shared.Models.Serialization.dll</HintPath></Reference>
+    <Reference Include="protobuf-net"><HintPath>$(GameDir)/Assets/Plugins/protobuf-net.dll</HintPath></Reference>
+  </ItemGroup>
+</Project>

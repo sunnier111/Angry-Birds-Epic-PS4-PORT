@@ -1,0 +1,22 @@
+{
+  "GeneratedUtc": "2026-11-22T23:15:39.0749535Z",
+  "Runtime": "orbis-win v0.0.9 / 02.99",
+  "UpstreamCommit": "2e7f5a52641047a7079cacdc0dd7a6d514e6a3fc",
+  "WineCommit": "490f6d5dcbb2a5047345b8af88d114bbcaad69a8",
+  "Profile": "Artifacts/orbis-win-library/profiles/epic-port-lab.profile",
+  "ParserResult": 0,
+  "Checks": [
+    "id",
+    "prefix",
+    "executable",
+    "pe64 architecture",
+    "DXVK renderer",
+    "XInput mode"
+  ],
+  "DXVKVersion": "2.6.2",
+  "DXVKArchiveSHA256": "17761876556afd55736cb895d184f5a1c55d43350f1b1e3b129f8d28706d7992",
+  "HardwareVerified": false,
+  "PrefixComplete": false,
+  "ConsoleFilesTransferred": false,
+  "HardwareObservationMethod": "User will confirm results on television"
+}

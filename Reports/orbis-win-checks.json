@@ -1,0 +1,5 @@
+{
+  "Checks": 9,
+  "Failures": 0,
+  "Scope": "Synthetic local input validation only; no upstream profile parser, real Wine, player or console execution"
+}

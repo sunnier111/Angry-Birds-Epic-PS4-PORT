@@ -1,0 +1,22 @@
+{
+  "GeneratedUtc": "2026-11-29T00:15:00Z",
+  "Status": "implemented-built-uploaded-gameplay-unverified",
+  "UserReport": "Elixirs glitch after using one of the paid ones.",
+  "RootCause": "Buying a paid elixir calls SetModel and rebuilds the consumable bar; the previously focused elixir controller can be destroyed while ConsoleControls still holds it as pending and focus ID.",
+  "Fixes": [
+    "After applying an elixir the pending reference is cleared, focus is reset and targets/outlines are rebuilt.",
+    "If the pending elixir controller is destroyed (Unity null), the state is cleared and focus rebuilt automatically.",
+    "Escaping from the consumable selection also clears the pending flag."
+  ],
+  "StaticChecks": {
+    "UnityBuild": "Reports/build-WindowsLab-6e195ad9956c4da693185e9cfa860d12.log: built, ExitCode 0, Unity 2021.3.6f1",
+    "PackageValidation": "PkgTool digest and metadata passed; 792 player files"
+  },
+  "Package": {
+    "Path": "Artifacts\\AngryBirdsEpic-PS4-OnePkg-28.pkg",
+    "SHA256": "AA90AFE2CC061C0E3CA979092C8A67233AC06791B2A7EC94EACFB1B490F3EEEE",
+    "Bytes": 2143879168,
+    "ConsoleFileSizeConfirmed": true
+  },
+  "PS4HardwareObservation": "Not performed; needs install of v28 and repeat paid-elixir use."
+}

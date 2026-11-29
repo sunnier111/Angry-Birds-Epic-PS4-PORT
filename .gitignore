@@ -1,0 +1,10 @@
+/Game/Library/
+/Game/Temp/
+/Game/Logs/
+/Game/UserSettings/
+/Toolchains/
+**/bin/
+**/obj/
+/.dotnet/
+**/__pycache__/
+pasted-context-1.txt

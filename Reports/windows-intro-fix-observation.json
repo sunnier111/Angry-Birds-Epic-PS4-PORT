@@ -1,0 +1,16 @@
+{
+  "GeneratedUtc": "2026-11-22T23:36:01.8232073Z",
+  "BuildReport": "Reports/build-WindowsLab-intro-fix.json",
+  "Log": "Reports/WindowsLab-intro-fix-playtest.log",
+  "Observed": "Intro transitioned to Battleground_BirdCamp_01, rendered combat, player and pig turns",
+  "IntroNullReferenceRecurred": false,
+  "SceneLoadRefusalRecurred": false,
+  "Warning": "Could not find an animation state for the animation [Idle]",
+  "FirstBattleCompleted": "User confirmed completed without blockage",
+  "Audio": "User confirmed working",
+  "Controller": "not yet tested on hardware",
+  "UserInputObserved": true,
+  "AgentDrag": "refused because user input was detected; no successful agent action claimed",
+  "CaptureSessionReset": true,
+  "PS4EpicRun": false
+}

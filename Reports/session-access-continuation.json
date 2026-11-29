@@ -1,0 +1,27 @@
+{
+  "GeneratedUtc": "2026-11-22T19:35:43.1855206Z",
+  "FTPReport": "Reports/console-probe.json",
+  "WMI": {
+    "Accessible": false,
+    "Error": "CIM client access denied",
+    "Scope": "Current execution session"
+  },
+  "Elevation": {
+    "Requested": true,
+    "Attempts": 2,
+    "ToolResult": "aborted by user",
+    "Granted": false,
+    "ElevatedProbePerformed": false
+  },
+  "BuildReport": "Reports/build-WindowsLab-continuation.json",
+  "OrbisWinReport": "Reports/orbis-win-continuation.json",
+  "Implementation": "No code or game adaptations changed in this continuation",
+  "StaticChecks": "WindowsLab launcher inspection passed; deployment inputs blocked",
+  "UnityImportCompilation": "Not completed: WMI errors, licensing IPC timeout, fallback machine binding rejected; Unity exit 0 without player or success receipt",
+  "DesktopPlayTesting": "not performed",
+  "PS4Build": "not produced",
+  "PS4Installation": "not performed",
+  "PS4HardwareObservation": "not performed",
+  "ConsoleModified": false,
+  "ReferenceModified": false
+}

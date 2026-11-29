@@ -1,0 +1,77 @@
+{
+  "GeneratedUtc": "2026-11-24T20:23:57.357721+00:00",
+  "Status": "changed-files-profile-and-saved-user-data-verified",
+  "VerifiedFiles": [
+    {
+      "Path": "drive_c/Games/EpicPortLab/EpicPortLab_Data/Managed/Assembly-CSharp.dll",
+      "Bytes": 4775936,
+      "SHA256": "58e0c7219017a8937b51f10cd964464a4c90bb1241638306f189926a7ef74212"
+    },
+    {
+      "Path": "drive_c/Games/EpicPortLab/EpicPortLab_Data/Managed/Assembly-CSharp.pdb",
+      "Bytes": 2073444,
+      "SHA256": "884cc38d2b18997cb5a7e40e97a704d541b3ac359141a2826c8f2c9e44aa9e9d"
+    },
+    {
+      "Path": "drive_c/Games/EpicPortLab/EpicPortLab_Data/boot.config",
+      "Bytes": 390,
+      "SHA256": "e20522e3303a11c027b36e0103c01086d97561275f6f4368af4fa3a26fe11ece"
+    },
+    {
+      "Path": "drive_c/users/prospero/AppData/LocalLow/PS4PortLab/EpicPortLab/Player-prev.log",
+      "Bytes": 5643542,
+      "SHA256": "e60b35a36a9c2bb28ea0f738168b97ca4f52f02784eb50bcda726471922b0263"
+    },
+    {
+      "Path": "drive_c/users/prospero/AppData/LocalLow/PS4PortLab/EpicPortLab/Player.log",
+      "Bytes": 9307667,
+      "SHA256": "1d86effabcaf41d2777d3e8392e4ff24dd0ebfcffe4c4a6d594c0b1ea4cf5b69"
+    },
+    {
+      "Path": "drive_c/users/prospero/AppData/LocalLow/PS4PortLab/EpicPortLab/prefs/assetData",
+      "Bytes": 2192,
+      "SHA256": "52a3a91ca69e681eb8ba8eba9b786c541c12fb90d609d8c25880c7bc78cc098d"
+    },
+    {
+      "Path": "drive_c/users/prospero/AppData/LocalLow/PS4PortLab/EpicPortLab/prefs/played_intro",
+      "Bytes": 1,
+      "SHA256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+    },
+    {
+      "Path": "drive_c/users/prospero/AppData/LocalLow/PS4PortLab/EpicPortLab/prefs/player",
+      "Bytes": 17424,
+      "SHA256": "58d341473a323dec63f6f2c449e820332d94b6a75ed5ec13313d11b5877cce9f"
+    },
+    {
+      "Path": "system.reg",
+      "Bytes": 3248209,
+      "SHA256": "bbbcddb7c1e45abffafbdd7b23b4d730a664b455501b6b551a92438295ead48f"
+    },
+    {
+      "Path": "user.reg",
+      "Bytes": 23689,
+      "SHA256": "b816bb4b835c27c603cf154a1630b63ee3005c323dced5540f310daf031e07e3"
+    },
+    {
+      "Path": "userdef.reg",
+      "Bytes": 4130,
+      "SHA256": "9382dd1a82efca7b59faf2a77415042ebebe25a9c172f8badf18733851ff9b84"
+    }
+  ],
+  "VerifiedBytes": 25096624,
+  "BackupUserFiles": 8,
+  "BackupSHA256": "2f69a80071bc9da0e97a9b3011a3cad0441137378b2562696266056b6d65bf3d",
+  "ChangedFiles": [
+    "drive_c/Games/EpicPortLab/EpicPortLab_Data/Managed/Assembly-CSharp.dll",
+    "drive_c/Games/EpicPortLab/EpicPortLab_Data/Managed/Assembly-CSharp.pdb",
+    "drive_c/Games/EpicPortLab/EpicPortLab_Data/boot.config",
+    "drive_c/users/prospero/AppData/LocalLow/PS4PortLab/EpicPortLab/Player-prev.log",
+    "drive_c/users/prospero/AppData/LocalLow/PS4PortLab/EpicPortLab/Player.log",
+    "drive_c/users/prospero/AppData/LocalLow/PS4PortLab/EpicPortLab/prefs/player",
+    "system.reg",
+    "user.reg"
+  ],
+  "RemovedFiles": 0,
+  "HardwareGameplayVerified": false,
+  "ProfileSHA256": "666d332489c7d906211be7f541f6101af207a555db749b77cf1b0905909fe865"
+}

@@ -1,0 +1,17 @@
+{
+  "LoginResponse": "230 User logged in, proceed.",
+  "Listings": {
+    "/data/prospero-win": [
+      "550 Requested action not taken. File unavailable."
+    ],
+    "/data/prospero-win/profiles": [
+      "550 Requested action not taken. File unavailable."
+    ],
+    "/data/prospero-win/prefixes": [
+      "550 Requested action not taken. File unavailable."
+    ],
+    "/user/app/GLDS10043": [
+      "550 Requested action not taken. File unavailable."
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "GeneratedUtc": "2026-11-22T17:03:11.0557197+00:00",
+  "UnityApiDirectory": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS3 PORT-private\\tools\\Unity2021\\2021.3.6f1\\Editor\\Data\\Managed",
+  "Limitation": "Diagnostic comparison using installed Unity APIs and .NET 8 reference assemblies. Does not import assets, reproduce Unity assembly boundaries/package resolution, execute gameplay, or compile for PS4. Not a substitute for a build in Unity 2021.3.6f1.",
+  "Baseline": {
+    "SourceFiles": 1354,
+    "Errors": [
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 2268,
+        "Message": "\u0027Element \u201ETextureImporterType.Image\u201D jest przestarza\u0142y: \u201EUse Default (UnityUpgradable) -\u003E Default\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|2268|\u0027Element \u201ETextureImporterType.Image\u201D jest przestarza\u0142y: \u201EUse Default (UnityUpgradable) -\u003E Default\u201D"
+      },
+      {
+        "Id": "CS0103",
+        "File": "Scripts\\Assembly-CSharp\\NGUITools.cs",
+        "Line": 589,
+        "Message": "Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie",
+        "Key": "CS0103|Scripts\\Assembly-CSharp\\NGUITools.cs|589|Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie"
+      },
+      {
+        "Id": "CS0103",
+        "File": "Scripts\\Assembly-CSharp\\NGUITools.cs",
+        "Line": 598,
+        "Message": "Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie",
+        "Key": "CS0103|Scripts\\Assembly-CSharp\\NGUITools.cs|598|Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie"
+      },
+      {
+        "Id": "CS0103",
+        "File": "Scripts\\Assembly-CSharp\\NGUITools.cs",
+        "Line": 607,
+        "Message": "Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie",
+        "Key": "CS0103|Scripts\\Assembly-CSharp\\NGUITools.cs|607|Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie"
+      },
+      {
+        "Id": "CS0103",
+        "File": "Scripts\\Assembly-CSharp\\NGUITools.cs",
+        "Line": 1116,
+        "Message": "Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie",
+        "Key": "CS0103|Scripts\\Assembly-CSharp\\NGUITools.cs|1116|Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie"
+      },
+      {
+        "Id": "CS0103",
+        "File": "Scripts\\Assembly-CSharp\\NGUITools.cs",
+        "Line": 1118,
+        "Message": "Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie",
+        "Key": "CS0103|Scripts\\Assembly-CSharp\\NGUITools.cs|1118|Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie"
+      },
+      {
+        "Id": "CS0103",
+        "File": "Scripts\\Assembly-CSharp\\NGUITools.cs",
+        "Line": 1141,
+        "Message": "Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie",
+        "Key": "CS0103|Scripts\\Assembly-CSharp\\NGUITools.cs|1141|Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie"
+      },
+      {
+        "Id": "CS0103",
+        "File": "Scripts\\Assembly-CSharp\\NGUITools.cs",
+        "Line": 1143,
+        "Message": "Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie",
+        "Key": "CS0103|Scripts\\Assembly-CSharp\\NGUITools.cs|1143|Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie"
+      },
+      {
+        "Id": "CS0103",
+        "File": "Scripts\\Assembly-CSharp\\NGUITools.cs",
+        "Line": 1959,
+        "Message": "Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie",
+        "Key": "CS0103|Scripts\\Assembly-CSharp\\NGUITools.cs|1959|Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie"
+      },
+      {
+        "Id": "CS0103",
+        "File": "Scripts\\Assembly-CSharp\\NGUITools.cs",
+        "Line": 2002,
+        "Message": "Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie",
+        "Key": "CS0103|Scripts\\Assembly-CSharp\\NGUITools.cs|2002|Nazwa \u201EProfiler\u201D nie istnieje w bie\u017C\u0105cym kontek\u015Bcie"
+      },
+      {
+        "Id": "CS1061",
+        "File": "Scripts\\Assembly-CSharp\\SalesManagerService.cs",
+        "Line": 298,
+        "Message": "Element \u201EDateTime\u201D nie zawiera definicji \u201ETotalSeconds\u201D i nie odnaleziono dost\u0119pnej metody rozszerzenia \u201ETotalSeconds\u201D, kt\u00F3ra przyjmuje pierwszy argument typu \u201EDateTime\u201D (czy nie brakuje dyrektywy using lub odwo\u0142ania do zestawu?).",
+        "Key": "CS1061|Scripts\\Assembly-CSharp\\SalesManagerService.cs|298|Element \u201EDateTime\u201D nie zawiera definicji \u201ETotalSeconds\u201D i nie odnaleziono dost\u0119pnej metody rozszerzenia \u201ETotalSeconds\u201D, kt\u00F3ra przyjmuje pierwszy argument typu \u201EDateTime\u201D (czy nie brakuje dyrektywy using lub odwo\u0142ania do zestawu?)."
+      },
+      {
+        "Id": "CS1061",
+        "File": "Scripts\\Assembly-CSharp\\SalesManagerService.cs",
+        "Line": 312,
+        "Message": "Element \u201EDateTime\u201D nie zawiera definicji \u201ETotalSeconds\u201D i nie odnaleziono dost\u0119pnej metody rozszerzenia \u201ETotalSeconds\u201D, kt\u00F3ra przyjmuje pierwszy argument typu \u201EDateTime\u201D (czy nie brakuje dyrektywy using lub odwo\u0142ania do zestawu?).",
+        "Key": "CS1061|Scripts\\Assembly-CSharp\\SalesManagerService.cs|312|Element \u201EDateTime\u201D nie zawiera definicji \u201ETotalSeconds\u201D i nie odnaleziono dost\u0119pnej metody rozszerzenia \u201ETotalSeconds\u201D, kt\u00F3ra przyjmuje pierwszy argument typu \u201EDateTime\u201D (czy nie brakuje dyrektywy using lub odwo\u0142ania do zestawu?)."
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\UIPanel.cs",
+        "Line": 979,
+        "Message": "\u0027Element \u201ERuntimePlatform.WindowsWebPlayer\u201D jest przestarza\u0142y: \u201EWebPlayer export is no longer supported in Unity 5.4\u002B.\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\UIPanel.cs|979|\u0027Element \u201ERuntimePlatform.WindowsWebPlayer\u201D jest przestarza\u0142y: \u201EWebPlayer export is no longer supported in Unity 5.4\u002B.\u201D"
+      }
+    ]
+  },
+  "Port": {
+    "SourceFiles": 1359,
+    "Errors": [
+      {
+        "Id": "CS0619",
+        "File": "NGUI\\Editor\\NGUIEditorTools.cs",
+        "Line": 2268,
+        "Message": "\u0027Element \u201ETextureImporterType.Image\u201D jest przestarza\u0142y: \u201EUse Default (UnityUpgradable) -\u003E Default\u201D",
+        "Key": "CS0619|NGUI\\Editor\\NGUIEditorTools.cs|2268|\u0027Element \u201ETextureImporterType.Image\u201D jest przestarza\u0142y: \u201EUse Default (UnityUpgradable) -\u003E Default\u201D"
+      },
+      {
+        "Id": "CS0619",
+        "File": "Scripts\\Assembly-CSharp\\UIPanel.cs",
+        "Line": 979,
+        "Message": "\u0027Element \u201ERuntimePlatform.WindowsWebPlayer\u201D jest przestarza\u0142y: \u201EWebPlayer export is no longer supported in Unity 5.4\u002B.\u201D",
+        "Key": "CS0619|Scripts\\Assembly-CSharp\\UIPanel.cs|979|\u0027Element \u201ERuntimePlatform.WindowsWebPlayer\u201D jest przestarza\u0142y: \u201EWebPlayer export is no longer supported in Unity 5.4\u002B.\u201D"
+      }
+    ]
+  },
+  "IntroducedErrors": []
+}

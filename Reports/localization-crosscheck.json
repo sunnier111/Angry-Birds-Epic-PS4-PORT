@@ -1,0 +1,22 @@
+[
+  {
+    "File": "Assets\\StreamingAssets\\local\\live_Chinese__Simplified_.bytes",
+    "Entries": 5662,
+    "OriginalTextBytesMatch": true
+  },
+  {
+    "File": "Assets\\StreamingAssets\\local\\live_Chinese__Traditional_.bytes",
+    "Entries": 5662,
+    "OriginalTextBytesMatch": true
+  },
+  {
+    "File": "Assets\\StreamingAssets\\local\\live_Japanese.bytes",
+    "Entries": 5662,
+    "OriginalTextBytesMatch": true
+  },
+  {
+    "File": "Assets\\StreamingAssets\\local\\live_Korean.bytes",
+    "Entries": 5662,
+    "OriginalTextBytesMatch": true
+  }
+]

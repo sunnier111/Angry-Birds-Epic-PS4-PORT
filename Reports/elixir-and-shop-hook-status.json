@@ -1,0 +1,32 @@
+{
+  "GeneratedUtc": "2026-11-26T18:10:00Z",
+  "Status": "implemented-built-uploaded-gameplay-unverified",
+  "UserObservations": [
+    "OnePkg-7 shop unchanged despite the synchronous shop override call.",
+    "Elixir cannot be given to a bird, making a level impossible (video: C:\\Users\\brun1\\Downloads\\20261126_184545_00066968_fixed.mp4)."
+  ],
+  "Diagnosis": {
+    "Elixir": "Console mode hides the cursor and navigates by focus targets; the consumable physics drag reads PortInput.MousePosition, which is not the focused bird, so the drop is cancelled. No consumable-to-bird path existed in ConsoleControls.",
+    "Shop": "Even after moving the call out of the GetTrustedTimeEx callback, there was no confirmation it ran at shop opening time (Unity DebugLog is not present in the console session log)."
+  },
+  "Implementation": [
+    "PortOverlay/Assets/EpicPort/Runtime/ConsoleControls.cs: confirming a consumable button selects it as a pending elixir; confirming a bird then calls the game's own ConsumableClickedForCombatant path; O cancels; hint bar updated. Log markers: [EpicConsole] Elixir selected / applied / cancelled.",
+    "Tools/Prepare-Port.ps1: ConsumableBattleButtonController gains PortHasConsumable/PortUseOn; DIContainerBalancing.ApplyPortShopOfferFixes is public and is also called at the start of ShopService.GetShopOffers so every shop opening reapplies the reference prices/visibility."
+  ],
+  "StaticChecks": {
+    "PreparationGuard": "6/6 earlier; tool patch text consistency verified for this revision",
+    "UnityBuild": "Reports/build-WindowsLab-310b8909be2b460cac47b4b67ea6bfbd.log: built, ExitCode 0, Unity 2021.3.6f1",
+    "BuildErrorsFixed": "CS1503 consumable cast corrected during this cycle",
+    "PackageValidation": "PkgTool digest and outer metadata passed; 792 player files"
+  },
+  "Package": {
+    "Path": "Artifacts\\AngryBirdsEpic-PS4-OnePkg-8.pkg",
+    "SHA256": "1F45C0E6A9859A05D855CF77D22E1DAAA6A54912CC0197CA0BF70665533EA24D",
+    "Bytes": 2143879168,
+    "ConsolePath": "/data/pkg/AngryBirdsEpic-PS4-OnePkg-8.pkg",
+    "ConsoleFileSizeConfirmed": 2143879168,
+    "SHAReadback": "not performed"
+  },
+  "DesktopPlayTesting": "Not performed",
+  "PS4HardwareObservation": "Not performed; needs install of v8 and gameplay confirmation of elixir prompt and shop prices/visibility."
+}

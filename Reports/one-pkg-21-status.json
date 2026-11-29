@@ -1,0 +1,26 @@
+{
+  "GeneratedUtc": "2026-11-28T20:45:00Z",
+  "Status": "fix-confirmed-on-pc-uploaded-for-ps4",
+  "RootCause": "The dark bottom bar was Unity's built-in Development Console (visible because the WindowsLab build is a Development Build), not game code or Orbis-Win. The line Debug.developerConsoleVisible = false had been dropped when PortInputDriver was simplified.",
+  "Evidence": [
+    "PC screenshot with the line missing: 'Development Console' panel with 'Open Log File' / 'Clear' buttons over the bottom hint text.",
+    "After restoring Debug.developerConsoleVisible = false in Awake and Update, user confirmed: 'konsola zniknela' (console gone)."
+  ],
+  "Implementation": [
+    "PortInputDriver restores Debug.developerConsoleVisible = false every frame.",
+    "Removed the failed reflection-based console disabler.",
+    "Hints remain at the bottom of the screen; no free-cursor mode or R3 mention."
+  ],
+  "StaticChecks": {
+    "UnityBuild": "Reports/build-WindowsLab-fe3024ef8bca4ffe802fc1607a2df592.log: built, ExitCode 0, Unity 2021.3.6f1",
+    "DesktopPlayTest": "Console overlay confirmed hidden after the fix (user observation; screenshot)",
+    "PackageValidation": "PkgTool digest and metadata passed; 792 player files"
+  },
+  "Package": {
+    "Path": "Artifacts\\AngryBirdsEpic-PS4-OnePkg-21.pkg",
+    "SHA256": "D139B5F6620AFE318F542A9D08C574EB5F35AA51914EAEC79A14A25AA9A7A3EB",
+    "Bytes": 2143879168,
+    "ConsoleFileSizeConfirmed": true
+  },
+  "PS4HardwareObservation": "Not performed for v21; needs install and visual check."
+}

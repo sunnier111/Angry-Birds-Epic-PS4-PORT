@@ -1,0 +1,42 @@
+{
+  "GeneratedUtc": "2026-11-24T06:11:58.9700046Z",
+  "Status": "remote-hardware-test-not-run",
+  "FTP": "login and read access working",
+  "RemotePlay": {
+    "Installed": "Sony PS Remote Play 9.5.0.08040",
+    "SavedConsole": "PS4-856",
+    "ObservedResult": "Unable to connect to paired PS4; local search fell back to internet search",
+    "Connected": false
+  },
+  "Discovery": {
+    "DirectWindows": "no reply",
+    "Docker": "no reply",
+    "Port": 987
+  },
+  "FinalPorts": {
+    "9295": true,
+    "9020": false,
+    "9090": false
+  },
+  "RuntimeAutomation": "Installed runtime logs show script=0; macro input requires a separate script build and starting the application",
+  "Probe": {
+    "Source": "Artifacts/ps4-remote-probe/main.c",
+    "SDK": "Scene-Collective/ps4-payload-sdk",
+    "Commit": "fd4f7299d1da5f5601c164a02b6d6d019ac8630a",
+    "Build": "passed -Wall -Wextra -Werror; no undefined symbols",
+    "SHA256": "c028a12cac9eb652069db44e40e837f9d8ecb80aafad2d524da0aaef1067bbe4",
+    "Sent": false,
+    "Reason": "TCP 9090 connection refused before sendall"
+  },
+  "GameLaunched": false,
+  "HardwareGameplayTest": false,
+  "ConsoleSettingsModified": false,
+  "FirewallModified": false,
+  "UserSavesModified": false,
+  "CaptureCleanup": "node_repl reset",
+  "Sources": [
+    "https://github.com/chiaki-ng/chiaki-ng/blob/main/lib/src/discovery.c",
+    "https://github.com/Scene-Collective/ps4-payload-sdk",
+    "Toolchains/prospero-win-release/docs/DEBUGGING_GUIDE.md"
+  ]
+}

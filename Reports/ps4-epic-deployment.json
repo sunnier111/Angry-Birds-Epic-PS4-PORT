@@ -1,0 +1,17 @@
+{
+  "GeneratedUtc": "2026-11-23T01:14:02.568081+01:00",
+  "Status": "video-fallback-update-verified-awaiting-retest",
+  "ManifestFiles": 2606,
+  "ManifestBytes": 1935339470,
+  "Remote": "/data/prospero-win/prefixes/epic-port-lab",
+  "Profile": "/data/prospero-win/profiles/epic-port-lab.profile",
+  "Force": false,
+  "Delete": false,
+  "TrustSize": false,
+  "RemovedFiles": 0,
+  "FullRemoteHashVerified": true,
+  "GameHardwareObserved": true,
+  "Log": "Reports/ps4-prefix-push.log",
+  "HardwareOutcome": "Loading image and sound observed with job-worker-count 1; no completed fight yet",
+  "LatestUpdateEvidence": "Reports/ps4-video-fallback-verified.json"
+}

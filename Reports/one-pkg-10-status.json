@@ -1,0 +1,35 @@
+{
+  "GeneratedUtc": "2026-11-26T19:40:00Z",
+  "Status": "implemented-built-uploaded-gameplay-unverified",
+  "Requests": [
+    "Remove black bottom hint bar and other dark translucent elements",
+    "Expose normal/elite class choice like All Stars",
+    "Elixir: focus outline and selectable/usable",
+    "R3 toggle console/free mode (right stick cursor, left stick map)"
+  ],
+  "Implementation": [
+    "ConsoleControls.Hint and PortInputDriver free hint now draw plain white text with GUI.skin.label - no black shadow/background pass.",
+    "Bundled profile now sets show_fps = 0 to suppress the runtime FPS overlay.",
+    "Tools/Prepare-Port.ps1: ClassItemInfo shows the skin/upgrade switch button when skins exist (no unlock_skins item required).",
+    "ConsoleControls: UIDragTrigger elixir buttons are added as focus targets (they are not UIInputTrigger); a pending elixir is outlined with the existing selection contour; confirming a bird applies it via ConsumableClickedForCombatant; O cancels.",
+    "PortInputDriver accepts F9 and joystick buttons 8/9/10 for the console/free toggle; free mode shows the Angry Birds-font hint and pans the map with the left stick."
+  ],
+  "Limitations": [
+    "The exact All Stars 3-way class-upgrade popup is not ported; the existing SkinInfoPopup (single upgrade with shop button) and skin cycling remain.",
+    "The dark translucent input/HUD overlay at the top-left is produced by the Orbis-Win runtime, not by the Unity player, and was not changed."
+  ],
+  "StaticChecks": {
+    "UnityBuild": "Reports/build-WindowsLab-a2f494fa5aa34563aa7f1532360ac98a.log: built, ExitCode 0, Unity 2021.3.6f1",
+    "BuildErrorsFixed": "CS0136 drag variable shadowing",
+    "PackageValidation": "PkgTool digest and metadata passed; 792 player files"
+  },
+  "Package": {
+    "Path": "Artifacts\\AngryBirdsEpic-PS4-OnePkg-10.pkg",
+    "SHA256": "DB8976C386E1BAC1ECD3DBE1260733A9C35B1A3C09392577B700085FA95B0C5C",
+    "Bytes": 2143879168,
+    "ConsoleFileSizeConfirmed": true,
+    "ProfileSHAReadback": "EEED9170341A380203D7E3E195564B8A197E5D8CBEA2438B6A0B77EF922A50D9"
+  },
+  "DesktopPlayTesting": "Not performed",
+  "PS4HardwareObservation": "Not performed"
+}

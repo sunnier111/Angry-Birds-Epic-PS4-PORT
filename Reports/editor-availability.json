@@ -1,0 +1,20 @@
+{
+  "GeneratedUtc": "2026-11-22T09:58:51.7206851Z",
+  "Command": "unity install 2021.3.6f1 --dry-run --yes --non-interactive --json",
+  "Succeeded": false,
+  "ErrorCode": "NETWORK_UNREACHABLE",
+  "RequiredEditor": "2021.3.6f1",
+  "InstalledEditorObserved": "6000.6.9f1",
+  "UnityProjectOpened": false,
+  "DirectInstallerProbe": {
+    "Uri": "https://download.unity3d.com/download_unity/7da38d85baf6/Windows64EditorInstaller/UnitySetup64-2021.3.6f1.exe",
+    "Method": "HEAD",
+    "Succeeded": false,
+    "Error": "DNS: unknown host download.unity3d.com",
+    "Downloaded": false
+  },
+  "LatestInstalledEditorScanUtc": "2026-11-22T10:59:57.1846623Z",
+  "InstalledEditorsObserved": [
+    "6000.6.9f1"
+  ]
+}

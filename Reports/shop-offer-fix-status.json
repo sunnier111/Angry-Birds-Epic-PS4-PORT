@@ -1,0 +1,48 @@
+{
+  "GeneratedUtc": "2026-11-24T20:25:32.7598199Z",
+  "Status": "deployed-readback-verified-awaiting-gameplay",
+  "Implementation": [
+    "Added ordinary BuyableShopOffer records for Lucky Coins x5/x50/x500 at 100/900/8000 gold; the displayed and charged requirements are the same records.",
+    "Elite offer visibility now requires the matching bird, base class and unowned elite skin; removes unlock_skins/sale gate.",
+    "Hides two invalid duplicate elite Tricksters records bound to the wrong bird/class."
+  ],
+  "Unity": {
+    "Target": "WindowsLab",
+    "Log": "Reports/UnityBuild-WindowsLab-6755f582ab7e47b2bd30a40c56b5530b.log",
+    "Status": "built",
+    "Editor": "2021.3.6f1",
+    "Receipt": "Game/Builds/build-WindowsLab.json"
+  },
+  "Checks": {
+    "PreparationGuard": "6/6",
+    "ReferenceModified": false,
+    "ConsoleSyncStatus": "3 game files pending before push; registry unchanged",
+    "OrbisWinStaging": "0 blockers",
+    "FtpGreeting": "GoldHEN 220 on 192.168.100.212:2121",
+    "EliteOfferRecords": "20 distinct elite skins map to 20 distinct base classes; HaveBird/HaveClass purchase conditions",
+    "PriceMapping": "x5=100 gold; x50=900 gold; x500=8000 gold"
+  },
+  "Transfer": {
+    "Force": false,
+    "Reason": "3 game files uploaded, 0 removed; FTP SHA-256 readback passed",
+    "TrustSize": false,
+    "Delete": false,
+    "Completed": true
+  },
+  "Gameplay": {
+    "PS4Observed": false,
+    "PricesAndEliteConfirmed": false,
+    "DesktopObserved": false
+  },
+  "PlatformNote": "WindowsLab through experimental Orbis-Win, not a native Unity PS4 build.",
+  "Readback": {
+    "Report": "Reports/ps4-coin-store-fix-verified.json",
+    "Status": "changed-files-profile-and-saved-user-data-verified",
+    "VerifiedBytes": 25096624,
+    "FilesSent": 3,
+    "FilesRemoved": 0,
+    "Backup": "Artifacts/ps4-save-before-coin-store-fix-push.tar.gz",
+    "BackupSHA256": "2f69a80071bc9da0e97a9b3011a3cad0441137378b2562696266056b6d65bf3d",
+    "UserFilesReadBack": 8
+  }
+}

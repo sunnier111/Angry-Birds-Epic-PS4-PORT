@@ -1,0 +1,11 @@
+{
+  "openOrbisRoot": "Toolchains/OpenOrbis-llvm18/OpenOrbis/PS4Toolchain",
+  "llvmToolsDirectory": "C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/PlaybackEngines/WebGLSupport/BuildTools/Emscripten/llvm",
+  "archiveSha256": "3C7CD5BB593CA74FA1C13FD59F3938DC0FC07985167F7275063019E63ABE4526",
+  "compilerVersionObserved": "22.0.0git",
+  "archiveProgramsRun": false,
+  "unityBackendAvailable": false,
+  "nativeCompileAndLinkVerified": true,
+  "nativeVerificationReport": "Reports/native-toolchain-check.json",
+  "nativeRuntimeExecutionVerified": false
+}

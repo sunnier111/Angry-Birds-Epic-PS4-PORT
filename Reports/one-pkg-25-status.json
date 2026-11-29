@@ -1,0 +1,21 @@
+{
+  "GeneratedUtc": "2026-11-28T22:28:00Z",
+  "Status": "implemented-built-uploaded-gameplay-unverified",
+  "UserReport": "Holding L2 made the level info flicker (disappear and reappear); added request to show the L2 hint at the bottom.",
+  "RootCause": "The tooltip was re-evaluated from the current focus every frame. Opening the game's BattleOverlay adds its own buttons to the focus list, so focus left the hotspot and the tooltip was hidden, then shown again.",
+  "Fixes": [
+    "The focused hotspot is stored in infoLevelTarget when L2 is pressed; the tooltip stays open until L2 is physically released, regardless of focus changes.",
+    "Bottom hint for non-character targets now reads 'Stick: Select    X: Confirm    L2: Level info    O: Back    R1: Scene speed'; while held it shows 'L2 held: Level info    Release L2 to close'."
+  ],
+  "StaticChecks": {
+    "UnityBuild": "Reports/build-WindowsLab-fa055f04656046529a74a9147d5e757c.log: built, ExitCode 0, Unity 2021.3.6f1",
+    "PackageValidation": "PkgTool digest and metadata passed; 792 player files"
+  },
+  "Package": {
+    "Path": "Artifacts\\AngryBirdsEpic-PS4-OnePkg-25.pkg",
+    "SHA256": "7AE750C9EDB2C54A5222E35E1CC9933AC727592AC3726758C50B7A69D70076EC",
+    "Bytes": 2143879168,
+    "ConsoleFileSizeConfirmed": true
+  },
+  "PS4HardwareObservation": "Not performed; needs install of v25 and visual check."
+}
