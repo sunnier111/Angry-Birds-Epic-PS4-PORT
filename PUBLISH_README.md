@@ -34,3 +34,12 @@ font/image assets and the decompiled reference project are intentionally exclude
 Experimental. A private single-PKG WindowsLab build has been prepared and launched on
 one PS4. Desktop and hardware test results are recorded in local reports, not in this
 repository.
+
+## Credits and license
+
+Tooling and overlay code in this repository was authored for this port with help from
+the OpenCode agent `hy4-flash-free`; no generative-media assets are included. The
+Angry Birds Epic game code and assets remain under their original terms and are not
+licensed by this repository. The reference project used was the user's own offline
+modified PC decompilation pinned to Unity 2021.3.6f1. Tooling code is offered under the
+MIT license; game assets and third-party SDKs keep their respective licenses.
