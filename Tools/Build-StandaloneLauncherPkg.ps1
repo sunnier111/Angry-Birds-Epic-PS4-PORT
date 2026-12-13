@@ -1,5 +1,7 @@
 [CmdletBinding()]
 param(
+    # Game: player + runtime + profile (no prefix). Setup: prefix + profile (no player).
+    [ValidateSet('Game', 'Setup')][string]$Mode = 'Game',
     [string]$PackagePath,
     [string]$GameBuildPath,
     [string]$IconPath,
@@ -11,8 +13,15 @@ $root = Split-Path $PSScriptRoot -Parent
 $config = Get-Content -LiteralPath (Join-Path $root 'Config\orbis-win.json') -Raw | ConvertFrom-Json
 $runtimePackage = Join-Path $root 'Toolchains\orbis-win-runtime\IV0000-GLDS10043_00-GLDS100430000000.pkg'
 if (!$GameBuildPath) { $GameBuildPath = Join-Path $root 'Game\Builds\WindowsLab' }
-if (!$PackagePath) { $PackagePath = Join-Path $root 'Artifacts\AngryBirdsEpic-PS4-OnePkg.pkg' }
 if (!$PrefixSourcePath) { $PrefixSourcePath = Join-Path $root 'Artifacts\prefix-source' }
+$includePlayer = $Mode -eq 'Game'
+$includePrefix = $Mode -eq 'Setup'
+$title = if ($includePlayer) { 'Angry Birds Epic' } else { 'Epic Port Setup' }
+$titleId = if ($includePlayer) { 'ABEP00001' } else { 'ABEP00002' }
+$contentId = if ($includePlayer) { 'IV0000-ABEP00001_00-ABEPICPORT000001' } else { 'IV0000-ABEP00002_00-ABEPICPORT000002' }
+if (!$PackagePath) {
+    $PackagePath = Join-Path $root $(if ($includePlayer) { 'Artifacts\AngryBirdsEpic-PS4-OnePkg.pkg' } else { 'Artifacts\EpicPort-Setup.pkg' })
+}
 
 $PackagePath = [IO.Path]::GetFullPath($PackagePath)
 $artifacts = [IO.Path]::GetFullPath((Join-Path $root 'Artifacts')).TrimEnd('\') + '\'
@@ -27,56 +36,62 @@ if (!$GameBuildPath.StartsWith([IO.Path]::GetFullPath((Join-Path $root 'Game\Bui
     throw 'The game input must stay under Game\Builds.'
 }
 
-$buildReport = $null
-foreach ($receiptFile in (Get-ChildItem -LiteralPath (Join-Path $root 'Reports') -Filter 'build-WindowsLab-*.json' -File |
-        Sort-Object LastWriteTimeUtc -Descending)) {
-    try { $candidate = Get-Content -LiteralPath $receiptFile.FullName -Raw | ConvertFrom-Json } catch { continue }
-    if ($candidate.Target -eq 'WindowsLab' -and $candidate.Status -eq 'built' -and $candidate.ExitCode -eq 0) {
-        $buildReport = $candidate
-        break
+$playerFiles = @()
+$prefixFiles = @()
+if ($includePlayer) {
+    $buildReport = $null
+    foreach ($receiptFile in (Get-ChildItem -LiteralPath (Join-Path $root 'Reports') -Filter 'build-WindowsLab-*.json' -File |
+            Sort-Object LastWriteTimeUtc -Descending)) {
+        try { $candidate = Get-Content -LiteralPath $receiptFile.FullName -Raw | ConvertFrom-Json } catch { continue }
+        if ($candidate.Target -eq 'WindowsLab' -and $candidate.Status -eq 'built' -and $candidate.ExitCode -eq 0) {
+            $buildReport = $candidate
+            break
+        }
     }
-}
-if (!$buildReport) { throw 'No successful WindowsLab build receipt is available.' }
-if (!(Test-Path -LiteralPath $GameBuildPath -PathType Container)) { throw "WindowsLab build is missing: $GameBuildPath" }
+    if (!$buildReport) { throw 'No successful WindowsLab build receipt is available.' }
+    if (!(Test-Path -LiteralPath $GameBuildPath -PathType Container)) { throw "WindowsLab build is missing: $GameBuildPath" }
 
-$required = @(
-    'EpicPortLab.exe', 'UnityPlayer.dll', 'EpicPortLab_Data\globalgamemanagers',
-    'EpicPortLab_Data\Managed\Assembly-CSharp.dll', 'MonoBleedingEdge\EmbedRuntime\mono-2.0-bdwgc.dll'
-)
-foreach ($relative in $required) {
-    $file = Join-Path $GameBuildPath $relative
-    if (!(Test-Path -LiteralPath $file -PathType Leaf) -or (Get-Item -LiteralPath $file).Length -eq 0) {
-        throw "WindowsLab build is incomplete: $relative"
+    $required = @(
+        'EpicPortLab.exe', 'UnityPlayer.dll', 'EpicPortLab_Data\globalgamemanagers',
+        'EpicPortLab_Data\Managed\Assembly-CSharp.dll', 'MonoBleedingEdge\EmbedRuntime\mono-2.0-bdwgc.dll'
+    )
+    foreach ($relative in $required) {
+        $file = Join-Path $GameBuildPath $relative
+        if (!(Test-Path -LiteralPath $file -PathType Leaf) -or (Get-Item -LiteralPath $file).Length -eq 0) {
+            throw "WindowsLab build is incomplete: $relative"
+        }
     }
+    $playerFiles = @(Get-ChildItem -LiteralPath $GameBuildPath -Recurse -File)
+    if ($playerFiles.Count -lt 700) { throw "Unexpectedly small WindowsLab build: $($playerFiles.Count) files." }
+    $exe = [IO.File]::ReadAllBytes((Join-Path $GameBuildPath 'EpicPortLab.exe'))
+    if ($exe.Length -lt 256 -or $exe[0] -ne 0x4d -or $exe[1] -ne 0x5a) { throw 'EpicPortLab.exe is not a PE file.' }
+    $peOffset = [BitConverter]::ToInt32($exe, 0x3c)
+    if ($peOffset -lt 64 -or $peOffset + 6 -ge $exe.Length -or
+        [BitConverter]::ToUInt16($exe, $peOffset + 4) -ne 0x8664) { throw 'EpicPortLab.exe is not an x86_64 Windows player.' }
 }
-$playerFiles = @(Get-ChildItem -LiteralPath $GameBuildPath -Recurse -File)
-if ($playerFiles.Count -lt 700) { throw "Unexpectedly small WindowsLab build: $($playerFiles.Count) files." }
-$exe = [IO.File]::ReadAllBytes((Join-Path $GameBuildPath 'EpicPortLab.exe'))
-if ($exe.Length -lt 256 -or $exe[0] -ne 0x4d -or $exe[1] -ne 0x5a) { throw 'EpicPortLab.exe is not a PE file.' }
-$peOffset = [BitConverter]::ToInt32($exe, 0x3c)
-if ($peOffset -lt 64 -or $peOffset + 6 -ge $exe.Length -or
-    [BitConverter]::ToUInt16($exe, $peOffset + 4) -ne 0x8664) { throw 'EpicPortLab.exe is not an x86_64 Windows player.' }
 
-$PrefixSourcePath = [IO.Path]::GetFullPath($PrefixSourcePath)
-if (!(Test-Path -LiteralPath $PrefixSourcePath -PathType Container)) {
-    throw "The Wine prefix source is missing: $PrefixSourcePath - run Tools\Pull-ConsolePrefix.ps1 first."
+if ($includePrefix) {
+    $PrefixSourcePath = [IO.Path]::GetFullPath($PrefixSourcePath)
+    if (!(Test-Path -LiteralPath $PrefixSourcePath -PathType Container)) {
+        throw "The Wine prefix source is missing: $PrefixSourcePath - run Tools\Pull-ConsolePrefix.ps1 first."
+    }
+    $prefixRequired = @(
+        'system.reg', 'user.reg', 'userdef.reg', 'dosdevices\.pw-symlinks',
+        'drive_c\windows\system32\ntdll.dll', 'drive_c\windows\syswow64\ntdll.dll',
+        'drive_c\users\prospero'
+    )
+    foreach ($relative in $prefixRequired) {
+        if (!(Test-Path -LiteralPath (Join-Path $PrefixSourcePath $relative))) { throw "The Wine prefix source is incomplete: $relative" }
+    }
+    if (Test-Path -LiteralPath (Join-Path $PrefixSourcePath 'drive_c\Games\EpicPortLab')) {
+        throw 'The prefix source must not carry the player: it ships in the game package.'
+    }
+    if (Test-Path -LiteralPath (Join-Path $PrefixSourcePath 'drive_c\users\prospero\AppData\LocalLow')) {
+        throw 'The prefix source must not carry a player profile or saves.'
+    }
+    $prefixFiles = @(Get-ChildItem -LiteralPath $PrefixSourcePath -Recurse -File)
+    if ($prefixFiles.Count -lt 1000) { throw "Unexpectedly small Wine prefix: $($prefixFiles.Count) files." }
 }
-$prefixRequired = @(
-    'system.reg', 'user.reg', 'userdef.reg', 'dosdevices\.pw-symlinks',
-    'drive_c\windows\system32\ntdll.dll', 'drive_c\windows\syswow64\ntdll.dll',
-    'drive_c\users\prospero'
-)
-foreach ($relative in $prefixRequired) {
-    if (!(Test-Path -LiteralPath (Join-Path $PrefixSourcePath $relative))) { throw "The Wine prefix source is incomplete: $relative" }
-}
-if (Test-Path -LiteralPath (Join-Path $PrefixSourcePath 'drive_c\Games\EpicPortLab')) {
-    throw 'The prefix source must not carry the player: it ships in /app0 and a second copy would double the package.'
-}
-if (Test-Path -LiteralPath (Join-Path $PrefixSourcePath 'drive_c\users\prospero\AppData\LocalLow')) {
-    throw 'The prefix source must not carry a player profile or saves.'
-}
-$prefixFiles = @(Get-ChildItem -LiteralPath $PrefixSourcePath -Recurse -File)
-if ($prefixFiles.Count -lt 1000) { throw "Unexpectedly small Wine prefix: $($prefixFiles.Count) files." }
 
 $sdk = Join-Path $root 'Toolchains\OpenOrbis-llvm18\OpenOrbis\PS4Toolchain'
 $tools = & (Join-Path $PSScriptRoot 'Get-OpenOrbisTools.ps1') -SdkRoot $sdk
@@ -96,8 +111,6 @@ if ((Get-FileHash -LiteralPath $runtimePackage -Algorithm SHA256).Hash.ToLowerIn
     throw 'Orbis-Win package hash differs from the pinned release.'
 }
 
-$titleId = 'ABEP00001'
-$contentId = 'IV0000-ABEP00001_00-ABEPICPORT000001'
 $stage = Join-Path $root ('Artifacts\AngryBirdsEpic-OnePkgBuild-' + [DateTime]::UtcNow.ToString('yyyyMMdd-HHmmss'))
 if (Test-Path -LiteralPath $stage) { throw "Refusing to overwrite build stage: $stage" }
 $gameRoot = Join-Path $stage 'EpicPortLab'
@@ -134,21 +147,30 @@ try {
     Invoke-PkgTool @('pkg_makegp4', $runtimePackage, $stage)
     if (!(Test-Path -LiteralPath $gp4) -or !(Test-Path -LiteralPath (Join-Path $stage 'eboot.bin'))) { throw 'Could not extract the Orbis-Win package project.' }
 
-    Move-Item -LiteralPath (Join-Path $stage 'eboot.bin') -Destination $runtimePath
-    [IO.Directory]::CreateDirectory($gameRoot) | Out-Null
-    foreach ($file in $playerFiles) {
-        $relative = $file.FullName.Substring($GameBuildPath.Length + 1)
-        $destination = Join-Path $gameRoot $relative
-        [IO.Directory]::CreateDirectory((Split-Path $destination -Parent)) | Out-Null
-        Copy-Item -LiteralPath $file.FullName -Destination $destination
+    if ($includePlayer) {
+        Move-Item -LiteralPath (Join-Path $stage 'eboot.bin') -Destination $runtimePath
+        [IO.Directory]::CreateDirectory($gameRoot) | Out-Null
+        foreach ($file in $playerFiles) {
+            $relative = $file.FullName.Substring($GameBuildPath.Length + 1)
+            $destination = Join-Path $gameRoot $relative
+            [IO.Directory]::CreateDirectory((Split-Path $destination -Parent)) | Out-Null
+            Copy-Item -LiteralPath $file.FullName -Destination $destination
+        }
+    } else {
+        # The setup package runs this launcher only, so the extracted runtime eboot and its
+        # 414 MB Wine payload are dropped instead of shipped twice.
+        Remove-Item -LiteralPath (Join-Path $stage 'eboot.bin') -Force
+        Remove-Item -LiteralPath (Join-Path $stage 'win') -Recurse -Force
     }
-    $prefixStage = Join-Path $stage 'prefix'
-    [IO.Directory]::CreateDirectory($prefixStage) | Out-Null
-    foreach ($file in $prefixFiles) {
-        $relative = $file.FullName.Substring($PrefixSourcePath.Length + 1)
-        $destination = Join-Path $prefixStage $relative
-        [IO.Directory]::CreateDirectory((Split-Path $destination -Parent)) | Out-Null
-        Copy-Item -LiteralPath $file.FullName -Destination $destination
+    if ($includePrefix) {
+        $prefixStage = Join-Path $stage 'prefix'
+        [IO.Directory]::CreateDirectory($prefixStage) | Out-Null
+        foreach ($file in $prefixFiles) {
+            $relative = $file.FullName.Substring($PrefixSourcePath.Length + 1)
+            $destination = Join-Path $prefixStage $relative
+            [IO.Directory]::CreateDirectory((Split-Path $destination -Parent)) | Out-Null
+            Copy-Item -LiteralPath $file.FullName -Destination $destination
+        }
     }
     [IO.Directory]::CreateDirectory((Split-Path $profilePath -Parent)) | Out-Null
     $profileText = @'
@@ -236,12 +258,12 @@ options = escape
         throw 'The package icon must be opaque RGB at 512x512.'
     }
 
-    Invoke-PkgTool @('sfo_setentry', $sfo, 'TITLE', '--type', 'Utf8', '--maxsize', '128', '--value', 'Angry Birds Epic')
+    Invoke-PkgTool @('sfo_setentry', $sfo, 'TITLE', '--type', 'Utf8', '--maxsize', '128', '--value', $title)
     Invoke-PkgTool @('sfo_setentry', $sfo, 'TITLE_ID', '--type', 'Utf8', '--maxsize', '12', '--value', $titleId)
     Invoke-PkgTool @('sfo_setentry', $sfo, 'CONTENT_ID', '--type', 'Utf8', '--maxsize', '48', '--value', $contentId)
     Invoke-PkgTool @('sfo_setentry', $sfo, 'APP_VER', '--type', 'Utf8', '--maxsize', '8', '--value', '01.00')
     $sfoText = @(Invoke-PkgTool @('sfo_listentries', $sfo)) -join "`n"
-    foreach ($expected in @($titleId, $contentId, 'Angry Birds Epic')) { if (!$sfoText.Contains($expected)) { throw "SFO is missing $expected" } }
+    foreach ($expected in @($titleId, $contentId, $title)) { if (!$sfoText.Contains($expected)) { throw "SFO is missing $expected" } }
 
     $xml = [Xml.XmlDocument]::new()
     $xml.PreserveWhitespace = $true
@@ -255,10 +277,12 @@ options = escape
     if (!$runtimeEntry) { throw 'The extracted runtime GP4 has no eboot entry.' }
     $runtimeEntry.SetAttribute('orig_path', 'eboot.bin')
     $runtimeEntry.SetAttribute('targ_path', 'eboot.bin')
-    $runtimePayload = $xml.CreateElement('file')
-    $runtimePayload.SetAttribute('targ_path', 'orbiswin_runtime.elf')
-    $runtimePayload.SetAttribute('orig_path', 'orbiswin_runtime.elf')
-    [void]$filesNode.AppendChild($runtimePayload)
+    if ($includePlayer) {
+        $runtimePayload = $xml.CreateElement('file')
+        $runtimePayload.SetAttribute('targ_path', 'orbiswin_runtime.elf')
+        $runtimePayload.SetAttribute('orig_path', 'orbiswin_runtime.elf')
+        [void]$filesNode.AppendChild($runtimePayload)
+    }
     foreach ($file in $playerFiles) {
         $relative = 'EpicPortLab/' + $file.FullName.Substring($GameBuildPath.Length + 1).Replace('\', '/')
         $entry = $xml.CreateElement('file')
@@ -280,7 +304,16 @@ options = escape
 
     $rootDirectory = $xml.SelectSingleNode('/psproject/rootdir')
     if (!$rootDirectory) { throw 'The extracted runtime GP4 has no directory table.' }
-    foreach ($name in @('EpicPortLab', 'prefix', 'profiles')) {
+    if (!$includePlayer) {
+        # The setup package does not run the runtime, so its 414 MB Wine payload is dropped.
+        foreach ($entry in @($filesNode.SelectNodes("file[starts-with(@targ_path,'win/')]"))) { [void]$filesNode.RemoveChild($entry) }
+        $winDirectory = $rootDirectory.SelectSingleNode("dir[@targ_name='win']")
+        if ($winDirectory) { [void]$rootDirectory.RemoveChild($winDirectory) }
+    }
+    $directories = @('profiles')
+    if ($includePlayer) { $directories = @('EpicPortLab') + $directories }
+    if ($includePrefix) { $directories = @('prefix') + $directories }
+    foreach ($name in $directories) {
         if ($rootDirectory.SelectSingleNode("dir[@targ_name='$name']")) { throw "Unexpected existing GP4 directory: $name" }
         $node = $xml.CreateElement('dir')
         $node.SetAttribute('targ_name', $name)
@@ -312,48 +345,56 @@ $gp4Count = $xml.SelectNodes('/psproject/files/file').Count
 $report = [ordered]@{
     GeneratedUtc = [DateTime]::UtcNow.ToString('o')
     Status = 'created-static-validation-passed-hardware-unverified'
+    Mode = $Mode
     Package = $PackagePath
     Bytes = (Get-Item -LiteralPath $PackagePath).Length
     SHA256 = (Get-FileHash -LiteralPath $PackagePath -Algorithm SHA256).Hash
-    Title = 'Angry Birds Epic'
+    Title = $title
     TitleId = $titleId
     ContentId = $contentId
     GameFiles = $playerFiles.Count
     IconSource = $IconPath
     IconSHA256 = (Get-FileHash -LiteralPath $IconPath -Algorithm SHA256).Hash
-    RuntimeBundled = $true
-    GameBundled = $true
-    EmbeddedRuntimeEntry = '/app0/orbiswin_runtime.elf'
-    LaunchTarget = '/app0/EpicPortLab/EpicPortLab.exe'
-    LaunchArguments = @('profile=epic-port-bundled')
+    RuntimeBundled = $includePlayer
+    GameBundled = $includePlayer
+    PrefixBundled = $includePrefix
+    PrefixFiles = $prefixFiles.Count
+    PrefixPayloadBytes = ($prefixFiles | Measure-Object -Property Length -Sum).Sum
+    PrefixSource = if ($includePrefix) { $PrefixSourcePath } else { $null }
+    EmbeddedRuntimeEntry = if ($includePlayer) { '/app0/orbiswin_runtime.elf' } else { $null }
+    LaunchTarget = if ($includePlayer) { '/app0/EpicPortLab/EpicPortLab.exe' } else { $null }
+    LaunchArguments = if ($includePlayer) { @('profile=epic-port-bundled') } else { @() }
     ManifestEntries = $gp4Count
     PackageTool = $pkgToolOrigin
     PackageToolPath = $pkgTool
     RequiresInstalledOrbisWinApp = $false
-    RequiresExistingProfileAndWinePrefix = $false
-    PrefixBundled = $true
-    PrefixFiles = $prefixFiles.Count
-    PrefixPayloadBytes = ($prefixFiles | Measure-Object -Property Length -Sum).Sum
-    PrefixSource = $PrefixSourcePath
+    RequiresExistingProfileAndWinePrefix = !$includePrefix
     ProfileBundled = $true
-    BootstrapExtractsPrefix = '/app0/prefix -> /data/prospero-win/prefixes/epic-port-lab (first launch only, never overwrites an existing prefix)'
+    BootstrapExtractsPrefix = '/app0/prefix -> /data/prospero-win/prefixes/epic-port-lab (present only in the Setup package; never overwrites an existing prefix)'
     BootstrapInstallsProfile = '/app0/profiles/epic-port-bundled.profile -> /data/prospero-win/profiles/epic-port-bundled.profile (only when missing)'
     RequiredConsoleProfile = '/data/prospero-win/profiles/epic-port-bundled.profile'
     ProfileFileForConsole = $profilePath
     ProfileSHA256 = (Get-FileHash -LiteralPath $profilePath -Algorithm SHA256).Hash
     RequiredConsolePrefix = '/data/prospero-win/prefixes/epic-port-lab'
     ExistingGamePrefixIsReused = $true
-    UsesZDriveApp0Path = $true
+    UsesZDriveApp0Path = $includePlayer
     UnityBuild = 'WindowsLab Mono x86_64; not a native PS4 Unity build'
     PackageValidation = 'PkgTool PKG digest and required outer metadata checks passed'
     HardwareLaunchVerified = $false
-    Limitations = @(
-        'The bundle embeds the Windows player, the Orbis-Win runtime, the Wine prefix and the runtime profile; it does not install a separate Orbis-Win app.',
-        'The prefix is unpacked from /app0 into /data/prospero-win/prefixes/epic-port-lab on first launch, which writes outside the application sandbox. An existing prefix is left untouched, so saves survive reinstall and update.',
-        'The bundled prefix carries no player profile or saves, and no drive_c/Games copy of the player.',
-        'The bootstrap uses sceSystemServiceLoadExec to run the embedded runtime SELF. A PS4 launch test is required to verify this chain, the prefix unpack and the Z:\app0 game path.'
-    )
+    Limitations = if ($includePlayer) {
+        @(
+            'The game package embeds the Windows player, the Orbis-Win runtime and the runtime profile, but no Wine prefix; the setup package installs that.',
+            'The bootstrap uses sceSystemServiceLoadExec to run the embedded runtime SELF. A PS4 launch test is required to verify this chain and the Z:\app0 game path.'
+        )
+    } else {
+        @(
+            'The setup package carries the Wine prefix and the runtime profile only; it ships no player and no runtime and returns to the XMB when done.',
+            'Its launcher unpacks the prefix into /data/prospero-win/prefixes/epic-port-lab, which writes outside the application sandbox. An existing prefix is left untouched, so saves survive reinstall.',
+            'The bundled prefix carries no player profile or saves, and no drive_c/Games copy of the player.',
+            'A PS4 run is required to verify the prefix unpack and the profile install.'
+        )
+    }
 }
-$reportPath = Join-Path $root 'Reports\one-pkg-game-build.json'
+$reportPath = Join-Path $root $(if ($includePlayer) { 'Reports\one-pkg-game-build.json' } else { 'Reports\setup-pkg-build.json' })
 $report | ConvertTo-Json -Depth 6 | Set-Content -LiteralPath $reportPath -Encoding utf8
 $report | ConvertTo-Json -Depth 6

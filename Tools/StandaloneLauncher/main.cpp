@@ -23,6 +23,8 @@ constexpr const char* kPrefixVersion = "epic-port-lab-29";
 constexpr const char* kProfileSource = "/app0/profiles/epic-port-bundled.profile";
 constexpr const char* kProfileDirectory = "/data/prospero-win/profiles";
 constexpr const char* kProfileTarget = "/data/prospero-win/profiles/epic-port-bundled.profile";
+// Absent in the setup package, which only unpacks state for the game package.
+constexpr const char* kRuntime = "/app0/orbiswin_runtime.elf";
 constexpr size_t kMaxPath = 900;
 constexpr size_t kCopyBuffer = 64 * 1024;
 
@@ -235,7 +237,14 @@ int main(int argc, char* argv[])
     sceKernelDebugOutText(0, "[ABEP] one-pkg bootstrap entered\n");
 
     materialize_profile();
-    materialize_prefix();
+    const bool prefixReady = materialize_prefix();
+
+    if (!file_exists(kRuntime)) {
+        sceKernelDebugOutText(0, prefixReady
+                                     ? "[ABEP] setup complete: no runtime in this package, exiting\n"
+                                     : "[ABEP] setup incomplete: no runtime in this package, exiting\n");
+        return 0;
+    }
 
     const char* runtimeArguments[kMaxArguments + 1]{};
     const size_t count = build_runtime_arguments(argc, argv, runtimeArguments);
@@ -245,7 +254,7 @@ int main(int argc, char* argv[])
     }
 
     sceKernelDebugOutText(0, "[ABEP] handing off to /app0/orbiswin_runtime.elf\n");
-    const int32_t result = sceSystemServiceLoadExec("/app0/orbiswin_runtime.elf", runtimeArguments);
+    const int32_t result = sceSystemServiceLoadExec(kRuntime, runtimeArguments);
 
     sceKernelDebugOutText(0, "[ABEP] LoadExec returned 0x%08x (%d)\n",
                           static_cast<unsigned int>(result), static_cast<int>(result));

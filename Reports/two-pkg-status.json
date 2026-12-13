@@ -1,0 +1,43 @@
+{
+  "GeneratedUtc": "2026-12-13T23:05:00Z",
+  "Status": "implemented-built-validated-hardware-unverified",
+  "Decision": "The single 2.4 GB package was split into two. The player plus the orbis-win runtime already fill GitHub's 2 GiB release-asset limit, so the Wine prefix cannot travel in the same file.",
+  "Packages": [
+    {
+      "Role": "Game",
+      "Path": "Artifacts\\AngryBirdsEpic-PS4-Game.pkg",
+      "Title": "Angry Birds Epic",
+      "TitleId": "ABEP00001",
+      "ContentId": "IV0000-ABEP00001_00-ABEPICPORT000001",
+      "Bytes": 2143879168,
+      "SHA256": "7D4647D85B5D0D25A44BCD1E138DB15AF3A834F926C16E49425F65FFD816FFF9",
+      "Payload": "player 792 files, embedded orbis-win runtime, runtime profile",
+      "Validation": "PkgTool pkg_validate exit 0, header and content digests OK"
+    },
+    {
+      "Role": "Setup",
+      "Path": "Artifacts\\EpicPort-Setup.pkg",
+      "Title": "Epic Port Setup",
+      "TitleId": "ABEP00002",
+      "ContentId": "IV0000-ABEP00002_00-ABEPICPORT000002",
+      "Bytes": 471924736,
+      "SHA256": "A2B2EC560A170F08BAEAAE448C65D7210A1E74ED70C6D6ED26943FF7121C5F09",
+      "Payload": "Wine prefix 1815 files / 362 805 213 B, runtime profile, no player and no runtime",
+      "Validation": "PkgTool pkg_validate exit 0, header and content digests OK"
+    }
+  ],
+  "Bootstrap": {
+    "Shared": "Tools/StandaloneLauncher/main.cpp, one binary in both packages",
+    "Setup": "unpacks /app0/prefix into /data/prospero-win/prefixes/.epic-port-lab.tmp, renames it to epic-port-lab, writes the .abep-bundled marker, installs the profile when missing, then exits because /app0 has no orbiswin_runtime.elf",
+    "Game": "no /app0/prefix, so nothing to unpack; installs the profile when missing and hands over to the embedded runtime",
+    "Safety": "An existing prefix is never modified, so saves survive reinstall; a prefix is renamed into place only after every file copied."
+  },
+  "StaticChecks": {
+    "PowerShellParser": "Tools/Build-StandaloneLauncherPkg.ps1 and Tools/Install-Port.ps1 parse clean",
+    "BootstrapCompileLink": "orbis-clang and ld exit 0",
+    "PackageValidation": "both packages: pkg_validate exit 0",
+    "RequirementsCheck": "both packages are below the 2 GiB release-asset limit (game by 3.6 MB)"
+  },
+  "BugFoundAndFixed": "The first setup build reused the game's title id and content id because a hardcoded pair survived the Mode refactor; installing it would have replaced the game. Removed, rebuilt, and the SFO now reports TITLE_ID ABEP00002.",
+  "PS4HardwareObservation": "Not performed. Nothing here proves that the setup app writes the prefix, that the profile install works on a console, or that the game tile starts afterwards."
+}

@@ -1,9 +1,8 @@
 #requires -Version 5.1
 <#
-Uploads the port to a PS4 running GoldHEN's FTP server and verifies the transfer.
-Does not install the package: the console's package installer still has to be confirmed
-on screen. The package carries the Wine prefix and the runtime profile, so nothing else
-has to be placed on the console.
+Uploads the two port packages to a PS4 running GoldHEN's FTP server and verifies both
+transfers. Does not install them: the console's package installer still has to be confirmed
+on screen, and the setup app has to be started once before the game.
 
   .\Tools\Install-Port.ps1 -ConsoleHost 192.168.100.212
 #>
@@ -11,24 +10,31 @@ has to be placed on the console.
 param(
     [Parameter(Mandatory)][string]$ConsoleHost,
     [int]$FtpPort = 2121,
-    [string]$PackagePath,
+    [string[]]$PackagePath,
     [switch]$SkipHashCheck
 )
 
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent
-if (!$PackagePath) { $PackagePath = Join-Path $root 'Artifacts\AngryBirdsEpic-PS4-OnePkg-30.pkg' }
-
-$expected = @{
-    'AngryBirdsEpic-PS4-OnePkg-30.pkg' = 'AB5E80DECFED17EAF593563C12466C4B47FC7A83831673A5DC0650FBE26369B6'
+if (!$PackagePath) {
+    $PackagePath = @(
+        (Join-Path $root 'Artifacts\AngryBirdsEpic-PS4-Game.pkg'),
+        (Join-Path $root 'Artifacts\EpicPort-Setup.pkg')
+    )
 }
 
-if (!(Test-Path -LiteralPath $PackagePath -PathType Leaf)) { throw "Missing local file: $PackagePath" }
-$pkgName = Split-Path $PackagePath -Leaf
-if (!$SkipHashCheck -and $expected.ContainsKey($pkgName)) {
-    Write-Host "Hashing $pkgName ..."
-    $actual = (Get-FileHash -LiteralPath $PackagePath -Algorithm SHA256).Hash
-    if ($actual -ne $expected[$pkgName]) { throw "SHA-256 mismatch for $pkgName`: $actual" }
+$expected = @{
+    'AngryBirdsEpic-PS4-Game.pkg' = '7D4647D85B5D0D25A44BCD1E138DB15AF3A834F926C16E49425F65FFD816FFF9'
+    'EpicPort-Setup.pkg'          = 'A2B2EC560A170F08BAEAAE448C65D7210A1E74ED70C6D6ED26943FF7121C5F09'
+}
+
+foreach ($file in $PackagePath) {
+    if (!(Test-Path -LiteralPath $file -PathType Leaf)) { throw "Missing local file: $file" }
+    $name = Split-Path $file -Leaf
+    if ($SkipHashCheck -or !$expected.ContainsKey($name)) { continue }
+    Write-Host "Hashing $name ..."
+    $actual = (Get-FileHash -LiteralPath $file -Algorithm SHA256).Hash
+    if ($actual -ne $expected[$name]) { throw "SHA-256 mismatch for $name`: $actual" }
     Write-Host '  digest OK'
 }
 
@@ -59,7 +65,7 @@ function Send-FtpFile([string]$LocalPath, [string]$RemotePath) {
             $stream.Write($buffer, 0, $read)
             $sent += $read
             if ($sent -ge $next) {
-                Write-Host ("  {0,6:N0} / {1:N0} MB" -f ($sent / 1MB), ($size / 1MB))
+                Write-Host (("  {0,6:N0} / {1:N0} MB") -f ($sent / 1MB), ($size / 1MB))
                 $next = $sent + 128MB
             }
         }
@@ -81,16 +87,19 @@ function Get-RemoteSize([string]$RemotePath) {
 }
 
 Write-Host "Console: ftp://${ConsoleHost}:$FtpPort"
-Write-Host "Package: $pkgName"
-$sent = Send-FtpFile $PackagePath "/data/pkg/$pkgName"
-$remote = Get-RemoteSize "/data/pkg/$pkgName"
-if ($remote -ne $sent) { throw "Package size on console ($remote) differs from uploaded bytes ($sent)" }
-Write-Host "  on console: $remote bytes"
+foreach ($file in $PackagePath) {
+    $name = Split-Path $file -Leaf
+    Write-Host "Package: $name"
+    $sent = Send-FtpFile $file "/data/pkg/$name"
+    $remote = Get-RemoteSize "/data/pkg/$name"
+    if ($remote -ne $sent) { throw "Size of $name on console ($remote) differs from uploaded bytes ($sent)" }
+    Write-Host "  on console: $remote bytes"
+}
 
 Write-Host ''
-Write-Host 'The package is on the console. Finish on the PS4:'
-Write-Host '  Settings > Debug Settings > Game > Package Installer > Angry Birds Epic > Install'
-Write-Host '  Then start the "Angry Birds Epic" tile from the XMB.'
-Write-Host ''
-Write-Host 'The first start unpacks the bundled Wine prefix (about 350 MB) and installs the'
-Write-Host 'profile before the game opens; later starts go straight to the game.'
+Write-Host 'Both packages are on the console. Finish on the PS4, in this order:'
+Write-Host '  1. Settings > Debug Settings > Game > Package Installer > Epic Port Setup > Install'
+Write-Host '  2. Start the "Epic Port Setup" tile once and wait for it to return to the XMB.'
+Write-Host '     It unpacks the Wine prefix and installs the runtime profile.'
+Write-Host '  3. Settings > Debug Settings > Game > Package Installer > Angry Birds Epic > Install'
+Write-Host '  4. Start the "Angry Birds Epic" tile.'

@@ -29,7 +29,7 @@ Preparation, Unity build and PKG packaging are scripted and repeatable
 - `Game/` — the adapted Unity project: game scripts, assets and the prepared WindowsLab player.
 - `Tests/` — host-side checks for pointer, input bridge, storage, profile lifecycle,
   local assets, localization flow and Unity API compile.
-- `Artifacts/` — the current PS4 package `AngryBirdsEpic-PS4-OnePkg-30.pkg` and build metadata.
+- `Artifacts/` — build metadata; the packages themselves are release assets (see **Install on a console**).
 - `Reports/` — exact verification records, including failures.
 - `docs/` — handoff notes, route analysis, console run procedure.
 - `graphify-out/` — knowledge graph of the project and its route report.
@@ -41,9 +41,9 @@ Preparation, Unity build and PKG packaging are scripted and repeatable
 - An offline reference copy of the game used to produce `Game/`
   (this repository does not ship that reference).
 - The OpenOrbis toolchain and the orbis-win runtime (not included; supply your own).
-- A PS4 with GoldHEN, plus FTP for transferring the package.
-- The Wine prefix is not a requirement of your own: the package carries one and unpacks it
-  on first launch. Building that package needs a prefix to pack, which
+- A PS4 with GoldHEN, plus FTP for transferring the packages.
+- The Wine prefix is not a requirement of your own: the setup package carries one and
+  installs it once. Building that package needs a prefix to pack, which
   `Tools/Pull-ConsolePrefix.ps1` copies from a console that already has one.
 
 ## Build
@@ -53,29 +53,36 @@ Preparation, Unity build and PKG packaging are scripted and repeatable
 dotnet run --project Tests/PointerTests
 .\Tools\Build-Port.ps1 -Target WindowsLab -UnityEditorPath <Unity 2021.3.6f1 Editor>
 .\Tools\Pull-ConsolePrefix.ps1 -ConsoleHost <CONSOLE_IP>
-.\Tools\Build-StandaloneLauncherPkg.ps1 -PackagePath Artifacts\AngryBirdsEpic-PS4-OnePkg.pkg
+.\Tools\Build-StandaloneLauncherPkg.ps1 -Mode Game  -PackagePath Artifacts\AngryBirdsEpic-PS4-Game.pkg
+.\Tools\Build-StandaloneLauncherPkg.ps1 -Mode Setup -PackagePath Artifacts\EpicPort-Setup.pkg
 ```
 
 `Prepare-Port` refuses to overwrite foreign edits in adapted files and is idempotent.
 The PKG builder writes `launcher.oelf` separately, asserts the SELF magic of `eboot.bin`
-and validates the package with `PkgTool`.
+and validates the package with `PkgTool`. Both modes share one launcher: it unpacks
+whatever state the package carries, then starts the runtime if the package has one.
 
 ## Install on a console
 
-One package, no console preparation: `AngryBirdsEpic-PS4-OnePkg-30.pkg` carries the
-player, the orbis-win runtime, a complete Wine prefix and the runtime profile. On its first
-launch the launcher unpacks the prefix to `/data/prospero-win/prefixes/epic-port-lab` and
-installs the profile, then starts the game. An existing prefix is left alone, so saves
+Two packages, no console preparation:
+
+| Package | What it installs |
+|---------|------------------|
+| `EpicPort-Setup.pkg` (`ABEP00002`, 472 MB) | the Wine prefix and the runtime profile, unpacked to `/data/prospero-win/` when the tile is started once |
+| `AngryBirdsEpic-PS4-Game.pkg` (`ABEP00001`, 2 143 879 168 B) | the player, the orbis-win runtime and the profile |
+
+They are separate because the player plus the runtime already fill a 2 GiB release asset;
+the setup package carries the prefix instead. An existing prefix is left alone, so saves
 survive a reinstall.
 
 ```powershell
-.\Tools\Install-Port.ps1 -ConsoleHost 192.168.100.212 -PackagePath Artifacts\AngryBirdsEpic-PS4-OnePkg-30.pkg
+.\Tools\Install-Port.ps1 -ConsoleHost 192.168.100.212
 ```
 
-That checks the SHA-256, uploads the PKG to `/data/pkg/` and verifies the size on the
-console. What it cannot do is press buttons: confirm the install in
-**Debug Settings → Game → Package Installer**, then start the tile. Step-by-step, with
-troubleshooting, in **[docs/INSTALL.md](docs/INSTALL.md)**.
+That checks both SHA-256 values, uploads both packages to `/data/pkg/` and verifies their
+size on the console. What it cannot do is press buttons: install both in
+**Debug Settings → Game → Package Installer**, start the setup tile once, then start the
+game. Step-by-step, with troubleshooting, in **[docs/INSTALL.md](docs/INSTALL.md)**.
 
 ## Console navigation
 
@@ -94,7 +101,7 @@ Separate statements, because they are separate facts:
 | Static checks | Passing: preparation guard 6/6, PKG digest and metadata, FTP read-back |
 | Unity import/compilation | Passing on 2021.3.6f1 (build log in `Reports/`) |
 | Desktop play testing | Performed on WindowsLab for navigation, shop, elixirs, outlines |
-| PS4 build | Built: single PKG, 2 574 712 832 bytes, prefix and profile included |
+| PS4 build | Built: game package 2 143 879 168 B + setup package 471 924 736 B, both digest-validated |
 | PS4 hardware observation | Partial: installs, launches, navigation works; several newer features not yet confirmed on hardware |
 
 Known gaps: two Asian localizations have 5603 entries versus 5662 in the Western ones and

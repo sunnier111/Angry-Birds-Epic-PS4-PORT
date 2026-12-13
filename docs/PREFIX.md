@@ -12,9 +12,8 @@ It is built once on a Linux x86_64 host with the orbis-win tooling, then pushed 
 Two things need it:
 
 - a console that already runs the port the older way, where the prefix lives on the console
-  and the package only adds the player and the runtime;
-- building the current single-file package, which packs a copy of the prefix and unpacks it
-  on first launch.
+  and the game package only adds the player and the runtime;
+- building the setup package, which carries a copy of the prefix and installs it once.
 
 This page is the procedure actually used for this port; `Artifacts/prepare-epic-prefix.sh`
 is the executable version of steps 2–4 and stays authoritative if the two ever disagree.
