@@ -30,8 +30,8 @@ orbis-win deployment of this game created:
 /data/prospero-win/prefixes/epic-port-lab
 ```
 
-That prefix is built with the orbis-win (prospero-win) tooling — see the prefix push and
-read-back procedure in `docs/HANDOFF.md` — and it holds the game's own profile/save data.
+That prefix is built with the orbis-win (prospero-win) tooling — full procedure in
+**[docs/PREFIX.md](docs/PREFIX.md)** — and it holds the game's own profile/save data.
 Installing or reinstalling the PKG does not overwrite it, which is exactly why your
 existing progress survives an update. If you have no such prefix, this package cannot
 start: create the prefix with the orbis-win tooling first.
