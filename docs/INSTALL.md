@@ -4,6 +4,10 @@ Step-by-step for the release package `AngryBirdsEpic-PS4-OnePkg-29.pkg` (title I
 `ABEP00001`). Read the whole page once: the package needs two things that are **not**
 inside it — a Wine prefix and the profile file — and it will not start without them.
 
+Fast path: `.\Tools\Install-Port.ps1 -ConsoleHost <CONSOLE_IP>` performs steps 1–3 below
+(hash check, PKG upload, profile upload) and verifies both files on the console. Steps 4–6
+are on the console itself and in this document.
+
 This is a homebrew deployment on a console you own. Nothing here is a Sony-sanctioned
 install path, and no step has been verified on more than the one console used for
 development.

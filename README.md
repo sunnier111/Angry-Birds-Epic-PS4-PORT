@@ -62,9 +62,18 @@ and validates the package with `PkgTool`.
 
 Step-by-step instructions, including the two prerequisites that are not inside the package
 (a Wine prefix and the bundled profile), are in **[docs/INSTALL.md](docs/INSTALL.md)**.
-Short version: upload the PKG to `/data/pkg`, put `Artifacts/epic-port-bundled.profile` in
-`/data/prospero-win/profiles/`, install through **Debug Settings → Game → Package
-Installer**, then start the `Angry Birds Epic` tile on the XMB.
+
+One command does the transfer and the verification:
+
+```powershell
+.\Tools\Install-Port.ps1 -ConsoleHost 192.168.100.212
+```
+
+It checks the package SHA-256, uploads the PKG to `/data/pkg/`, uploads
+`Artifacts/epic-port-bundled.profile` to `/data/prospero-win/profiles/`, and compares the
+size of both files on the console with what it sent. What it cannot do is press buttons:
+confirm the install in **Debug Settings → Game → Package Installer** and start the tile.
+The Wine prefix still has to exist (see [docs/PREFIX.md](docs/PREFIX.md)).
 
 ## Console navigation
 
