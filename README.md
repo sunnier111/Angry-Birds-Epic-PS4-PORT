@@ -58,6 +58,14 @@ dotnet run --project Tests/PointerTests
 The PKG builder writes `launcher.oelf` separately, asserts the SELF magic of `eboot.bin`
 and validates the package with `PkgTool`.
 
+## Install on a console
+
+Step-by-step instructions, including the two prerequisites that are not inside the package
+(a Wine prefix and the bundled profile), are in **[docs/INSTALL.md](docs/INSTALL.md)**.
+Short version: upload the PKG to `/data/pkg`, put `Artifacts/epic-port-bundled.profile` in
+`/data/prospero-win/profiles/`, install through **Debug Settings → Game → Package
+Installer**, then start the `Angry Birds Epic` tile on the XMB.
+
 ## Console navigation
 
 Focus-based navigation replaces the mouse: direction keys move focus between birds, pigs,

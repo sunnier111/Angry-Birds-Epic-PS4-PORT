@@ -157,6 +157,8 @@ l2 = h
 options = escape
 '@
     [IO.File]::WriteAllText($profilePath, $profileText.Trim() + "`n", [Text.UTF8Encoding]::new($false))
+    # Same file the install guide tells users to upload; keep the shipped copy in sync.
+    Copy-Item -LiteralPath $profilePath -Destination (Join-Path $root 'Artifacts\epic-port-bundled.profile') -Force
 
     $compile = @('--target=x86_64-pc-freebsd12-elf', '-std=c++17', '-Oz', '-fPIC', '-funwind-tables',
         '-ffunction-sections', '-fdata-sections', '-c',
