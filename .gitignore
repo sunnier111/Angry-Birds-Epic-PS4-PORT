@@ -8,3 +8,9 @@
 /.dotnet/
 **/__pycache__/
 pasted-context-1.txt
+
+# Pulled console prefix and packaging stages are inputs and build output, not source.
+/Artifacts/prefix-source/
+/Artifacts/AngryBirdsEpic-OnePkgBuild-*/
+# 2.5 GB with the prefix inside: over GitHub's 2 GiB LFS and release-asset limits.
+/Artifacts/AngryBirdsEpic-PS4-OnePkg-30.pkg

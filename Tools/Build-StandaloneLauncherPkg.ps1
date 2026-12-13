@@ -2,7 +2,8 @@
 param(
     [string]$PackagePath,
     [string]$GameBuildPath,
-    [string]$IconPath
+    [string]$IconPath,
+    [string]$PrefixSourcePath
 )
 
 $ErrorActionPreference = 'Stop'
@@ -11,6 +12,7 @@ $config = Get-Content -LiteralPath (Join-Path $root 'Config\orbis-win.json') -Ra
 $runtimePackage = Join-Path $root 'Toolchains\orbis-win-runtime\IV0000-GLDS10043_00-GLDS100430000000.pkg'
 if (!$GameBuildPath) { $GameBuildPath = Join-Path $root 'Game\Builds\WindowsLab' }
 if (!$PackagePath) { $PackagePath = Join-Path $root 'Artifacts\AngryBirdsEpic-PS4-OnePkg.pkg' }
+if (!$PrefixSourcePath) { $PrefixSourcePath = Join-Path $root 'Artifacts\prefix-source' }
 
 $PackagePath = [IO.Path]::GetFullPath($PackagePath)
 $artifacts = [IO.Path]::GetFullPath((Join-Path $root 'Artifacts')).TrimEnd('\') + '\'
@@ -54,6 +56,27 @@ if ($exe.Length -lt 256 -or $exe[0] -ne 0x4d -or $exe[1] -ne 0x5a) { throw 'Epic
 $peOffset = [BitConverter]::ToInt32($exe, 0x3c)
 if ($peOffset -lt 64 -or $peOffset + 6 -ge $exe.Length -or
     [BitConverter]::ToUInt16($exe, $peOffset + 4) -ne 0x8664) { throw 'EpicPortLab.exe is not an x86_64 Windows player.' }
+
+$PrefixSourcePath = [IO.Path]::GetFullPath($PrefixSourcePath)
+if (!(Test-Path -LiteralPath $PrefixSourcePath -PathType Container)) {
+    throw "The Wine prefix source is missing: $PrefixSourcePath - run Tools\Pull-ConsolePrefix.ps1 first."
+}
+$prefixRequired = @(
+    'system.reg', 'user.reg', 'userdef.reg', 'dosdevices\.pw-symlinks',
+    'drive_c\windows\system32\ntdll.dll', 'drive_c\windows\syswow64\ntdll.dll',
+    'drive_c\users\prospero'
+)
+foreach ($relative in $prefixRequired) {
+    if (!(Test-Path -LiteralPath (Join-Path $PrefixSourcePath $relative))) { throw "The Wine prefix source is incomplete: $relative" }
+}
+if (Test-Path -LiteralPath (Join-Path $PrefixSourcePath 'drive_c\Games\EpicPortLab')) {
+    throw 'The prefix source must not carry the player: it ships in /app0 and a second copy would double the package.'
+}
+if (Test-Path -LiteralPath (Join-Path $PrefixSourcePath 'drive_c\users\prospero\AppData\LocalLow')) {
+    throw 'The prefix source must not carry a player profile or saves.'
+}
+$prefixFiles = @(Get-ChildItem -LiteralPath $PrefixSourcePath -Recurse -File)
+if ($prefixFiles.Count -lt 1000) { throw "Unexpectedly small Wine prefix: $($prefixFiles.Count) files." }
 
 $sdk = Join-Path $root 'Toolchains\OpenOrbis-llvm18\OpenOrbis\PS4Toolchain'
 $tools = & (Join-Path $PSScriptRoot 'Get-OpenOrbisTools.ps1') -SdkRoot $sdk
@@ -116,6 +139,14 @@ try {
     foreach ($file in $playerFiles) {
         $relative = $file.FullName.Substring($GameBuildPath.Length + 1)
         $destination = Join-Path $gameRoot $relative
+        [IO.Directory]::CreateDirectory((Split-Path $destination -Parent)) | Out-Null
+        Copy-Item -LiteralPath $file.FullName -Destination $destination
+    }
+    $prefixStage = Join-Path $stage 'prefix'
+    [IO.Directory]::CreateDirectory($prefixStage) | Out-Null
+    foreach ($file in $prefixFiles) {
+        $relative = $file.FullName.Substring($PrefixSourcePath.Length + 1)
+        $destination = Join-Path $prefixStage $relative
         [IO.Directory]::CreateDirectory((Split-Path $destination -Parent)) | Out-Null
         Copy-Item -LiteralPath $file.FullName -Destination $destination
     }
@@ -235,6 +266,13 @@ options = escape
         $entry.SetAttribute('orig_path', $relative)
         [void]$filesNode.AppendChild($entry)
     }
+    foreach ($file in $prefixFiles) {
+        $relative = 'prefix/' + $file.FullName.Substring($PrefixSourcePath.Length + 1).Replace('\', '/')
+        $entry = $xml.CreateElement('file')
+        $entry.SetAttribute('targ_path', $relative)
+        $entry.SetAttribute('orig_path', $relative)
+        [void]$filesNode.AppendChild($entry)
+    }
     $profileEntry = $xml.CreateElement('file')
     $profileEntry.SetAttribute('targ_path', 'profiles/epic-port-bundled.profile')
     $profileEntry.SetAttribute('orig_path', 'profiles/epic-port-bundled.profile')
@@ -242,7 +280,7 @@ options = escape
 
     $rootDirectory = $xml.SelectSingleNode('/psproject/rootdir')
     if (!$rootDirectory) { throw 'The extracted runtime GP4 has no directory table.' }
-    foreach ($name in @('EpicPortLab', 'profiles')) {
+    foreach ($name in @('EpicPortLab', 'prefix', 'profiles')) {
         if ($rootDirectory.SelectSingleNode("dir[@targ_name='$name']")) { throw "Unexpected existing GP4 directory: $name" }
         $node = $xml.CreateElement('dir')
         $node.SetAttribute('targ_name', $name)
@@ -292,7 +330,14 @@ $report = [ordered]@{
     PackageTool = $pkgToolOrigin
     PackageToolPath = $pkgTool
     RequiresInstalledOrbisWinApp = $false
-    RequiresExistingProfileAndWinePrefix = $true
+    RequiresExistingProfileAndWinePrefix = $false
+    PrefixBundled = $true
+    PrefixFiles = $prefixFiles.Count
+    PrefixPayloadBytes = ($prefixFiles | Measure-Object -Property Length -Sum).Sum
+    PrefixSource = $PrefixSourcePath
+    ProfileBundled = $true
+    BootstrapExtractsPrefix = '/app0/prefix -> /data/prospero-win/prefixes/epic-port-lab (first launch only, never overwrites an existing prefix)'
+    BootstrapInstallsProfile = '/app0/profiles/epic-port-bundled.profile -> /data/prospero-win/profiles/epic-port-bundled.profile (only when missing)'
     RequiredConsoleProfile = '/data/prospero-win/profiles/epic-port-bundled.profile'
     ProfileFileForConsole = $profilePath
     ProfileSHA256 = (Get-FileHash -LiteralPath $profilePath -Algorithm SHA256).Hash
@@ -303,9 +348,10 @@ $report = [ordered]@{
     PackageValidation = 'PkgTool PKG digest and required outer metadata checks passed'
     HardwareLaunchVerified = $false
     Limitations = @(
-        'The bundle embeds the Windows player and the Orbis-Win runtime; it does not install a separate Orbis-Win app.',
-        'Orbis-Win still requires its matching profile and complete Wine prefix under /data/prospero-win. This PS4 already has the prefix; the bundled profile must be copied to /data/prospero-win/profiles/epic-port-bundled.profile. The PKG does not contain user saves or a Wine prefix.',
-        'The bootstrap uses sceSystemServiceLoadExec to run the embedded runtime SELF. A PS4 launch test is required to verify this chain and the Z:\app0 game path.'
+        'The bundle embeds the Windows player, the Orbis-Win runtime, the Wine prefix and the runtime profile; it does not install a separate Orbis-Win app.',
+        'The prefix is unpacked from /app0 into /data/prospero-win/prefixes/epic-port-lab on first launch, which writes outside the application sandbox. An existing prefix is left untouched, so saves survive reinstall and update.',
+        'The bundled prefix carries no player profile or saves, and no drive_c/Games copy of the player.',
+        'The bootstrap uses sceSystemServiceLoadExec to run the embedded runtime SELF. A PS4 launch test is required to verify this chain, the prefix unpack and the Z:\app0 game path.'
     )
 }
 $reportPath = Join-Path $root 'Reports\one-pkg-game-build.json'

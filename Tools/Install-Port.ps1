@@ -2,7 +2,8 @@
 <#
 Uploads the port to a PS4 running GoldHEN's FTP server and verifies the transfer.
 Does not install the package: the console's package installer still has to be confirmed
-on screen. Prefix is a separate prerequisite - see docs/PREFIX.md.
+on screen. The package carries the Wine prefix and the runtime profile, so nothing else
+has to be placed on the console.
 
   .\Tools\Install-Port.ps1 -ConsoleHost 192.168.100.212
 #>
@@ -11,22 +12,18 @@ param(
     [Parameter(Mandatory)][string]$ConsoleHost,
     [int]$FtpPort = 2121,
     [string]$PackagePath,
-    [string]$ProfilePath,
     [switch]$SkipHashCheck
 )
 
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent
-if (!$PackagePath) { $PackagePath = Join-Path $root 'Artifacts\AngryBirdsEpic-PS4-OnePkg-29.pkg' }
-if (!$ProfilePath) { $ProfilePath = Join-Path $root 'Artifacts\epic-port-bundled.profile' }
+if (!$PackagePath) { $PackagePath = Join-Path $root 'Artifacts\AngryBirdsEpic-PS4-OnePkg-30.pkg' }
 
 $expected = @{
-    'AngryBirdsEpic-PS4-OnePkg-29.pkg' = 'B728C664BC695426701D52EDA0D1A8B6EBD8B2EA87A7799B9D790E2A8C9F5377'
+    'AngryBirdsEpic-PS4-OnePkg-30.pkg' = 'AB5E80DECFED17EAF593563C12466C4B47FC7A83831673A5DC0650FBE26369B6'
 }
 
-foreach ($file in @($PackagePath, $ProfilePath)) {
-    if (!(Test-Path -LiteralPath $file -PathType Leaf)) { throw "Missing local file: $file" }
-}
+if (!(Test-Path -LiteralPath $PackagePath -PathType Leaf)) { throw "Missing local file: $PackagePath" }
 $pkgName = Split-Path $PackagePath -Leaf
 if (!$SkipHashCheck -and $expected.ContainsKey($pkgName)) {
     Write-Host "Hashing $pkgName ..."
@@ -90,15 +87,10 @@ $remote = Get-RemoteSize "/data/pkg/$pkgName"
 if ($remote -ne $sent) { throw "Package size on console ($remote) differs from uploaded bytes ($sent)" }
 Write-Host "  on console: $remote bytes"
 
-Write-Host 'Profile: epic-port-bundled.profile'
-$profileSent = Send-FtpFile $ProfilePath '/data/prospero-win/profiles/epic-port-bundled.profile'
-$profileRemote = Get-RemoteSize '/data/prospero-win/profiles/epic-port-bundled.profile'
-if ($profileRemote -ne $profileSent) { throw "Profile size on console ($profileRemote) differs from uploaded bytes ($profileSent)" }
-
 Write-Host ''
-Write-Host 'Files are on the console. Finish on the PS4:'
+Write-Host 'The package is on the console. Finish on the PS4:'
 Write-Host '  Settings > Debug Settings > Game > Package Installer > Angry Birds Epic > Install'
 Write-Host '  Then start the "Angry Birds Epic" tile from the XMB.'
 Write-Host ''
-Write-Host 'Still required: a complete Wine prefix at /data/prospero-win/prefixes/epic-port-lab'
-Write-Host '(see docs/PREFIX.md). Without it the app installs but does not start.'
+Write-Host 'The first start unpacks the bundled Wine prefix (about 350 MB) and installs the'
+Write-Host 'profile before the game opens; later starts go straight to the game.'

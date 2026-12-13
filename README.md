@@ -29,7 +29,7 @@ Preparation, Unity build and PKG packaging are scripted and repeatable
 - `Game/` — the adapted Unity project: game scripts, assets and the prepared WindowsLab player.
 - `Tests/` — host-side checks for pointer, input bridge, storage, profile lifecycle,
   local assets, localization flow and Unity API compile.
-- `Artifacts/` — the current PS4 package `AngryBirdsEpic-PS4-OnePkg-29.pkg` and build metadata.
+- `Artifacts/` — the current PS4 package `AngryBirdsEpic-PS4-OnePkg-30.pkg` and build metadata.
 - `Reports/` — exact verification records, including failures.
 - `docs/` — handoff notes, route analysis, console run procedure.
 - `graphify-out/` — knowledge graph of the project and its route report.
@@ -42,8 +42,9 @@ Preparation, Unity build and PKG packaging are scripted and repeatable
   (this repository does not ship that reference).
 - The OpenOrbis toolchain and the orbis-win runtime (not included; supply your own).
 - A PS4 with GoldHEN, plus FTP for transferring the package.
-- An existing Wine prefix on the console at `/data/prospero-win/prefixes/epic-port-lab`.
-  The package does not create it, so the prefix and the player profile must already exist.
+- The Wine prefix is not a requirement of your own: the package carries one and unpacks it
+  on first launch. Building that package needs a prefix to pack, which
+  `Tools/Pull-ConsolePrefix.ps1` copies from a console that already has one.
 
 ## Build
 
@@ -51,6 +52,7 @@ Preparation, Unity build and PKG packaging are scripted and repeatable
 .\Tools\Prepare-Port.ps1
 dotnet run --project Tests/PointerTests
 .\Tools\Build-Port.ps1 -Target WindowsLab -UnityEditorPath <Unity 2021.3.6f1 Editor>
+.\Tools\Pull-ConsolePrefix.ps1 -ConsoleHost <CONSOLE_IP>
 .\Tools\Build-StandaloneLauncherPkg.ps1 -PackagePath Artifacts\AngryBirdsEpic-PS4-OnePkg.pkg
 ```
 
@@ -60,20 +62,20 @@ and validates the package with `PkgTool`.
 
 ## Install on a console
 
-Step-by-step instructions, including the two prerequisites that are not inside the package
-(a Wine prefix and the bundled profile), are in **[docs/INSTALL.md](docs/INSTALL.md)**.
-
-One command does the transfer and the verification:
+One package, no console preparation: `AngryBirdsEpic-PS4-OnePkg-30.pkg` carries the
+player, the orbis-win runtime, a complete Wine prefix and the runtime profile. On its first
+launch the launcher unpacks the prefix to `/data/prospero-win/prefixes/epic-port-lab` and
+installs the profile, then starts the game. An existing prefix is left alone, so saves
+survive a reinstall.
 
 ```powershell
-.\Tools\Install-Port.ps1 -ConsoleHost 192.168.100.212
+.\Tools\Install-Port.ps1 -ConsoleHost 192.168.100.212 -PackagePath Artifacts\AngryBirdsEpic-PS4-OnePkg-30.pkg
 ```
 
-It checks the package SHA-256, uploads the PKG to `/data/pkg/`, uploads
-`Artifacts/epic-port-bundled.profile` to `/data/prospero-win/profiles/`, and compares the
-size of both files on the console with what it sent. What it cannot do is press buttons:
-confirm the install in **Debug Settings → Game → Package Installer** and start the tile.
-The Wine prefix still has to exist (see [docs/PREFIX.md](docs/PREFIX.md)).
+That checks the SHA-256, uploads the PKG to `/data/pkg/` and verifies the size on the
+console. What it cannot do is press buttons: confirm the install in
+**Debug Settings → Game → Package Installer**, then start the tile. Step-by-step, with
+troubleshooting, in **[docs/INSTALL.md](docs/INSTALL.md)**.
 
 ## Console navigation
 
@@ -92,7 +94,7 @@ Separate statements, because they are separate facts:
 | Static checks | Passing: preparation guard 6/6, PKG digest and metadata, FTP read-back |
 | Unity import/compilation | Passing on 2021.3.6f1 (build log in `Reports/`) |
 | Desktop play testing | Performed on WindowsLab for navigation, shop, elixirs, outlines |
-| PS4 build | Built: single PKG, 2 143 879 168 bytes |
+| PS4 build | Built: single PKG, 2 574 712 832 bytes, prefix and profile included |
 | PS4 hardware observation | Partial: installs, launches, navigation works; several newer features not yet confirmed on hardware |
 
 Known gaps: two Asian localizations have 5603 entries versus 5662 in the Western ones and

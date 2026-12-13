@@ -1,0 +1,43 @@
+{
+  "GeneratedUtc": "2026-12-13T23:20:00Z",
+  "Status": "implemented-built-validated-hardware-unverified",
+  "Change": "Single-PKG installation. The package now carries the Wine prefix and the runtime profile, and the bootstrap copies them out of /app0 on first launch, so the console needs no FTP preparation before the tile starts.",
+  "Implementation": {
+    "Bootstrap": "Tools/StandaloneLauncher/main.cpp",
+    "PrefixSource": "/app0/prefix",
+    "PrefixStaging": "/data/prospero-win/prefixes/.epic-port-lab.tmp",
+    "PrefixTarget": "/data/prospero-win/prefixes/epic-port-lab",
+    "PrefixMarker": "/data/prospero-win/prefixes/epic-port-lab/.abep-bundled",
+    "ProfileSource": "/app0/profiles/epic-port-bundled.profile",
+    "ProfileTarget": "/data/prospero-win/profiles/epic-port-bundled.profile",
+    "Safety": [
+      "An existing prefix at the target path is never touched, so saves and a previously pushed prefix survive reinstall.",
+      "The unpack goes to a sibling staging directory and is renamed into place only when every file copied, so an interrupted first launch cannot leave a half-written prefix that looks complete.",
+      "The bundled prefix carries no drive_c/Games copy of the player and no LocalLow player profile or saves."
+    ]
+  },
+  "PrefixSource": {
+    "Path": "Artifacts/prefix-source",
+    "PulledWith": "Tools/Pull-ConsolePrefix.ps1 from /data/prospero-win/prefixes/epic-port-lab",
+    "Files": 1815,
+    "Bytes": 362805213,
+    "Excluded": ["/drive_c/Games", "/.wineserver", "/drive_c/users/prospero/AppData/LocalLow", "/dosdevices (only .pw-symlinks is shipped)"]
+  },
+  "Package": {
+    "Path": "Artifacts\\AngryBirdsEpic-PS4-OnePkg-30.pkg",
+    "SHA256": "AB5E80DECFED17EAF593563C12466C4B47FC7A83831673A5DC0650FBE26369B6",
+    "Bytes": 2574712832,
+    "InnerPfsInodes": "147 dirs, 4429 files",
+    "ProfileSHA256": "AF6D474F69EBD6D15C5E5894672E3686F6E7336D9DA23E6DF54901D25CC6A786"
+  },
+  "StaticChecks": {
+    "PowerShellParser": "Tools/Build-StandaloneLauncherPkg.ps1 parses clean",
+    "BootstrapCompile": "orbis-clang x86_64-pc-freebsd12-elf -std=c++17 -Oz: exit 0",
+    "BootstrapLink": "ld -pie against libSceSystemService/libc/libkernel/libc++: exit 0 (rename, mkdir, opendir resolve)",
+    "PackageValidation": "PkgTool pkg_validate exit 0: PKG size limit, content, game and header digests OK",
+    "RequiredMetadata": "PARAM_SFO, ICON0_PNG, PLAYGO_CHUNK_DAT and PLAYGO_MANIFEST_XML present"
+  },
+  "BuildNote": "The wrapper script copied the 4.6 GB staging tree and then the packaging step returned 1 without an error message (most likely memory pressure on this machine). Re-running the same pkg_build command against the finished staging tree completed with exit 0 and produced the package above. Reports/one-pkg-game-build.json therefore still describes the v29 package.",
+  "DistributionLimit": "At 2,574,712,832 bytes this package exceeds the 2 GiB per-asset limit of a GitHub Release. It cannot replace the v0.1.0 asset; it needs a split upload or another host.",
+  "PS4HardwareObservation": "Not performed for this package. Nothing here proves the bootstrap unpacks the prefix, installs the profile or hands over to the runtime on a console."
+}

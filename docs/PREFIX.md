@@ -7,10 +7,17 @@ prefix** on the console at:
 /data/prospero-win/prefixes/epic-port-lab
 ```
 
-That prefix is not produced by the PKG and cannot be built on the console. It is built
-once on a Linux x86_64 host with the orbis-win tooling, then pushed over FTP. This page is
-the procedure actually used for this port; `Artifacts/prepare-epic-prefix.sh` is the
-executable version of steps 2–4 and stays authoritative if the two ever disagree.
+That prefix is not produced by the PKG at install time and cannot be built on the console.
+It is built once on a Linux x86_64 host with the orbis-win tooling, then pushed over FTP.
+Two things need it:
+
+- a console that already runs the port the older way, where the prefix lives on the console
+  and the package only adds the player and the runtime;
+- building the current single-file package, which packs a copy of the prefix and unpacks it
+  on first launch.
+
+This page is the procedure actually used for this port; `Artifacts/prepare-epic-prefix.sh`
+is the executable version of steps 2–4 and stays authoritative if the two ever disagree.
 
 ## What ends up inside
 
