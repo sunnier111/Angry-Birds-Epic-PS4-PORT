@@ -31,7 +31,7 @@ orbis-win deployment of this game created:
 ```
 
 That prefix is built with the orbis-win (prospero-win) tooling — full procedure in
-**[docs/PREFIX.md](docs/PREFIX.md)** — and it holds the game's own profile/save data.
+**[PREFIX.md](PREFIX.md)** — and it holds the game's own profile/save data.
 Installing or reinstalling the PKG does not overwrite it, which is exactly why your
 existing progress survives an update. If you have no such prefix, this package cannot
 start: create the prefix with the orbis-win tooling first.
