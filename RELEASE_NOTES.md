@@ -17,3 +17,6 @@ Not a native Unity PS4 build. Gameplay parity is not claimed: this build has bee
 installed and launched on one PS4, desktop behaviour has been checked for the navigation
 and shop features, and some newer features are still unconfirmed on hardware. Install at
 your own risk, on your own console.
+
+The decompilation used for this port comes from the Angry Birds Epic Modding Hub Discord
+community: <https://discord.gg/angry-birds-epic-modding-hub-1224277794037698640>
