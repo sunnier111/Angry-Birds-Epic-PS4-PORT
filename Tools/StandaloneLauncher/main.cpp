@@ -208,6 +208,17 @@ bool materialize_profile()
     return true;
 }
 
+// An installed app cannot end by returning from main: exit() reaches _exit(), the
+// kernel refuses that syscall (signal 12, SIGSYS) and the shell reports CE-34878-0.
+// Asking the shell to go home and idling until it closes us is the only clean end.
+[[noreturn]] void return_to_shell()
+{
+    sceKernelDebugOutText(0, "[ABEP] asking the shell to return to the home screen\n");
+    sceSystemServiceNavigateToGoHome();
+    for (;;)
+        sceKernelUsleep(1000000);
+}
+
 size_t build_runtime_arguments(int argc, char* const argv[], const char* output[kMaxArguments + 1])
 {
     bool hasRuntimeArgument = false;
@@ -241,16 +252,16 @@ int main(int argc, char* argv[])
 
     if (!file_exists(kRuntime)) {
         sceKernelDebugOutText(0, prefixReady
-                                     ? "[ABEP] setup complete: no runtime in this package, exiting\n"
-                                     : "[ABEP] setup incomplete: no runtime in this package, exiting\n");
-        return 0;
+                                     ? "[ABEP] setup complete: no runtime in this package\n"
+                                     : "[ABEP] setup incomplete: no runtime in this package\n");
+        return_to_shell();
     }
 
     const char* runtimeArguments[kMaxArguments + 1]{};
     const size_t count = build_runtime_arguments(argc, argv, runtimeArguments);
     if (count > kMaxArguments) {
         sceKernelDebugOutText(0, "[ABEP] runtime argument list rejected\n");
-        return 1;
+        return_to_shell();
     }
 
     sceKernelDebugOutText(0, "[ABEP] handing off to /app0/orbiswin_runtime.elf\n");
@@ -258,5 +269,5 @@ int main(int argc, char* argv[])
 
     sceKernelDebugOutText(0, "[ABEP] LoadExec returned 0x%08x (%d)\n",
                           static_cast<unsigned int>(result), static_cast<int>(result));
-    return result;
+    return_to_shell();
 }

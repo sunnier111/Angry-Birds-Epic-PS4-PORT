@@ -19,6 +19,8 @@ $includePrefix = $Mode -eq 'Setup'
 $title = if ($includePlayer) { 'Angry Birds Epic' } else { 'Epic Port Setup' }
 $titleId = if ($includePlayer) { 'ABEP00001' } else { 'ABEP00002' }
 $contentId = if ($includePlayer) { 'IV0000-ABEP00001_00-ABEPICPORT000001' } else { 'IV0000-ABEP00002_00-ABEPICPORT000002' }
+# Higher than any installed copy so the package installer replaces it instead of refusing.
+$appVersion = if ($includePlayer) { '01.00' } else { '01.01' }
 if (!$PackagePath) {
     $PackagePath = Join-Path $root $(if ($includePlayer) { 'Artifacts\AngryBirdsEpic-PS4-OnePkg.pkg' } else { 'Artifacts\EpicPort-Setup.pkg' })
 }
@@ -157,10 +159,9 @@ try {
             Copy-Item -LiteralPath $file.FullName -Destination $destination
         }
     } else {
-        # The setup package runs this launcher only, so the extracted runtime eboot and its
-        # 414 MB Wine payload are dropped instead of shipped twice.
-        Remove-Item -LiteralPath (Join-Path $stage 'eboot.bin') -Force
-        Remove-Item -LiteralPath (Join-Path $stage 'win') -Recurse -Force
+        # Setup mode: fself builds eboot.bin below (same as Game mode).
+        # Drop only the Wine payload (win/) from GP4 entries — files can stay on disk.
+        # Keep all sce_module PRXs so kernel can exec the SELF.
     }
     if ($includePrefix) {
         $prefixStage = Join-Path $stage 'prefix'
@@ -213,6 +214,8 @@ options = escape
     # Same file the install guide tells users to upload; keep the shipped copy in sync.
     Copy-Item -LiteralPath $profilePath -Destination (Join-Path $root 'Artifacts\epic-port-bundled.profile') -Force
 
+    # --- Compile, link, fself: both modes build their own SELF via fself.
+    # Setup mode uses the same fself call as Game; only Content ID differs (in SFO).
     $compile = @('--target=x86_64-pc-freebsd12-elf', '-std=c++17', '-Oz', '-fPIC', '-funwind-tables',
         '-ffunction-sections', '-fdata-sections', '-c',
         '-isysroot', $sdk, '-isystem', (Join-Path $sdk 'include'), '-isystem', (Join-Path $sdk 'include\c++\v1'),
@@ -229,12 +232,18 @@ options = escape
     $oelf = Join-Path $stage 'launcher.oelf'
     Push-Location -LiteralPath $stage
     try {
-        & $fself "-in=$elf" "-out=$oelf" --eboot 'eboot.bin' --paid 0x3800000000000011
+        & $fself "-in=$elf" "-out=$oelf" --eboot 'eboot.bin' --ptype fake
         if ($LASTEXITCODE -ne 0 -or !(Test-Path -LiteralPath $boot)) { throw 'Could not create the PS4 app bootstrap.' }
     } finally { Pop-Location }
     $bootMagic = [IO.File]::ReadAllBytes($boot)[0..3]
     if ($bootMagic[0] -ne 0x4f -or $bootMagic[1] -ne 0x15 -or $bootMagic[2] -ne 0x3d -or $bootMagic[3] -ne 0x1d) {
         throw 'The staged eboot.bin is an OELF, not a signed SELF.'
+    }
+
+    if (!$includePlayer) {
+        # Setup package: drop the Wine payload (win/) from the extracted runtime.
+        # Keep all sce_module PRXs — the kernel may expect them for SELF exec.
+        Remove-Item -LiteralPath (Join-Path $stage 'win') -Recurse -Force -ErrorAction SilentlyContinue
     }
 
     Add-Type -AssemblyName PresentationCore
@@ -261,7 +270,10 @@ options = escape
     Invoke-PkgTool @('sfo_setentry', $sfo, 'TITLE', '--type', 'Utf8', '--maxsize', '128', '--value', $title)
     Invoke-PkgTool @('sfo_setentry', $sfo, 'TITLE_ID', '--type', 'Utf8', '--maxsize', '12', '--value', $titleId)
     Invoke-PkgTool @('sfo_setentry', $sfo, 'CONTENT_ID', '--type', 'Utf8', '--maxsize', '48', '--value', $contentId)
-    Invoke-PkgTool @('sfo_setentry', $sfo, 'APP_VER', '--type', 'Utf8', '--maxsize', '8', '--value', '01.00')
+    Invoke-PkgTool @('sfo_setentry', $sfo, 'APP_VER', '--type', 'Utf8', '--maxsize', '8', '--value', $appVersion)
+    # ATTRIBUTE=0 matches the pinned Orbis-Win runtime package, which is the app that
+    # already writes /data/prospero-win; the klog shows it launching with this value.
+    Invoke-PkgTool @('sfo_setentry', $sfo, 'ATTRIBUTE', '--type', 'Int32', '--maxsize', '4', '--value', '0')
     $sfoText = @(Invoke-PkgTool @('sfo_listentries', $sfo)) -join "`n"
     foreach ($expected in @($titleId, $contentId, $title)) { if (!$sfoText.Contains($expected)) { throw "SFO is missing $expected" } }
 

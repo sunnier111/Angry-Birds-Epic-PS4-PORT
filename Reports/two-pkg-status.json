@@ -1,6 +1,6 @@
 {
-  "GeneratedUtc": "2026-12-13T23:05:00Z",
-  "Status": "implemented-built-validated-hardware-unverified",
+  "GeneratedUtc": "2026-12-13T23:40:00Z",
+  "Status": "implemented-built-validated-partially-observed-on-hardware",
   "Decision": "The single 2.4 GB package was split into two. The player plus the orbis-win runtime already fill GitHub's 2 GiB release-asset limit, so the Wine prefix cannot travel in the same file.",
   "Packages": [
     {
@@ -21,9 +21,11 @@
       "TitleId": "ABEP00002",
       "ContentId": "IV0000-ABEP00002_00-ABEPICPORT000002",
       "Bytes": 471924736,
-      "SHA256": "A2B2EC560A170F08BAEAAE448C65D7210A1E74ED70C6D6ED26943FF7121C5F09",
-      "Payload": "Wine prefix 1815 files / 362 805 213 B, runtime profile, no player and no runtime",
-      "Validation": "PkgTool pkg_validate exit 0, header and content digests OK"
+      "AppVersion": "01.01",
+      "SHA256": "5C206DB3282450298F568C154A50B2A9C67C42C2B5176F5968DDE1372D0E05AF",
+      "Payload": "Wine prefix 1815 files / 362 805 213 B, runtime profile, all 17 sce_module/*.prx, no player and no runtime",
+      "Validation": "PkgTool pkg_validate exit 0, header and content digests OK; staged eboot.bin starts with the SELF magic 4F 15 3D 1D and carries the bootstrap strings; SFO APP_TYPE=1, ATTRIBUTE=0 (same as the pinned Orbis-Win runtime package, which is what writes /data/prospero-win), SYSTEM_VER=0",
+      "Supersedes": "Artifacts\\EpicPort-Setup-30.pkg (APP_VER 01.00), which reached main and then died on exit with CE-34878-0; and every build that dropped sce_module/, which the kernel refused with CE-36329-3"
     }
   ],
   "Bootstrap": {
@@ -39,5 +41,16 @@
     "RequirementsCheck": "both packages are below the 2 GiB release-asset limit (game by 3.6 MB)"
   },
   "BugFoundAndFixed": "The first setup build reused the game's title id and content id because a hardcoded pair survived the Mode refactor; installing it would have replaced the game. Removed, rebuilt, and the SFO now reports TITLE_ID ABEP00002.",
-  "PS4HardwareObservation": "Not performed. Nothing here proves that the setup app writes the prefix, that the profile install works on a console, or that the game tile starts afterwards."
+  "LaunchCrashRootCause": {
+    "Symptom": "CE-36329-3, no [ABEP] line in the klog, so the kernel refused the app before main()",
+    "KlogEvidence": [
+      "<195> EXEC /app0/eboot.bin [user], vm#1, dmem#1",
+      "# exception: 0xa0020102 (PRX_SCE_MODULE_LOAD_ERROR)",
+      "# === Lack of a .prx file in /app0/sce_module is detected!!! ==="
+    ],
+    "Explanation": "The 0xa0020102 coredump needs a .prx module from /app0/sce_module. Builds that removed sce_module/ to save 38 MB could not be executed at all; the copyin: eboot.bin has nonsleeping lock line printed inside that same coredump is part of it, not a second fault.",
+    "Fix": "The setup package ships the runtime package's whole sce_module/ set (17 PRXs) again. Verified in the built package's GP4 and file table.",
+    "RuledOut": "The fself flags never mattered: create-fself.exe defaults to -ptype fake and -paid 0x3800000000000011, so the earlier --paid 0x3800000000000011 and the later --ptype fake produce the same SELF."
+  },
+  "PS4HardwareObservation": "Not performed for the current build. The 12:49 UTC build (SHA-256 5C206D...) was uploaded to /data/pkg on the console and has not been launched. Earlier observation: setup-30 reached main on hardware (klog shows [ABEP] existing Wine prefix found, setup complete) and died on exit with CE-34878-0; the later ATTRIBUTE=0 / no-sce_module build never reached main. Nothing here proves that the setup app writes the prefix on a fresh console, that the profile install works, or that the game tile starts afterwards."
 }
