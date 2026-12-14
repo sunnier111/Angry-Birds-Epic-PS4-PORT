@@ -19,6 +19,8 @@ constexpr const char* kPrefixSource = "/app0/prefix";
 constexpr const char* kPrefixStaging = "/data/prospero-win/prefixes/.epic-port-lab.tmp";
 constexpr const char* kPrefixTarget = "/data/prospero-win/prefixes/epic-port-lab";
 constexpr const char* kPrefixMarker = "/data/prospero-win/prefixes/epic-port-lab/.abep-bundled";
+// A real Wine prefix always has its registry; an empty directory does not.
+constexpr const char* kPrefixRegistry = "/data/prospero-win/prefixes/epic-port-lab/system.reg";
 constexpr const char* kPrefixVersion = "epic-port-lab-29";
 constexpr const char* kProfileSource = "/app0/profiles/epic-port-bundled.profile";
 constexpr const char* kProfileDirectory = "/data/prospero-win/profiles";
@@ -130,7 +132,8 @@ bool copy_tree(const char* from, const char* to, int* files)
             break;
         }
         struct stat info {};
-        if (stat(source, &info) != 0) {
+        // lstat: a symlink to a parent directory must not be followed into a loop.
+        if (lstat(source, &info) != 0) {
             ok = false;
             break;
         }
@@ -161,9 +164,13 @@ bool file_exists(const char* path)
 // leaves only the staging copy, never a half-written prefix that would look complete.
 bool materialize_prefix()
 {
-    if (file_exists(kPrefixMarker) || file_exists(kPrefixTarget)) {
+    if (file_exists(kPrefixMarker) || file_exists(kPrefixRegistry)) {
         sceKernelDebugOutText(0, "[ABEP] existing Wine prefix found, left untouched\n");
         return true;
+    }
+    if (file_exists(kPrefixTarget)) {
+        sceKernelDebugOutText(0, "[ABEP] prefix directory exists but is incomplete, not overwriting it\n");
+        return false;
     }
     struct stat info {};
     if (stat(kPrefixSource, &info) != 0 || !S_ISDIR(info.st_mode)) {
@@ -188,7 +195,10 @@ bool materialize_prefix()
         write(marker, kPrefixVersion, strlen(kPrefixVersion));
         close(marker);
     }
-    sceKernelDebugOutText(0, "[ABEP] prefix unpacked, files copied: %d\n", files);
+    // sceKernelDebugOutText writes its text verbatim; format here instead of passing %d.
+    char unpacked[96];
+    snprintf(unpacked, sizeof(unpacked), "[ABEP] prefix unpacked, files copied: %d\n", files);
+    sceKernelDebugOutText(0, unpacked);
     return true;
 }
 
@@ -223,13 +233,14 @@ size_t build_runtime_arguments(int argc, char* const argv[], const char* output[
 {
     bool hasRuntimeArgument = false;
     size_t count = 0;
-    for (int i = 0; argv && i < argc; ++i)
+    // argv[0] is this launcher; the runtime's argv must carry only its own keys.
+    for (int i = 1; argv && i < argc; ++i)
         hasRuntimeArgument |= is_runtime_argument(argv[i]);
 
     if (!hasRuntimeArgument) {
         output[count++] = kDefaultProfile;
     } else {
-        for (int i = 0; argv && i < argc; ++i) {
+        for (int i = 1; argv && i < argc; ++i) {
             if (!argv[i] || !argv[i][0])
                 continue;
             if (count == kMaxArguments)
@@ -247,13 +258,18 @@ int main(int argc, char* argv[])
 {
     sceKernelDebugOutText(0, "[ABEP] one-pkg bootstrap entered\n");
 
-    materialize_profile();
+    const bool profileReady = materialize_profile();
     const bool prefixReady = materialize_prefix();
 
     if (!file_exists(kRuntime)) {
-        sceKernelDebugOutText(0, prefixReady
+        sceKernelDebugOutText(0, profileReady && prefixReady
                                      ? "[ABEP] setup complete: no runtime in this package\n"
-                                     : "[ABEP] setup incomplete: no runtime in this package\n");
+                                     : "[ABEP] setup incomplete: profile or prefix missing, see the lines above\n");
+        return_to_shell();
+    }
+
+    if (!profileReady) {
+        sceKernelDebugOutText(0, "[ABEP] runtime profile is missing, cannot start the game\n");
         return_to_shell();
     }
 
@@ -267,7 +283,9 @@ int main(int argc, char* argv[])
     sceKernelDebugOutText(0, "[ABEP] handing off to /app0/orbiswin_runtime.elf\n");
     const int32_t result = sceSystemServiceLoadExec(kRuntime, runtimeArguments);
 
-    sceKernelDebugOutText(0, "[ABEP] LoadExec returned 0x%08x (%d)\n",
-                          static_cast<unsigned int>(result), static_cast<int>(result));
+    char failed[96];
+    snprintf(failed, sizeof(failed), "[ABEP] LoadExec returned 0x%08x (%d)\n",
+             static_cast<unsigned int>(result), static_cast<int>(result));
+    sceKernelDebugOutText(0, failed);
     return_to_shell();
 }

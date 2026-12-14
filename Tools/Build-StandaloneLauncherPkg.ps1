@@ -22,7 +22,7 @@ $contentId = if ($includePlayer) { 'IV0000-ABEP00001_00-ABEPICPORT000001' } else
 # Higher than any installed copy so the package installer replaces it instead of refusing.
 $appVersion = if ($includePlayer) { '01.00' } else { '01.01' }
 if (!$PackagePath) {
-    $PackagePath = Join-Path $root $(if ($includePlayer) { 'Artifacts\AngryBirdsEpic-PS4-OnePkg.pkg' } else { 'Artifacts\EpicPort-Setup.pkg' })
+    $PackagePath = Join-Path $root $(if ($includePlayer) { 'Artifacts\AngryBirdsEpic-PS4-Game.pkg' } else { 'Artifacts\EpicPort-Setup.pkg' })
 }
 
 $PackagePath = [IO.Path]::GetFullPath($PackagePath)
@@ -385,7 +385,7 @@ $report = [ordered]@{
     BootstrapExtractsPrefix = '/app0/prefix -> /data/prospero-win/prefixes/epic-port-lab (present only in the Setup package; never overwrites an existing prefix)'
     BootstrapInstallsProfile = '/app0/profiles/epic-port-bundled.profile -> /data/prospero-win/profiles/epic-port-bundled.profile (only when missing)'
     RequiredConsoleProfile = '/data/prospero-win/profiles/epic-port-bundled.profile'
-    ProfileFileForConsole = $profilePath
+    ProfileFileForConsole = Join-Path $root 'Artifacts\epic-port-bundled.profile'
     ProfileSHA256 = (Get-FileHash -LiteralPath $profilePath -Algorithm SHA256).Hash
     RequiredConsolePrefix = '/data/prospero-win/prefixes/epic-port-lab'
     ExistingGamePrefixIsReused = $true
@@ -409,4 +409,6 @@ $report = [ordered]@{
 }
 $reportPath = Join-Path $root $(if ($includePlayer) { 'Reports\one-pkg-game-build.json' } else { 'Reports\setup-pkg-build.json' })
 $report | ConvertTo-Json -Depth 6 | Set-Content -LiteralPath $reportPath -Encoding utf8
+# Every build otherwise leaves a 0.4-2.2 GB staging tree behind in Artifacts.
+Remove-Item -LiteralPath $stage -Recurse -Force
 $report | ConvertTo-Json -Depth 6

@@ -7,13 +7,14 @@ prefix** on the console at:
 /data/prospero-win/prefixes/epic-port-lab
 ```
 
-That prefix is not produced by the PKG at install time and cannot be built on the console.
-It is built once on a Linux x86_64 host with the orbis-win tooling, then pushed over FTP.
-Two things need it:
+That prefix is built once on a Linux x86_64 host with the orbis-win tooling. A copy of it
+travels inside the setup package, which installs it on the console the first time its tile
+is started; the prefix is never built on the console itself. Two things need it:
 
 - a console that already runs the port the older way, where the prefix lives on the console
   and the game package only adds the player and the runtime;
-- building the setup package, which carries a copy of the prefix and installs it once.
+- building the setup package, which carries a copy of the prefix and installs it once
+  (that copy is pulled back from a console with `Tools/Pull-ConsolePrefix.ps1`).
 
 This page is the procedure actually used for this port; `Artifacts/prepare-epic-prefix.sh`
 is the executable version of steps 2–4 and stays authoritative if the two ever disagree.

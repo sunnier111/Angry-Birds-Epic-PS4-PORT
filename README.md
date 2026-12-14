@@ -4,9 +4,9 @@ An experimental port of Angry Birds Epic to a PS4 homebrew environment (HEN/Gold
 built from an offline-modified PC decompilation on **Unity 2021.3.6f1**.
 
 The game is not rebuilt as a native Unity PS4 title. A WindowsLab Mono player is
-packed into a single `.pkg` and started through an experimental orbis-win runtime on
-the console. That route is unusual and unfinished: see **Status** below for what has
-actually been verified.
+packed into a `.pkg` (with a second, smaller setup package for the Wine prefix) and
+started through an experimental orbis-win runtime on the console. That route is
+unusual and unfinished: see **Status** below for what has actually been verified.
 
 ## Route
 
@@ -23,7 +23,7 @@ Preparation, Unity build and PKG packaging are scripted and repeatable
 
 ## What is included
 
-- `Tools/` — preparation scripts, Unity build wrapper, single-PKG builder, audits, helpers.
+- `Tools/` — preparation scripts, Unity build wrapper, package builder (game and setup modes), audits, helpers.
 - `PortOverlay/` — console overlay: focus navigation, input driver, selection outlines,
   level-info overlay, local save files.
 - `Game/` — the adapted Unity project: game scripts, assets and the prepared WindowsLab player.
@@ -102,12 +102,15 @@ Separate statements, because they are separate facts:
 | Unity import/compilation | Passing on 2021.3.6f1 (build log in `Reports/`) |
 | Desktop play testing | Performed on WindowsLab for navigation, shop, elixirs, outlines |
 | PS4 build | Built: game package 2 143 879 168 B + setup package 471 924 736 B, both digest-validated |
-| PS4 hardware observation | Partial: installs, launches, navigation works; several newer features not yet confirmed on hardware |
+| PS4 hardware observation | Partial: both packages install and show their tiles; the orbis-win runtime app itself was observed running and reading the game pad. The game tile has not started: the only recorded launch returned `CE-30008-1`, and the setup app has never completed on a console. |
 
-Known gaps: two Asian localizations have 5603 entries versus 5662 in the Western ones and
-are left incomplete rather than silently substituted; `SourceCompileAudit` uses installed
-Unity 6000 APIs and .NET 8 as a comparison probe only, so its errors are not proof of a
-2021 build failure. Read `docs/HANDOFF.md` and `Reports/` for the exact record.
+Known gaps: the packaged `Assets/Resources/Loca` tables deserialize but hold 5603 entries
+where the valid live Western tables hold 5662, so they are not a full substitute for them;
+the four live Asian tables (Chinese simplified/traditional, Japanese, Korean) were repaired
+to 5662 entries by `Tools/Repair-LocalizationFraming.py` instead of being silently replaced.
+`SourceCompileAudit` uses installed Unity 6000 APIs and .NET 8 as a comparison probe only,
+so its errors are not proof of a 2021 build failure. Read `docs/HANDOFF.md` and `Reports/`
+for the exact record.
 
 Do not read this repository as a claim of gameplay parity with the original game.
 

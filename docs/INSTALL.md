@@ -115,9 +115,10 @@ shows an error code before any runtime screen appears.
 
 - Both packages built and digest-validated: yes (`Reports/one-pkg-game-build.json`,
   `Reports/setup-pkg-build.json`).
-- Install through the package installer, XMB tile, and the game running from the tile:
-  verified on hardware with the earlier 2.1 GB package, which used the same launcher and
-  the same `Z:\app0` player path.
+- Installed through the package installer, with their XMB tiles: yes.
+- Game running from its tile: **not verified.** The only recorded tile start returned
+  `CE-30008-1` (`Reports/one-pkg-launch-attempt.json`). The orbis-win runtime app itself
+  has been observed running and reading the game pad, which is a different thing.
 - **The setup app unpacking the prefix and installing the profile is new and has not been
   run on a console.** Until it is, expect the possibility described in the table above.
 - Focus navigation, shop, elixirs and the level-info overlay: verified on the desktop

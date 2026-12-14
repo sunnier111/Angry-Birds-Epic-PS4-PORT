@@ -1,0 +1,157 @@
+{
+  "GeneratedUtc": "2026-12-14T16:30:00Z",
+  "Scope": "Read-only audit of Tools/StandaloneLauncher/main.cpp, Tools/Build-StandaloneLauncherPkg.ps1, Tools/Install-Port.ps1, Tools/Pull-ConsolePrefix.ps1, Tools/Prepare-Port.ps1, Tools/Invoke-Preflight.ps1, PortOverlay runtime C#, docs/README; no console test performed",
+  "Checks": {
+    "BootstrapCompile": "orbis-clang x86_64-pc-freebsd12-elf -std=c++17 -Oz: exit 0",
+    "BootstrapLink": "lld -pie against libSceSystemService/libc/libkernel/libc++: exit 0; lstat and snprintf resolve from libc",
+    "Fself": "create-fself --ptype fake on the new ELF: exit 0, eboot.bin magic 4F 15 3D 1D",
+    "PowerShellParser": "Build-StandaloneLauncherPkg.ps1, Install-Port.ps1, Prepare-Port.ps1, Pull-ConsolePrefix.ps1: 0 parse errors",
+    "PackageRebuilt": false,
+    "PackageValidation": "not rerun: no package rebuilt, existing 12:49 UTC setup and 00:00 UTC game packages are unchanged"
+  },
+  "SourceDrift": "The packages currently in Artifacts/ and on the console were built before the launcher fixes below. Rebuilding both packages and updating the SHA-256 table is required before a console test exercises them.",
+  "Fixed": [
+    {
+      "Id": "setup-false-complete",
+      "Severity": "high",
+      "Where": "Tools/StandaloneLauncher/main.cpp main()",
+      "Problem": "materialize_profile() return value was discarded; a failed profile install still logged 'setup complete' and the game package still handed over to the runtime.",
+      "Change": "profileReady is captured; setup reports incomplete and the game path refuses LoadExec when the profile is missing."
+    },
+    {
+      "Id": "prefix-existence-not-completeness",
+      "Severity": "high",
+      "Where": "Tools/StandaloneLauncher/main.cpp materialize_prefix()",
+      "Problem": "Any existing /data/prospero-win/prefixes/epic-port-lab directory was accepted as a complete prefix, even an empty or partial one; the .abep-bundled marker was never actually required.",
+      "Change": "A prefix counts as present only with the marker or system.reg; an existing directory without either is reported as incomplete and left untouched."
+    },
+    {
+      "Id": "debug-text-format",
+      "Severity": "medium",
+      "Where": "Tools/StandaloneLauncher/main.cpp",
+      "Problem": "sceKernelDebugOutText writes its text verbatim on PS4, so '%d' and '0x%08x' were logged literally and the file count / LoadExec result were lost.",
+      "Change": "The two lines are formatted with snprintf into a local buffer before the call."
+    },
+    {
+      "Id": "symlink-recursion",
+      "Severity": "medium",
+      "Where": "Tools/StandaloneLauncher/main.cpp copy_tree()",
+      "Problem": "stat() followed symlinks, so a symlink to a parent directory inside /app0/prefix would recurse until stack overflow.",
+      "Change": "lstat() is used; symlinks are copied as link targets, never recursed."
+    },
+    {
+      "Id": "launcher-argv0-forwarded",
+      "Severity": "low",
+      "Where": "Tools/StandaloneLauncher/main.cpp build_runtime_arguments()",
+      "Problem": "When a runtime key (profile=, path=, ...) was present, the launcher's own argv[0] (/app0/eboot.bin) was forwarded as the runtime's first argument, while the default path sent no argv[0].",
+      "Change": "Argument scan and copy start at index 1; the default profile=epic-port-bundled path is unchanged."
+    },
+    {
+      "Id": "builder-default-name",
+      "Severity": "medium",
+      "Where": "Tools/Build-StandaloneLauncherPkg.ps1",
+      "Problem": "Default Game-mode output was Artifacts\\AngryBirdsEpic-PS4-OnePkg.pkg, which neither Install-Port.ps1 nor the docs use; the shipped file is AngryBirdsEpic-PS4-Game.pkg.",
+      "Change": "Default output is AngryBirdsEpic-PS4-Game.pkg."
+    },
+    {
+      "Id": "builder-staging-leak",
+      "Severity": "medium",
+      "Where": "Tools/Build-StandaloneLauncherPkg.ps1",
+      "Problem": "The 0.4-2.2 GB staging directory was never removed; 17 stages (about 9 GB) had accumulated under Artifacts/. The build report also pointed ProfileFileForConsole into that staging tree.",
+      "Change": "The stage is removed after the report is written; ProfileFileForConsole points at Artifacts\\epic-port-bundled.profile, which is the copy the builder already persists."
+    },
+    {
+      "Id": "docs-overclaim-hardware",
+      "Severity": "high",
+      "Where": "README.md, docs/INSTALL.md",
+      "Problem": "README claimed PS4 hardware observation 'installs, launches, navigation works' and INSTALL.md claimed the game ran from the tile on hardware, while Reports/one-pkg-launch-attempt.json records the only tile launch as failed with CE-30008-1 and HardwareLaunchVerified=false. The observed runtime launcher (video=ok pad=ok apps=0) is a different app, not Epic.",
+      "Change": "Both texts now state what the records show."
+    },
+    {
+      "Id": "docs-localization-count",
+      "Severity": "medium",
+      "Where": "README.md",
+      "Problem": "README said 'two Asian localizations have 5603 entries'. All 11 packaged Assets/Resources/Loca tables have 5603; the live Western tables have 5662; four live Asian tables were repaired to 5662.",
+      "Change": "Corrected to match Reports/data-audit.json and docs/MIGRATION_STATUS.md."
+    },
+    {
+      "Id": "docs-stale-single-pkg",
+      "Severity": "low",
+      "Where": "README.md, docs/PREFIX.md",
+      "Problem": "README still described a single PKG and a single-PKG builder; PREFIX.md still said the PKG does not produce the prefix at install time.",
+      "Change": "Both describe the two-package flow."
+    }
+  ],
+  "OpenNotChanged": [
+    {
+      "Id": "profile-never-updated",
+      "Severity": "high",
+      "Where": "Tools/StandaloneLauncher/main.cpp materialize_profile()",
+      "Problem": "The profile is installed only when missing. Any rebuild that changes profile arguments cannot reach a console that already ran the setup once, which still reports 'setup complete'. The console copy matches the bundled file today, so nothing is broken right now.",
+      "Options": "Compare the bundled and existing bytes and replace when different, or version the profile like the prefix marker."
+    },
+    {
+      "Id": "setup-failure-invisible",
+      "Severity": "medium",
+      "Where": "Tools/StandaloneLauncher/main.cpp",
+      "Problem": "On a failed unpack the setup app logs one [ABEP] line and returns to the XMB with no on-screen error; the tile closing looks like success. Only the kernel log shows the failure.",
+      "Options": "Accept and document (current docs mention klog), or show a message before returning."
+    },
+    {
+      "Id": "return-to-shell-unverified",
+      "Severity": "medium",
+      "Where": "Tools/StandaloneLauncher/main.cpp return_to_shell()",
+      "Problem": "sceSystemServiceNavigateToGoHome() followed by an endless sleep replaced the SIGSYS exit, but has never run on the console. If the shell refuses the request the app idles on a black screen.",
+      "Options": "Verify with the rebuilt setup package."
+    },
+    {
+      "Id": "toolchain-depends-on-unity-6000",
+      "Severity": "medium",
+      "Where": "Config/toolchain.json",
+      "Problem": "llvmToolsDirectory points at Unity 6000.6.9f1's bundled Emscripten LLVM; removing that editor breaks the PS4 launcher build. It is unrelated to the pinned 2021.3.6f1 engine and is only used as a compiler.",
+      "Options": "Pin a standalone LLVM or copy the tools under Toolchains/."
+    },
+    {
+      "Id": "report-flag-misleading",
+      "Severity": "low",
+      "Where": "Tools/Build-StandaloneLauncherPkg.ps1 report",
+      "Problem": "RequiresExistingProfileAndWinePrefix is !$includePrefix, so the game report says true although the profile is bundled and installed when missing; only the prefix must already exist.",
+      "Options": "Rename or compute from the profile flag."
+    },
+    {
+      "Id": "static-hash-table",
+      "Severity": "low",
+      "Where": "Tools/Install-Port.ps1",
+      "Problem": "The SHA-256 table is hand-maintained and becomes stale after every rebuild. It fails loudly (mismatch throws), so no silent wrong upload, but it must be updated together with docs/INSTALL.md and Reports/two-pkg-status.json.",
+      "Options": "Read the digests from Reports/setup-pkg-build.json and Reports/one-pkg-game-build.json."
+    },
+    {
+      "Id": "dead-controller-input-path",
+      "Severity": "low",
+      "Where": "PortOverlay/Assets/EpicPort/Runtime/PortInput.cs, ConsoleControls.cs",
+      "Problem": "The shipped profile is mode=keyboard (pad translated to keys), so the joystick axes and Joystick1Button bindings in PortInput and the verify-on-target guard can never run on the shipped route; navigation is driven by KeyCode.Return/arrows/Escape/Tab/Space/H. Dead on this route, not harmful.",
+      "Options": "Keep as PS4-player fallback or trim."
+    },
+    {
+      "Id": "prefix-source-copy-and-staging-gc",
+      "Severity": "low",
+      "Where": "Tools/StandaloneLauncher/main.cpp",
+      "Problem": "A failed unpack leaves .epic-port-lab.tmp behind and a full /data is only discovered mid-copy; there is no free-space check and kPrefixVersion is written to the marker but never read.",
+      "Options": "Remove staging on failure or check space first."
+    },
+    {
+      "Id": "repo-size",
+      "Severity": "medium",
+      "Where": "git repository",
+      "Problem": "The built player Game/Builds (1.58 GB, 792 files) is tracked, so .git is 3.78 GB with no packfile (30274 loose objects); README says the packages are release assets while the player itself is committed. There is also a 62 MB leftover .git/objects/pack/tmp_pack_DewxG1.",
+      "Options": "Keep for the open-source publication, or untrack Game/Builds and let releases carry it; delete the temp pack file."
+    },
+    {
+      "Id": "docs-language",
+      "Severity": "low",
+      "Where": "docs/HANDOFF.md, docs/ORBIS_WIN_RUN.md, docs/MIGRATION_STATUS.md",
+      "Problem": "AGENTS.md requires repo text in English; these three documents are in Polish.",
+      "Options": "Translate or leave as internal history."
+    }
+  ]
+}
