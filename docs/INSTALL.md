@@ -16,7 +16,7 @@ This is a homebrew deployment on a console you own. Nothing here is a Sony-sanct
 install path, and no step has been verified on more than the one console used for
 development.
 
-Build both packages locally using the [build instructions](../README.md#build). The release notes track the launcher, validation and hardware test scope.
+Both packages are attached to the [release](https://github.com/sunnier111/Angry-Birds-Epic-PS4-PORT/releases/tag/setup-01.03-game-01.02). Alternatively, build them locally using the [build instructions](../README.md#build). The release notes track the launcher, validation and hardware test scope.
 
 ## 0. What you need
 

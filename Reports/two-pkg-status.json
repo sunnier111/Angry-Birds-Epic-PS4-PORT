@@ -1,6 +1,12 @@
 {
-  "GeneratedUtc": "2026-12-15T21:03:20.1401205Z",
+  "GeneratedUtc": "2026-12-15T21:47:00Z",
   "Status": "rebuilt-validated-current-hardware-unverified",
+  "Release": {
+    "Tag": "setup-01.03-game-01.02",
+    "Url": "https://github.com/sunnier111/Angry-Birds-Epic-PS4-PORT/releases/tag/setup-01.03-game-01.02",
+    "Assets": "EpicPort-Setup.pkg and AngryBirdsEpic-PS4-Game.pkg are uploaded. GitHub-reported size and SHA-256 match the local files.",
+    "VerifiedUtc": "2026-12-15T21:47:00Z"
+  },
   "Decision": "The single 2.4 GB package was split into two. The player plus the orbis-win runtime already fill GitHub's 2 GiB release-asset limit, so the Wine prefix cannot travel in the same file.",
   "Packages": [
     {

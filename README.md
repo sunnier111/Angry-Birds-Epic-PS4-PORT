@@ -63,7 +63,7 @@ whatever state the package carries, then starts the runtime if the package has o
 
 ## Install on a console
 
-Build the two packages above, then follow the installation guide for setup 01.03 and game 01.02.
+Both packages are attached to the [release](https://github.com/sunnier111/Angry-Birds-Epic-PS4-PORT/releases/tag/setup-01.03-game-01.02). Download them, or build them locally, then follow the installation guide for setup 01.03 and game 01.02.
 
 | Package | What it installs |
 |---------|------------------|
