@@ -1,6 +1,6 @@
 {
-  "GeneratedUtc": "2026-12-13T23:40:00Z",
-  "Status": "implemented-built-validated-partially-observed-on-hardware",
+  "GeneratedUtc": "2026-12-14T22:00:36.414939+00:00",
+  "Status": "rebuilt-validated-current-hardware-unverified",
   "Decision": "The single 2.4 GB package was split into two. The player plus the orbis-win runtime already fill GitHub's 2 GiB release-asset limit, so the Wine prefix cannot travel in the same file.",
   "Packages": [
     {
@@ -10,9 +10,10 @@
       "TitleId": "ABEP00001",
       "ContentId": "IV0000-ABEP00001_00-ABEPICPORT000001",
       "Bytes": 2143879168,
-      "SHA256": "7D4647D85B5D0D25A44BCD1E138DB15AF3A834F926C16E49425F65FFD816FFF9",
+      "SHA256": "A26AFF31D37499C3EBD7160E17963145956D0B67F2D4F93D90DBD6219889A03F",
       "Payload": "player 792 files, embedded orbis-win runtime, runtime profile",
-      "Validation": "PkgTool pkg_validate exit 0, header and content digests OK"
+      "Validation": "pkg_validate exit 0, all 28 checks OK. Extracted eboot.bin magic 4F 15 3D 1D, 17 sce_module PRXs. Extracted SFO title, title ID, content ID and APP_VER match this entry. APP_TYPE=1, ATTRIBUTE=0, SYSTEM_VER=0.",
+      "AppVersion": "01.01"
     },
     {
       "Role": "Setup",
@@ -21,24 +22,25 @@
       "TitleId": "ABEP00002",
       "ContentId": "IV0000-ABEP00002_00-ABEPICPORT000002",
       "Bytes": 471924736,
-      "AppVersion": "01.01",
-      "SHA256": "5C206DB3282450298F568C154A50B2A9C67C42C2B5176F5968DDE1372D0E05AF",
+      "AppVersion": "01.02",
+      "SHA256": "4E14C4D9B3811750925BD0F1159BCF7BDFFB2654B51F0B2DCF208C25C7274C8A",
       "Payload": "Wine prefix 1815 files / 362 805 213 B, runtime profile, all 17 sce_module/*.prx, no player and no runtime",
-      "Validation": "PkgTool pkg_validate exit 0, header and content digests OK; staged eboot.bin starts with the SELF magic 4F 15 3D 1D and carries the bootstrap strings; SFO APP_TYPE=1, ATTRIBUTE=0 (same as the pinned Orbis-Win runtime package, which is what writes /data/prospero-win), SYSTEM_VER=0",
+      "Validation": "pkg_validate exit 0, all 28 checks OK. Extracted eboot.bin magic 4F 15 3D 1D, 17 sce_module PRXs. Extracted SFO title, title ID, content ID and APP_VER match this entry. APP_TYPE=1, ATTRIBUTE=0, SYSTEM_VER=0.",
       "Supersedes": "Artifacts\\EpicPort-Setup-30.pkg (APP_VER 01.00), which reached main and then died on exit with CE-34878-0; and every build that dropped sce_module/, which the kernel refused with CE-36329-3"
     }
   ],
   "Bootstrap": {
     "Shared": "Tools/StandaloneLauncher/main.cpp, one binary in both packages",
-    "Setup": "unpacks /app0/prefix into /data/prospero-win/prefixes/.epic-port-lab.tmp, renames it to epic-port-lab, writes the .abep-bundled marker, installs the profile when missing, then exits because /app0 has no orbiswin_runtime.elf",
-    "Game": "no /app0/prefix, so nothing to unpack; installs the profile when missing and hands over to the embedded runtime",
-    "Safety": "An existing prefix is never modified, so saves survive reinstall; a prefix is renamed into place only after every file copied."
+    "Setup": "Updates the bundled profile when missing or different. Unpacks a missing prefix through the sibling staging directory and renames it on success. Requests the home screen when finished.",
+    "Game": "Updates the bundled profile when missing or different and requires the installed prefix before handing off to the embedded runtime.",
+    "Safety": "Reuses an existing prefix with system.reg or the marker. Refuses an incomplete existing prefix. Removes failed or interrupted staging without following symlinks."
   },
   "StaticChecks": {
     "PowerShellParser": "Tools/Build-StandaloneLauncherPkg.ps1 and Tools/Install-Port.ps1 parse clean",
     "BootstrapCompileLink": "orbis-clang and ld exit 0",
     "PackageValidation": "both packages: pkg_validate exit 0",
-    "RequirementsCheck": "both packages are below the 2 GiB release-asset limit (game by 3.6 MB)"
+    "RequirementsCheck": "both packages are below the 2 GiB release-asset limit (game by 3.6 MB)",
+    "BuildLauncher": "9/9 checks passed (Reports/build-launcher-checks.json)"
   },
   "BugFoundAndFixed": "The first setup build reused the game's title id and content id because a hardcoded pair survived the Mode refactor; installing it would have replaced the game. Removed, rebuilt, and the SFO now reports TITLE_ID ABEP00002.",
   "LaunchCrashRootCause": {
@@ -52,5 +54,7 @@
     "Fix": "The setup package ships the runtime package's whole sce_module/ set (17 PRXs) again. Verified in the built package's GP4 and file table.",
     "RuledOut": "The fself flags never mattered: create-fself.exe defaults to -ptype fake and -paid 0x3800000000000011, so the earlier --paid 0x3800000000000011 and the later --ptype fake produce the same SELF."
   },
-  "PS4HardwareObservation": "Not performed for the current build. The 12:49 UTC build (SHA-256 5C206D...) was uploaded to /data/pkg on the console and has not been launched. Earlier observation: setup-30 reached main on hardware (klog shows [ABEP] existing Wine prefix found, setup complete) and died on exit with CE-34878-0; the later ATTRIBUTE=0 / no-sce_module build never reached main. Nothing here proves that the setup app writes the prefix on a fresh console, that the profile install works, or that the game tile starts afterwards."
+  "PS4HardwareObservation": "unverified for both rebuilt packages. No console connection, upload, installation or launch during this rebuild. Historical observations: The 12:49 UTC build (SHA-256 5C206D...) was uploaded to /data/pkg on the console and has not been launched. Earlier observation: setup-30 reached main on hardware (klog shows [ABEP] existing Wine prefix found, setup complete) and died on exit with CE-34878-0; the later ATTRIBUTE=0 / no-sce_module build never reached main. Nothing here proves that the setup app writes the prefix on a fresh console, that the profile install works, or that the game tile starts afterwards.",
+  "UnityImportCompilation": "Not run during this rebuild. The game package reuses the existing WindowsLab Mono player.",
+  "DesktopPlayTesting": "Not run during this rebuild."
 }

@@ -20,7 +20,7 @@ $title = if ($includePlayer) { 'Angry Birds Epic' } else { 'Epic Port Setup' }
 $titleId = if ($includePlayer) { 'ABEP00001' } else { 'ABEP00002' }
 $contentId = if ($includePlayer) { 'IV0000-ABEP00001_00-ABEPICPORT000001' } else { 'IV0000-ABEP00002_00-ABEPICPORT000002' }
 # Higher than any installed copy so the package installer replaces it instead of refusing.
-$appVersion = if ($includePlayer) { '01.00' } else { '01.01' }
+$appVersion = if ($includePlayer) { '01.01' } else { '01.02' }
 if (!$PackagePath) {
     $PackagePath = Join-Path $root $(if ($includePlayer) { 'Artifacts\AngryBirdsEpic-PS4-Game.pkg' } else { 'Artifacts\EpicPort-Setup.pkg' })
 }
@@ -380,10 +380,10 @@ $report = [ordered]@{
     PackageTool = $pkgToolOrigin
     PackageToolPath = $pkgTool
     RequiresInstalledOrbisWinApp = $false
-    RequiresExistingProfileAndWinePrefix = !$includePrefix
+    RequiresExistingWinePrefix = !$includePrefix
     ProfileBundled = $true
     BootstrapExtractsPrefix = '/app0/prefix -> /data/prospero-win/prefixes/epic-port-lab (present only in the Setup package; never overwrites an existing prefix)'
-    BootstrapInstallsProfile = '/app0/profiles/epic-port-bundled.profile -> /data/prospero-win/profiles/epic-port-bundled.profile (only when missing)'
+    BootstrapInstallsProfile = '/app0/profiles/epic-port-bundled.profile -> /data/prospero-win/profiles/epic-port-bundled.profile (atomic replacement when different)'
     RequiredConsoleProfile = '/data/prospero-win/profiles/epic-port-bundled.profile'
     ProfileFileForConsole = Join-Path $root 'Artifacts\epic-port-bundled.profile'
     ProfileSHA256 = (Get-FileHash -LiteralPath $profilePath -Algorithm SHA256).Hash

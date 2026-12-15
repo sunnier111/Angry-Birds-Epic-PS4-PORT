@@ -5,8 +5,8 @@ installer, and the setup app has to be started once before the game.
 
 | Package | Title ID | Size | SHA-256 |
 |---------|----------|------|---------|
-| `EpicPort-Setup.pkg` | `ABEP00002` | 471 924 736 B | `5C206DB3282450298F568C154A50B2A9C67C42C2B5176F5968DDE1372D0E05AF` |
-| `AngryBirdsEpic-PS4-Game.pkg` | `ABEP00001` | 2 143 879 168 B | `7D4647D85B5D0D25A44BCD1E138DB15AF3A834F926C16E49425F65FFD816FFF9` |
+| `EpicPort-Setup.pkg` | `ABEP00002` | 471 924 736 B | `4E14C4D9B3811750925BD0F1159BCF7BDFFB2654B51F0B2DCF208C25C7274C8A` |
+| `AngryBirdsEpic-PS4-Game.pkg` | `ABEP00001` | 2 143 879 168 B | `A26AFF31D37499C3EBD7160E17963145956D0B67F2D4F93D90DBD6219889A03F` |
 
 Why two: the game player alone is 1.47 GiB and the orbis-win runtime is another 0.5 GiB, so
 a package that also carried the Wine prefix would be 2.4 GiB — more than a release asset can
@@ -68,13 +68,11 @@ On the console:
 2. Select **Epic Port Setup** and confirm the install.
 3. Start the **Epic Port Setup** tile from the XMB. It unpacks 1 815 files into
    `/data/prospero-win/prefixes/epic-port-lab`, writes
-   `/data/prospero-win/profiles/epic-port-bundled.profile`, and returns to the XMB. A few
-   seconds of black screen is normal.
+   `/data/prospero-win/profiles/epic-port-bundled.profile`, and requests a return to the XMB. That return is unverified on hardware.
 4. If the tile shows an error instead, look for the `[ABEP]` lines in the kernel log (TCP
    port 3232) before trying again.
 
-The setup app is safe to run more than once: it leaves an existing prefix untouched, so
-your saves are never overwritten by a reinstall or an update.
+On subsequent runs the launcher preserves an existing prefix and updates the installed runtime profile only if its bytes differ. It removes incomplete staging before retrying an interrupted extraction.
 
 ## 4. Install and start the game
 
@@ -92,7 +90,7 @@ backs out. There is no mouse cursor — navigation is focus based.
 
 | Symptom | What it usually means |
 |---------|----------------------|
-| `CE-34878-0` on the setup tile (before build 31) | The launcher did its work and then exited by syscall, which the kernel refuses for an installed app. Fixed in the current package: the launcher now asks the shell to go home instead. |
+| `CE-34878-0` on the setup tile (before build 31) | The launcher did its work and then exited by syscall, which the kernel refuses for an installed app. The rebuilt launcher asks the shell to go home. The hardware result is unverified. |
 | `CE-36329-3` on the setup tile (builds that dropped `sce_module/`) | The klog shows `exception: 0xa0020102 (PRX_SCE_MODULE_LOAD_ERROR)` and `Lack of a .prx file in /app0/sce_module is detected`; the `copyin: eboot.bin has nonsleeping lock` line above it belongs to the same crash dump and is not a separate fault. Fixed: the current package ships all 17 `sce_module/*.prx` files. |
 | `CE-30008-1` on launch | The launcher could not hand over to the runtime. Check that the game package is the current one (magic bytes of `eboot.bin` are `4F 15 3D 1D`) and that the setup app was run at least once. |
 | Game starts, black window, no game | The runtime came up without the prefix. Run the setup app once, then try the game again. |
@@ -115,7 +113,7 @@ shows an error code before any runtime screen appears.
 
 - Both packages built and digest-validated: yes (`Reports/one-pkg-game-build.json`,
   `Reports/setup-pkg-build.json`).
-- Installed through the package installer, with their XMB tiles: yes.
+- Earlier packages were installed and their XMB tiles observed. Installation of these rebuilt packages is unverified.
 - Game running from its tile: **not verified.** The only recorded tile start returned
   `CE-30008-1` (`Reports/one-pkg-launch-attempt.json`). The orbis-win runtime app itself
   has been observed running and reading the game pad, which is a different thing.

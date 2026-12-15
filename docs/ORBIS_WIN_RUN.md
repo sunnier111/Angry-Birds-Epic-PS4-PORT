@@ -1,197 +1,208 @@
-# Epic przez orbis-win — wybrana próba
+# Epic via orbis-win — the chosen attempt
 
-## Najnowsze ustalenia: prywatne wdrożenie i kompilacja bibliotek
+## Latest findings: private deployment and library compilation
 
-Użytkownik potwierdził prywatną instalację na własnym PS4; bez publicznej publikacji.
-Odnaleziono rzeczywisty log wcześniejszej próby użytkownika:
-Reports/UnityBuild-WindowsLab-38b3a58f45054ee3b372c995af0f8696.log (około 18:01 UTC).
-Potwierdza start/import w Unity 2021.3.6f1 oraz błędy kompilacji pakietów:
+The user confirmed a private installation on their own PS4; no public release.
+The actual log of the user's earlier attempt was found:
+Reports/UnityBuild-WindowsLab-38b3a58f45054ee3b372c995af0f8696.log (around 18:01 UTC).
+It confirms start-up/import in Unity 2021.3.6f1 and package compilation errors:
 Unity Ads 3.7.5: CS0619 ScreenOrientation.Landscape;
 Shader Graph 12.1.7: CS1061 Material.rawRenderQueue.
-To koryguje historyczne stwierdzenia „nigdy nie wykonano importu”. Import nie
-zakończył się sukcesem i nie powstał player.
+This corrects the historical statements that "import was never performed". The
+import did not complete successfully and no player was produced.
 
-Przez Prepare-Port usunięto z manifestu Game niewykorzystywane Ads i Shader Graph.
-W kodzie/zasobach Assets nie znaleziono odwołań do ich API ani plików shadergraph;
-GraphicsSettings używa built-in pipeline. Lock zachowuje wersje pozostałych
-pakietów i usuwa nieosiągalne render-pipelines.core oraz searcher.
-Nie zmieniono silnika ani referencji. Teraz 29 adaptowanych plików zamiast 27.
-6/6 testów PreparationGuard przechodzi, w tym spójność zależności, brak aktualizacji
-wersji i ochrona obcych edycji manifestu. Raport: unity-package-compatibility.json.
-Nie wykonano ponownego importu po tej poprawce; sesja narzędziowa nadal nie ma
-prawidłowego dostępu do WMI/usługi licencji. Nie kasować licencji.
+Through Prepare-Port, the unused Ads and Shader Graph were removed from the Game
+manifest. In the Assets code and assets, no references to their APIs and no
+shadergraph files were found; GraphicsSettings uses the built-in pipeline. The
+lock keeps the versions of the remaining packages and removes the unreachable
+render-pipelines.core and searcher. The engine and the reference were not
+changed. Now 29 adapted files instead of 27. 6/6 PreparationGuard tests pass,
+including dependency consistency, no version updates and protection against
+foreign edits to the manifest. Report: unity-package-compatibility.json.
+No re-import was performed after this fix; the tool session still lacks
+proper access to WMI/the licensing service. Do not delete the licence.
 
-Tools/Test-UnityAssemblyCompile.ps1 użył kompilatora C# dołączonego do Unity2021
-i trzech odpowiedzi kompilatora zapisanych przez rzeczywisty import.
-Firstpass, Assembly-CSharp i Assembly-CSharp-Editor: każdy exit 0.
-Usunięto z kopii odpowiedzi wyłącznie referencje bibliotek należących do usuniętych
-pakietów, według ich asmdef; wyjścia i referencje między trzema kompilowanymi
-bibliotekami skierowano do osobnego Artifacts/UnityAssemblyCompile-*.
-Nie podmieniano cache Unity. Raport: Reports/unity-assembly-compile.json.
-To kompilacja C# z ustawieniami edytora, nie import/serializacja zasobów, Windows
-Player, test gry ani build PS4. Nie traktować DLL jako gry do uruchomienia.
+Tools/Test-UnityAssemblyCompile.ps1 used the C# compiler shipped with Unity2021
+and three compiler responses written by the real import.
+Firstpass, Assembly-CSharp and Assembly-CSharp-Editor: each exit 0.
+Only references to libraries belonging to the removed packages were deleted from
+the copy of the responses, according to their asmdef; outputs and references
+between the three compiled libraries were directed to a separate
+Artifacts/UnityAssemblyCompile-*. The Unity cache was not swapped.
+Report: Reports/unity-assembly-compile.json.
+This is a C# compilation with editor settings, not import/asset serialization,
+a Windows Player, a game test or a PS4 build. Do not treat the DLL as a game to run.
 
-REA sprawdziło nowe DLL: IL-only, bez wymuszenia 32-bit. Main ma 1560 deklaracji
-P/Invoke (1559 RCSSDK, 1 chimera), firstpass ma 0. Nie mylić z wcześniejszym
-wynikiem 0 dla 12 dostarczonych DLL pluginów. Osiągalność P/Invoke podczas
-rozgrywki offline nie została tu wykonana. Raport: unity-compiled-native-boundaries.json.
+REA inspected the new DLL: IL-only, no 32-bit forcing. Main has 1560 P/Invoke
+declarations (1559 RCSSDK, 1 chimera), firstpass has 0. Do not confuse this with
+the earlier result of 0 for the 12 delivered plugin DLLs. P/Invoke reachability
+during offline gameplay was not exercised here. Report: unity-compiled-native-boundaries.json.
 
-Aktualne kontrole środowiska: FTP 192.168.100.212:2121 odrzucone przez uprawnienia
-gniazd hosta; WSL E_ACCESSDENIED; brak Docker Desktop Linux Engine. Referencja
-nie zawiera gotowego EXE. Standardowy PS4Standard odmawia: brak PS4Support,
-standardowego SDK i profilu wejścia potwierdzonego na sprzęcie. Nie ma wdrożenia.
-Źródło autora orbis-win potwierdza wymaganie kompletnego prefiksu na zgodnym Wine
-przygotowanego na Linuksie: https://github.com/plastikman/orbis-win .
-Pobranie dokładnej instrukcji dla v0.0.9 nadal niedostępne (DNS hosta / błąd czytnika).
-Nie generować zgadywanego profilu ani atrap prefiksu. Następny rzeczywisty krok:
-pełny Unity WindowsLab build w środowisku z działającą licencją, potem host Wine,
-prefiks i prywatne wdrożenie przez dostępne połączenie konsoli; osobno test sprzętowy.
+Current environment checks: FTP 192.168.100.212:2121 rejected by host socket
+permissions; WSL E_ACCESSDENIED; no Docker Desktop Linux Engine. The reference
+contains no ready-made EXE. Standard PS4Standard refuses: no PS4Support, no
+standard SDK and no entry profile confirmed on hardware. There is no deployment.
+The orbis-win author's source confirms the requirement of a complete prefix on
+compatible Wine prepared on Linux: https://github.com/plastikman/orbis-win .
+Downloading the exact instructions for v0.0.9 is still unavailable (host DNS /
+reader error). Do not generate a guessed profile or prefix stubs. The next real
+step: a full Unity WindowsLab build in an environment with a working licence,
+then the Wine host, prefix and private deployment over the available console
+connection; a hardware test separately.
 
-## Kontynuacja automatyczna: blokada projektu i WindowsLab
+## Automatic continuation: project lock and WindowsLab
 
-Użytkownik polecił samodzielnie sprawdzać procesy i wykonywać skrypty,
-zamiast przekazywać mu kolejne polecenia. Działać autonomicznie w dostępnym
-zakresie; zgłaszać faktyczne ograniczenia środowiska bez sugerowania
-niepotwierdzonej awarii komputera lub konsoli.
+The user instructed that processes be checked and scripts executed
+independently, instead of handing him further commands. Act autonomously within
+the available scope; report real environment limitations without suggesting an
+unconfirmed failure of the computer or the console.
 
-Wcześniej UnityLockfile rzeczywiście odmawiał wyłącznego otwarcia, ale kolejna
-próba wyłącznego otwarcia powiodła się. Nie ustalono poprzedniego właściciela.
-CIM, tasklist i Restart Manager nie dostarczyły listy właścicieli w tej sesji;
-REA/Frida nie działa z powodu brakującego frida_binding.node.
-Nie usuwano pliku i nie zatrzymywano żadnego istniejącego procesu.
+Earlier, UnityLockfile did refuse the exclusive open, but a subsequent
+attempt at an exclusive open succeeded. The previous owner was not determined.
+CIM, tasklist and Restart Manager did not provide an owner list in this session;
+REA/Frida does not work because frida_binding.node is missing.
+The file was not deleted and no existing process was stopped.
 
-Naprawiono launcher: sama obecność UnityLockfile nie oznacza otwartego edytora.
-Wyłączne otwarcie służy jako kontrola; błąd dostępu nadal blokuje start.
-Unity zachowuje własną kontrolę blokady przy starcie. Dwa dodatkowe testy
-odróżniają zajęty plik od nieużywanej pozostałości i sprawdzają jej zachowanie.
-Łącznie 7/7 testów launchera przechodzi w Windows PowerShell 5.1.
-Raport: Reports/unity-lock-diagnosis.json oraz Reports/build-launcher-checks.json.
+The launcher was fixed: the mere presence of UnityLockfile does not mean the
+editor is open. An exclusive open serves as the check; an access error still
+blocks the start. Unity keeps its own lock check at start-up. Two additional
+tests distinguish a busy file from an unused leftover and check its behaviour.
+In total 7/7 launcher tests pass in Windows PowerShell 5.1.
+Report: Reports/unity-lock-diagnosis.json and Reports/build-launcher-checks.json.
 
-Samodzielnie ponowiono WindowsLab przez Windows PowerShell 5.1.
-Raport tej próby: Reports/build-WindowsLab-autonomous.json; log Unity
-UnityBuild-WindowsLab-4eb6f75ff80a43deb74b6013d6de9f5f.log w Reports.
-Początkowy log ponownie wskazuje błędy WMI i brak kanału usługi licencji.
-Nie utożsamiać uruchomienia procesu ani exit 0 z wykonaniem importu lub buildu.
-Nie zmieniano licencji, referencji ani instalacji Unity w projekcie PS3.
+WindowsLab was re-run independently through Windows PowerShell 5.1.
+Report of this attempt: Reports/build-WindowsLab-autonomous.json; Unity log
+UnityBuild-WindowsLab-4eb6f75ff80a43deb74b6013d6de9f5f.log in Reports.
+The initial log again indicates WMI errors and no licensing service channel.
+Do not equate starting a process or exit 0 with performing an import or build.
+The licence, the reference and the Unity installation in the PS3 project were
+not changed.
 
-Wynik tej próby: Unity wystartowało, po 60 s zgłosiło timeout kanału licencji,
-a zapasowy mechanizm odrzucił identyfikację maszyny. Zakończyło się exit 0,
-bez importu, potwierdzenia BuildReport i bez EpicPortLab.exe. Launcher zwrócił
-niepowodzenie; nie zgłoszono gotowego buildu. Wynik jest ograniczeniem bieżącej
-sesji wykonawczej; nie potwierdza braku ważnej licencji w normalnej sesji użytkownika.
-Nie wykonano desktop play testu, builda PS4 ani obserwacji sprzętowej.
+The result of this attempt: Unity started, after 60 s it reported a licensing
+channel timeout, and the fallback mechanism rejected the machine identification.
+It ended with exit 0, with no import, no BuildReport confirmation and no
+EpicPortLab.exe. The launcher returned a failure; no completed build was
+reported. The result is a limitation of the current execution session; it does
+not confirm the absence of a valid licence in a normal user session.
+No desktop play test, PS4 build or hardware observation was performed.
 
 
-## PowerShell 5.1: blokada uruchamiania skryptów
+## PowerShell 5.1: script execution blocked
 
-Zrzut użytkownika pokazał PSSecurityException przed startem Unity.
-Build-Port.ps1 dostosowano do .NET Framework/PowerShell 5.1: używa
-ProcessStartInfo.Arguments z cytowanymi ścieżkami zamiast niedostępnego ArgumentList.
-Inspekcja WindowsLab przez Windows PowerShell 5.1 przeszła; Unity nie uruchamiano
-w tej inspekcji. Raport: Reports/build-WindowsLab-ps51-inspection.json.
+The user's screenshot showed a PSSecurityException before Unity started.
+Build-Port.ps1 was adapted for .NET Framework/PowerShell 5.1: it uses
+ProcessStartInfo.Arguments with quoted paths instead of the unavailable ArgumentList.
+The WindowsLab inspection through Windows PowerShell 5.1 passed; Unity was not
+started during that inspection. Report: Reports/build-WindowsLab-ps51-inspection.json.
 
-W zwykłym terminalu użytkownika, w katalogu PS4 PORT, wykonać:
+In the user's normal terminal, in the PS4 PORT directory, run:
 
 ```powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Tools\Build-Port.ps1 -Target WindowsLab -UnityEditorPath 'C:\Users\brun1\Documents\ChatGPT\PS3 PORT-private\tools\Unity2021\2021.3.6f1\Editor\Unity.exe'
 ```
 
-ExecutionPolicy dotyczy tylko nowego procesu; nie zmienia ustawień na stałe.
-To usuwa lokalną blokadę skryptu. Nie potwierdza usunięcia wcześniejszego
-problemu z licencją, importu Unity, gotowego Windows Player ani działania na PS4.
+ExecutionPolicy applies only to the new process; it does not change the
+settings permanently. This removes the local script block. It does not confirm
+that the earlier licence problem is gone, nor a Unity import, a completed
+Windows Player or operation on the PS4.
 
-## Aktualizacja: Unity 2021 znalezione, próba WindowsLab
+## Update: Unity 2021 found, WindowsLab attempt
 
-Wskazany przez użytkownika edytor istnieje:
+The editor indicated by the user exists:
 `C:\Users\brun1\Documents\ChatGPT\PS3 PORT-private\tools\Unity2021\2021.3.6f1\Editor\Unity.exe`.
-Wersja pliku: `2021.3.6f1_7da38d85baf6`; moduł WindowsStandaloneSupport obecny.
-Nie zmieniano projektu PS3 ani instalacji edytora.
-Poprawiono Build-Port.ps1: dopuszcza dokładną wersję z opcjonalnym hashem rewizji.
-Test rzeczywistego edytora odtwarzał odmowę przed poprawką; po poprawce 5/5
-kontroli launchera przechodzi, bez uruchamiania Unity przez testy.
+File version: `2021.3.6f1_7da38d85baf6`; the WindowsStandaloneSupport module is present.
+The PS3 project and the editor installation were not changed.
+Build-Port.ps1 was fixed: it accepts the exact version with an optional revision hash.
+A test with the real editor reproduced the refusal before the fix; after the fix
+5/5 launcher checks pass, without the tests starting Unity.
 
-Rzeczywista próba WindowsLab uruchomiła Unity, ale zakończyła się przed importem:
-błędy WMI, timeout IPC usługi licencji i odrzucenie identyfikatora komputera
-przez zapasowy mechanizm licencji. Przyczyny poza ograniczeniami sesji nie
-potwierdzono. Nie usuwać ani nie zmieniać licencji użytkownika na tej podstawie.
-Unity zwróciło exit 0, ale launcher nie uznał buildu za udany: brak playera
-oraz świeżego potwierdzenia BuildReport. Raport: Reports/build-WindowsLab.json;
-log wskazany w raporcie. Instalacja: Reports/unity-2021-installation-observed.json.
-Nie wykonano importu/kompilacji w Unity, testu gry na PC, builda PS4 ani obserwacji PS4.
+The real WindowsLab attempt started Unity but ended before import:
+WMI errors, licensing service IPC timeout and rejection of the computer
+identifier by the fallback licensing mechanism. The causes beyond session
+limitations were not confirmed. Do not delete or change the user's licence on
+that basis. Unity returned exit 0, but the launcher did not consider the build
+successful: no player and no fresh BuildReport confirmation. Report:
+Reports/build-WindowsLab.json; log indicated in the report. Installation:
+Reports/unity-2021-installation-observed.json.
+No import/compilation in Unity, no PC game test, no PS4 build and no PS4
+observation was performed.
 
-Użytkownik przypomniał ponytail, graphify i REA. Instrukcje ponytail oraz graphify
-odczytano z podanych przez niego lokalizacji. Graphify query wskazało launcher,
-PortBuild i SourceCompileAudit; graf jest historyczny i nie dowodzi bieżącego stanu.
-Nie przebudowywano całego grafu. REA statycznie odczytało CoreModule z podanej
-instalacji (Reports/unity-2021-rea.json), bez uruchomienia biblioteki.
+The user reminded about ponytail, graphify and REA. The ponytail and graphify
+instructions were read from the locations he provided. Graphify query pointed
+to the launcher, PortBuild and SourceCompileAudit; the graph is historical and
+does not prove the current state. The whole graph was not rebuilt. REA statically
+read CoreModule from the indicated installation (Reports/unity-2021-rea.json),
+without running the library.
 
-Następna próba w zwykłym PowerShellu użytkownika (z dostępną usługą licencji):
+The next attempt in the user's normal PowerShell (with the licensing service
+available):
 
 ```powershell
 Set-Location -LiteralPath 'C:\Users\brun1\Documents\ChatGPT\PS4 PORT'
 .\Tools\Build-Port.ps1 -Target WindowsLab -UnityEditorPath 'C:\Users\brun1\Documents\ChatGPT\PS3 PORT-private\tools\Unity2021\2021.3.6f1\Editor\Unity.exe'
 ```
 
-Jeśli także zwykła sesja zgłosi licencję, sprawdzić jej aktywację w Unity Hub.
-Sam błąd sesji narzędziowej nie uzasadnia kasowania istniejącej licencji.
-### Kontrola statyczna API Unity 2021
+If the normal session also reports a licence, check its activation in Unity Hub.
+The tool session error alone does not justify deleting an existing licence.
+### Unity 2021 API static check
 
-Reports/source-compile-audit-unity2021.json: referencja 2 błędy, Game 0 błędów,
-0 nowych błędów. To porównanie Roslyn/.NET 8 z API wskazanego Unity 2021,
-bez importu zasobów i bez odtworzenia granic assembly/package Unity.
-Pierwszy wynik (13 błędów referencji, 2 w Game) zachowano w raporcie
-source-compile-audit-unity2021-initial-probe.json. Dwa błędy Game pochodziły
-z brakującego UNITY_5_5_OR_NEWER w audytorze, a nie z potrzebnej zmiany NGUI.
-Poprawiono audytor i dodano listę symboli do raportu; nie zmieniano gry.
-Ta aktualizacja zastępuje wcześniejsze stwierdzenia o braku zainstalowanego edytora.
+Reports/source-compile-audit-unity2021.json: reference 2 errors, Game 0 errors,
+0 new errors. This is a comparison of Roslyn/.NET 8 with the API of the indicated
+Unity 2021, without asset import and without reproducing Unity's assembly/package
+boundaries. The first result (13 reference errors, 2 in Game) is kept in the report
+source-compile-audit-unity2021-initial-probe.json. The two Game errors came
+from a missing UNITY_5_5_OR_NEWER in the auditor, not from a needed NGUI change.
+The auditor was fixed and a symbol list was added to the report; the game was not
+changed. This update replaces earlier statements about no installed editor.
 
-## Aktualizacja po pobraniu, 22 listopada 2026, 16:49 UTC
+## Update after download, 22 November 2026, 16:49 UTC
 
-Oba pliki z `Reports/prerequisite-downloads.json` są lokalnie dostępne.
-Ponowne SHA-256 potwierdziło przypięty pakiet orbis-win oraz instalator Unity
-2021.3.6f1 (A17EFFB06C2CE56D3699F5713E47E9F7BDFFC797ABE6E13595A2D867093083FD).
-Podpis instalatora ma status Valid i wskazuje Unity Technologies ApS.
-Historyczne informacje o braku pobranych plików poniżej są nieaktualne.
+Both files from `Reports/prerequisite-downloads.json` are locally available.
+A re-check of SHA-256 confirmed the pinned orbis-win package and the Unity
+2021.3.6f1 installer (A17EFFB06C2CE56D3699F5713E47E9F7BDFFC797ABE6E13595A2D867093083FD).
+The installer signature has status Valid and points to Unity Technologies ApS.
+The historical information about missing downloaded files below is out of date.
 
-Próba uruchomienia instalatora przez Process.Start, z `/S` i docelowym katalogiem
-`Toolchains/Unity/2021.3.6f1`, została odrzucona przed uzyskaniem procesu:
-„Nieprawidłowa relokacja biblioteki DLL systemu”. Nie ustalono przyczyny.
-Nie wykonywano eskalacji uprawnień ani zmian systemowych w celu obejścia błędu.
-Dokładny wynik: `Reports/unity-2021-install.json`. Nie ma zainstalowanego edytora
-2021.3.6f1 ani wykonanego importu, kompilacji Unity czy testu gry.
+An attempt to start the installer through Process.Start, with `/S` and the target
+directory `Toolchains/Unity/2021.3.6f1`, was rejected before a process was obtained:
+"Nieprawidłowa relokacja biblioteki DLL systemu" (invalid system DLL relocation). The cause was not determined.
+No privilege escalation or system changes were made to work around the error.
+Exact result: `Reports/unity-2021-install.json`. There is no installed 2021.3.6f1
+editor and no performed import, Unity compilation or game test.
 
-Ponowne `Prepare-Port.ps1` zakończyło się sukcesem: 27 adaptacji i 12 prefabów
-fontów; referencja pozostaje bez zmian. Inspekcja WindowsLab nadal zgłasza
-brak przypiętego edytora. Pakiet runtime nie jest już brakującym wejściem,
-ale nadal potrzebne są Windows Player oraz kompletny prefiks Wine z profilem.
-Nie wykonano builda PS4, transferu ani obserwacji sprzętowej.
+A re-run of `Prepare-Port.ps1` succeeded: 27 adaptations and 12 font prefabs;
+the reference remains unchanged. The WindowsLab inspection still reports
+no pinned editor. The runtime package is no longer the missing input,
+but a Windows Player and a complete Wine prefix with a profile are still needed.
+No PS4 build, transfer or hardware observation was performed.
 
-Następny krok wymaga uruchomienia instalatora w zwykłej sesji Windows:
+The next step requires running the installer in a normal Windows session:
 
 ```powershell
 & 'C:\Users\brun1\Documents\ChatGPT\PS4 PORT\Toolchains\orbis-win-runtime\UnitySetup64-2021.3.6f1.exe'
 ```
 
-Wybrać katalog instalacji `C:\Users\brun1\Documents\ChatGPT\PS4 PORT\Toolchains\Unity\2021.3.6f1`.
-Po ukończeniu instalacji i zapewnieniu aktywnej licencji:
+Choose the installation directory `C:\Users\brun1\Documents\ChatGPT\PS4 PORT\Toolchains\Unity\2021.3.6f1`.
+After the installation completes and an active licence is in place:
 
 ```powershell
 Set-Location -LiteralPath 'C:\Users\brun1\Documents\ChatGPT\PS4 PORT'
 .\Tools\Build-Port.ps1 -Target WindowsLab -UnityEditorPath "$PWD\Toolchains\Unity\2021.3.6f1\Editor\Unity.exe"
 ```
 
-Jeśli instalacja użyje innego katalogu, podać rzeczywistą ścieżkę przez
-`-UnityEditorPath`. Nie otwierać projektu w Unity 6000 jako zamienniku.
+If the installation uses a different directory, pass the real path through
+`-UnityEditorPath`. Do not open the project in Unity 6000 as a substitute.
 
-Użytkownik wybrał tę ścieżkę 22 listopada 2026. Jest to eksperymentalne
-uruchomienie Windows Player przez Wine na PS4. Nie jest natywnym buildem gry PS4.
-Nie zmieniono silnika, danych ani implementacji rozgrywki na inną wersję.
+The user chose this route on 22 November 2026. It is an experimental
+run of a Windows Player through Wine on the PS4. It is not a native PS4 build
+of the game. The engine, data and gameplay implementation were not changed to
+another version.
 
-Konfiguracja: `Config/orbis-win.json`. Przypięto wydanie autora v0.0.9,
-APP_VER 02.99 i opublikowany SHA-256 instalatora. Nie pobrano instalatora.
-Nie używać automatycznie dowolnego pliku opisanego jako latest.
+Configuration: `Config/orbis-win.json`. The author's release v0.0.9 was pinned,
+APP_VER 02.99 and the published SHA-256 of the installer. The installer was not
+downloaded. Do not automatically use any file described as latest.
 
-## Lokalna sekwencja
+## Local sequence
 
 ```powershell
 .\Tools\Prepare-Port.ps1
@@ -199,65 +210,65 @@ Nie używać automatycznie dowolnego pliku opisanego jako latest.
 & 'C:\Users\brun1\AppData\Local\Python\pythoncore-3.14-64\python.exe' Tools/Prepare-OrbisWin.py
 ```
 
-Pierwszy build wymaga Unity 2021.3.6f1 Windows, bez modułu PS4. Standardowy
-WindowsLab używa Mono i oddzielnej tożsamości zapisu. Nie czytać istniejącego
-profilu EpicPC. Build, import i pierwsza walka na PC nie zostały wykonane.
+The first build requires Unity 2021.3.6f1 Windows, without the PS4 module. Standard
+WindowsLab uses Mono and a separate save identity. Do not read the existing
+EpicPC profile. The build, the import and the first fight on PC were not performed.
 
-`Prepare-OrbisWin.py` domyślnie sprawdza:
+`Prepare-OrbisWin.py` checks by default:
 
-- Game/Builds/WindowsLab: EXE x86_64 i podstawowe pliki Mono playera;
-- Toolchains/orbis-win-runtime: instalator o hashu przypiętego wydania;
-- Artifacts/orbis-win-library: prefiks epic-port-lab i odpowiadający mu profil.
+- Game/Builds/WindowsLab: an x86_64 EXE and the basic Mono player files;
+- Toolchains/orbis-win-runtime: an installer with the hash of the pinned release;
+- Artifacts/orbis-win-library: the epic-port-lab prefix and its matching profile.
 
-Ścieżki można wskazać przez `--game`, `--runtime`, `--library` i `--report`.
-Narzędzie tylko czyta wejścia i zapisuje raport. Nie tworzy profilu o zgadywanej
-składni, nie kopiuje zapisów i niczego nie wysyła na konsolę. Pliki gry,
-prefiks i instalator pozostają wyłączone z pakietu narzędzi.
+Paths can be given through `--game`, `--runtime`, `--library` and `--report`.
+The tool only reads inputs and writes a report. It does not create a profile with
+guessed syntax, does not copy saves and sends nothing to the console. The game
+files, the prefix and the installer remain excluded from the tool package.
 
-Na działającym Linuksie przygotować kompletny prefiks Wine narzędziami upstream
-w rewizji zgodnej z wybranym runtime'em. Umieścić player w
-`drive_c/Games/EpicPortLab`, a profil w `profiles/epic-port-lab.profile`.
-Profil musi nazywać właściwy EXE, prefiks, architekturę i renderer. Dokumentacja
-przykładu pe32 nie wystarcza do potwierdzenia parsera dla naszego x86_64.
-Następnie sprawdzić pełne zależności, DXVK i Mono oraz zachowanie na sprzęcie.
-Wynik `inputs-present-unverified` potwierdza wyłącznie lokalne warunki,
-nie poprawność całego prefiksu ani działanie gry.
+On a working Linux, prepare a complete Wine prefix with the upstream tools at a
+revision consistent with the chosen runtime. Place the player in
+`drive_c/Games/EpicPortLab` and the profile in `profiles/epic-port-lab.profile`.
+The profile must name the correct EXE, prefix, architecture and renderer. The
+pe32 example documentation is not enough to confirm the parser for our x86_64.
+Then check the full dependencies, DXVK and Mono, and the behaviour on hardware.
+The `inputs-present-unverified` result confirms only the local conditions,
+not the correctness of the whole prefix or that the game runs.
 
-## Wyniki bieżącej próby
+## Results of the current attempt
 
-`Reports/orbis-win-preparation.json`: blocked — brak playera, runtime'u
-i prefiksu. `Reports/build-WindowsLab.json`: blocked — brak edytora.
-Git clone orbis-win zatrzymał się na `Could not resolve host: github.com`.
-Z wcześniejszych prób: WSL zwraca E_ACCESSDENIED, Docker Linux Engine niedostępny.
-Nie pobrano ani nie wykonano zewnętrznego kodu. Nie ma instalacji konsolowej.
+`Reports/orbis-win-preparation.json`: blocked — no player, runtime
+and prefix. `Reports/build-WindowsLab.json`: blocked — no editor.
+The orbis-win git clone stopped at `Could not resolve host: github.com`.
+From earlier attempts: WSL returns E_ACCESSDENIED, Docker Linux Engine unavailable.
+No external code was downloaded or run. There is no console installation.
 
-Sześć testów walidatora przechodzi na syntetycznych plikach. Obejmują zły hash,
-nieprawidłowy EXE, starą kopię w prefiksie, obcy profil, brak rejestru i brak
-fałszywego potwierdzenia wykonania. Nie są testami samego Wine.
+Six validator tests pass on synthetic files. They cover a wrong hash,
+an invalid EXE, an old copy in the prefix, a foreign profile, a missing registry
+and the absence of a false confirmation of execution. They are not tests of Wine itself.
 
-## Źródła i dalszy pomiar
+## Sources and further measurement
 
-- [Wydanie runtime'u](https://github.com/plastikman/orbis-win/releases/tag/v0.0.9)
-- [Instalacja gier](https://github.com/plastikman/orbis-win/blob/main/docs/INSTALLING-GAMES.md)
-- [Architektura upstream](https://github.com/mpereiraesaa/prospero-win/blob/main/docs/ARCHITECTURE.md)
+- [Runtime release](https://github.com/plastikman/orbis-win/releases/tag/v0.0.9)
+- [Installing games](https://github.com/plastikman/orbis-win/blob/main/docs/INSTALLING-GAMES.md)
+- [Upstream architecture](https://github.com/mpereiraesaa/prospero-win/blob/main/docs/ARCHITECTURE.md)
 
-Autor wydania v0.0.8 opisuje renderowanie niektórych 64-bitowych tytułów, ale
-również zatrzymania podczas startu. To nie potwierdza Epic. Po dostarczeniu
-wszystkich wejść potrzebna jest osobna próba zgodności konsoli, uruchomienia
-Mono/UnityPlayer, obrazu, dźwięku, wejścia, zapisu oraz wznowienia. Zachować logi
-konkretnej sesji. Pakiet orbis-win jest hostem runtime'u, nie gotowym pakietem Epic.
+The author of release v0.0.8 describes rendering of some 64-bit titles, but
+also stalls during start-up. This does not confirm Epic. Once all inputs are
+supplied, a separate console compatibility attempt is needed for start-up,
+Mono/UnityPlayer, image, sound, input, save and resume. Keep the logs of that
+specific session. The orbis-win package is a runtime host, not a ready Epic package.
 
-## Kontrola calej kopii playera — 22 listopada 2026
+## Full player copy check — 22 November 2026
 
-Prepare-OrbisWin sprawdza teraz kazdy plik wybranego buildu WindowsLab wobec
-kopii w prefiksie: obecnosc, rozmiar i SHA-256. Wczesniej porownywano tylko EXE.
-Trzy regresje odtworzyly przyjecie brakujacego UnityPlayer.dll, starego
-Assembly-CSharp.dll i brakujacego dodatkowego zasobu. Po poprawce 9/9 testow
-syntetycznych przechodzi. Realna walidacja pozostaje blocked: brak playera,
-prefiksu i profilu. Runtime ma zgodny przypiety hash; nie wykonano instalacji.
-Instrukcja glowna autora dostepna przez wyszukiwanie potwierdza koniecznosc
-kompletnego prefiksu. Nie uzyskano dokladnego parsera v0.0.9 ani rewizji Wine;
-nie generowano zgadywanego profilu. Brak importu Unity, testu PC, buildu PS4
-oraz obserwacji sprzetowej. Referencja, zapisy i konsola bez zmian.
-Raporty: Reports/orbis-win-payload-change.json,
+Prepare-OrbisWin now checks every file of the selected WindowsLab build against
+the copy in the prefix: presence, size and SHA-256. Previously only the EXE was compared.
+Three regressions reproduced acceptance of a missing UnityPlayer.dll, an old
+Assembly-CSharp.dll and a missing additional asset. After the fix 9/9 synthetic
+tests pass. Real validation remains blocked: no player, prefix and profile.
+The runtime has a matching pinned hash; no installation was performed.
+The author's main instructions, available through search, confirm the need for a
+complete prefix. The exact v0.0.9 parser and the Wine revision were not obtained;
+no guessed profile was generated. No Unity import, PC test, PS4 build
+or hardware observation. Reference, saves and console unchanged.
+Reports: Reports/orbis-win-payload-change.json,
 Reports/orbis-win-checks.json, Reports/orbis-win-full-player-validation.json.

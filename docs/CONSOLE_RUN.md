@@ -1,11 +1,11 @@
-# Przygotowanie builda i próby na PS4
+# Build preparation and attempts on the PS4
 
-Obecny wynik: **BLOCKED**, Unity nie zostało uruchomione. Brakuje edytora
-2021.3.6f1, standardowego zestawu Unity PS4 i zweryfikowanego profilu wejścia.
-Niezależnie od tych braków ścieżka silnika na konsoli homebrew pozostaje
-nierozwiązana. OpenOrbis przeszedł próbę natywnego linkowania, ale nie buduje gry Unity.
+Current result: **BLOCKED**, Unity was not started. Missing are the 2021.3.6f1
+editor, the standard Unity PS4 set and a verified entry profile.
+Regardless of these gaps, the engine route on the homebrew console remains
+unresolved. OpenOrbis passed a native linking test, but it does not build a Unity game.
 
-## Polecenia lokalne
+## Local commands
 
 ```powershell
 .\Tools\Prepare-Port.ps1
@@ -13,36 +13,39 @@ nierozwiązana. OpenOrbis przeszedł próbę natywnego linkowania, ale nie buduj
 .\Tools\Build-Port.ps1 -Target PS4Standard -InspectOnly
 ```
 
-Po dostarczeniu zgodnego edytora można pominąć `-InspectOnly`, aby wykonać build.
-Opcjonalny `-UnityEditorPath` wskazuje Unity.exe; skrypt sprawdza wersję pliku,
-nie przyjmuje dowolnego edytora jako zgodnego. Nie podmieniaj Unity 2021 na Unity 6000.
-PS4Standard oznacza standardowy backend Unity; nie jest to komenda eksportu homebrew.
+Once a compatible editor is supplied, `-InspectOnly` can be omitted to perform the build.
+The optional `-UnityEditorPath` points to Unity.exe; the script checks the file
+version and does not accept an arbitrary editor as compatible. Do not replace Unity 2021 with Unity 6000.
+PS4Standard means the standard Unity backend; it is not a homebrew export command.
 
-Skrypt odmawia nadpisania niepustego katalogu wynikowego oraz uruchomienia
-drugiego edytora na otwartym projekcie. Dotychczasowy build należy zachować lub
-przenieść ręcznie. Nie kasuje wyników ani zapisów. Raport `Reports/build-*.json`
-powstaje także po błędzie. Wywołanie Unity ma osobny log. Build zakończony sukcesem
-zapisuje świeże potwierdzenie `Game/Builds/build-*.json` z wynikiem Unity,
-wersją silnika, liczbą scen, ścieżką i rozmiarem wyniku. Sam exit 0 nie wystarcza.
-Raporty i logi nie są dowodem poprawnej rozgrywki.
+The script refuses to overwrite a non-empty output directory and to start a
+second editor on an open project. The existing build must be kept or moved by
+hand. It does not delete results or saves. The `Reports/build-*.json` report is
+written even after an error. The Unity invocation has a separate log. A build
+that completes successfully writes a fresh `Game/Builds/build-*.json`
+confirmation with the Unity result, engine version, scene count, path and size
+of the output. Exit 0 alone is not enough.
+Reports and logs are not proof of correct gameplay.
 
-## Próba na konsoli po uzyskaniu działającego backendu
+## Console attempt after obtaining a working backend
 
-Najpierw ustalić zgodność wynikowego formatu i sposobu pakowania z rzeczywistym
-środowiskiem użytkownika. Nie wywodzić kompatybilności ze zgłoszonej nazwy HEN
-ani samego połączenia FTP. Na tym etapie nie ma pliku gry do instalacji.
+First establish the compatibility of the resulting format and packaging method
+with the user's actual environment. Do not derive compatibility from the reported
+HEN name or from the FTP connection alone. At this stage there is no game file to install.
 
-Przed transferem zachować hash i raport konkretnego builda oraz potwierdzić
-tożsamość konsoli i wersje jej środowiska. Wybrać profil testowy z osobnym zapisem;
-nie nadpisywać istniejącego EpicPC ani innych zapisów. Pakowanie, instalacja
-i uruchomienie wymagają osobnych dowodów. Żaden z obecnych skryptów nie wdraża gry.
+Before the transfer, keep the hash and report of the specific build and confirm
+the console identity and the versions of its environment. Choose a test profile
+with a separate save; do not overwrite the existing EpicPC or other saves.
+Packaging, installation and launching each require separate evidence. None of
+the current scripts deploys the game.
 
-Pierwsza sesja powinna odnotować kolejno: zimny start offline do mapy, pełną
-początkową walkę padem, powrót do mapy, zapis i ponowne uruchomienie, odłączenie
-pada podczas gestu, pauzę/wznowienie oraz odmowę zapisu i odzyskanie po niej.
-Sprawdzić polski/angielski i przełączenie CJK z fontami. Zmierzyć czasy klatek
-i pamięć na bazowym PS4; 1080p/60 pozostaje celem, nie wynikiem pomiaru.
-Oddzielić obserwacje sprzętowe od wyników testów .NET i od logów kompilatora.
+The first session should record, in order: a cold offline start to the map, a full
+initial fight with the gamepad, the return to the map, saving and restarting,
+disconnecting the gamepad during a gesture, pause/resume, and a save refusal and
+recovery after it. Check Polish/English and the CJK switch with fonts. Measure frame
+times and memory on a base PS4; 1080p/60 remains a goal, not a measurement result.
+Keep hardware observations separate from .NET test results and from compiler logs.
 
-Znany brak danych: `UpgradeChest_Large` nie występuje w referencji; osiągalność
-tej deklaracji wymaga testu gry. Nie zamieniać skrzyni na inny prefab bez analizy.
+Known data gap: `UpgradeChest_Large` does not occur in the reference; the
+reachability of that declaration requires a game test. Do not replace the chest
+with another prefab without analysis.

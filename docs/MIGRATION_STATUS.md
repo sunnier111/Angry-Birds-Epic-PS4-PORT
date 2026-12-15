@@ -1,717 +1,678 @@
-# Status portu Angry Birds Epic na PS4
+# Angry Birds Epic PS4 port status
 
-## 24 listopada — One-PKG zainstalowany, start nieudany; nowa ikona przygotowana
+## 24 November — One-PKG installed, launch failed, new icon prepared
 
-Zbudowano `Artifacts/AngryBirdsEpic-PS4-OnePkg.pkg`: 2,143,354,880 bajtów,
-SHA-256 `B65C54E522CFC9F8CB6E61E8A18B9982C9BD91286C642DC162AE03C0E61B8A9C`.
-PKG zawiera 792 pliki WindowsLab oraz Orbis-Win v0.0.9 jako osadzony runtime.
-Statyczne sprawdzenie digestu/metadanych PKG i odczyt zwrotny z FTP ze zgodnym
-SHA-256 zakończone. GoldHEN dodał pakiet do Pobranych; po weryfikacji pojawiła
-się kafelka `ABEP00001`, a FTP potwierdza pełny `app.pkg` (2,143,354,880 B),
-metadane oraz ikonę. Start z XMB zwrócił `CE-30008-1` („Nie można uruchomić
-aplikacji”), więc łańcuch eboot → bootstrap → runtime nie jest zaliczony.
-Profil `epic-port-bundled.profile` jest odrębnie wystawiony w
-`/data/prospero-win/profiles/`; jego hash po FTP jest zgodny. Szczegóły:
-`Reports/one-pkg-console-staging.json`, `Reports/one-pkg-launch-attempt.json`.
+Built `Artifacts/AngryBirdsEpic-PS4-OnePkg.pkg`: 2,143,354,880 bytes, SHA-256
+`B65C54E522CFC9F8CB6E61E8A18B9982C9BD91286C642DC162AE03C0E61B8A9C`. The PKG includes 792
+WindowsLab files and the embedded Orbis-Win v0.0.9 runtime. Static PKG digest and metadata
+checks passed, and the FTP readback matched the SHA-256. GoldHEN added the package to Downloads.
+After verification, the `ABEP00001` tile appeared and FTP confirmed the full `app.pkg`
+(2,143,354,880 B), metadata and icon. The XMB launch returned `CE-30008-1` (“Cannot start the
+application”). The eboot → bootstrap → runtime chain did not pass. The separate profile
+`epic-port-bundled.profile` is in `/data/prospero-win/profiles/` and its hash matched over FTP.
+Details: `Reports/one-pkg-console-staging.json`, `Reports/one-pkg-launch-attempt.json`.
 
-Oddzielna aplikacja Orbis-Win nie jest wymagana do instalacji/uruchomienia tej
-kafelki — runtime jest dołączony do PKG. Nadal wymagany jest kompletny istniejący
-Wine prefix `/data/prospero-win/prefixes/epic-port-lab`; pakiet go nie zawiera
-i korzysta z istniejącego profilu gry/zapisów bez ich nadpisania. Jest to
-WindowsLab uruchamiany eksperymentalnym runtime'em homebrew, nie natywny build
-Unity PS4. Użytkownik przekazał nową ikonę do następnego PKG; przeskalowano ją
-do 512×512 RGB (`Artifacts/AngryBirdsEpic-PS4-AppIcon.png`, SHA-256
-`4D54B46C21DDFA79596F8EDC9EC3462364609D644A276487621476CEA1EAD1B1`).
-Builder używa jej teraz domyślnie. Najpierw naprawić błąd startu, potem zbudować
-i ponownie przetestować. Patrz także `docs/HANDOFF.md`.
+This tile includes its runtime in the PKG and needs no separate Orbis-Win app for installation
+or launch. It still requires the existing full Wine prefix
+`/data/prospero-win/prefixes/epic-port-lab`, which the package does not include. It reuses the
+existing game profile and saves without overwriting them. This is WindowsLab with an
+experimental homebrew runtime, not a native Unity PS4 build. The user's new icon for the next
+PKG was scaled to 512×512 RGB (`Artifacts/AngryBirdsEpic-PS4-AppIcon.png`, SHA-256
+`4D54B46C21DDFA79596F8EDC9EC3462364609D644A276487621476CEA1EAD1B1`). The builder now uses it by
+default. Fix the launch error first, then rebuild and retest. See also `docs/HANDOFF.md`.
 
-## 24 listopada — poprawka cen Lucky Coin / dostępności Elite przygotowana
+## 24 November — fixes prepared for Lucky Coin prices and Elite availability
 
-Użytkownik potwierdził, że poprzednio przesłana implementacja cen nie działała,
-a oferta Elite nie obejmowała wszystkich klas. Przyczyna cen: wcześniejszy kod
-próbował modyfikować niewłaściwy typ rekordów ofert. Nowa implementacja dodaje
-oferty zakupowe w sklepie miękkiej waluty, z zawartością 5/50/500 Lucky Coins
-i ceną 100/900/8000 złota; zakup i widok korzystają z tych samych wymagań.
-Widoczność Elite wylicza właściwego ptaka, klasę bazową oraz brak posiadanej
-skórki, pomija blokadę `unlock_skins` i sprzedaż. Dwa sztuczne duplikaty błędnie
-przypisane do białego ptaka są ukryte.
+The user confirmed that the previous upload did not change prices and that some classes lacked
+Elite offers. The pricing code targeted the wrong type of offer record. The new implementation
+adds 5/50/500 Lucky Coin bundles to the soft-currency shop for 100/900/8000 gold. The purchase
+and display use the same requirements. Elite visibility checks for the appropriate bird,
+ownership of the base class and absence of the skin. It no longer depends on `unlock_skins` or a
+sale. Two spurious duplicates incorrectly assigned to the white bird are hidden.
 
-WindowsLab zbudowany w przypiętym Unity 2021.3.6f1:
-`Reports/build-WindowsLab-coin-store-fix.json`. Staging Orbis-Win zwalidowany
-bez blockerów. Po potwierdzeniu zamknięcia gry pobrano 5 nowszych plików PS4,
-zachowano kopię zapisu, wysłano 3 pliki gry i odczytano SHA przez FTP:
-`Reports/ps4-coin-store-fix-verified.json`. Usuniętych plików: 0.
-Nie wykonano nowego testu gry po aktualizacji; to WindowsLab przez Orbis-Win,
-a nie natywny build Unity dla PS4.
+WindowsLab was built with the pinned Unity 2021.3.6f1 editor
+(`Reports/build-WindowsLab-coin-store-fix.json`). Orbis-Win staging validation reported no
+blockers. After the user confirmed the game was closed, 5 newer PS4 files were pulled, the save
+was backed up, 3 game files were uploaded and the hashes were read back over FTP
+(`Reports/ps4-coin-store-fix-verified.json`). Files deleted: 0. No new gameplay test followed
+this update. This build uses WindowsLab through Orbis-Win, not the native Unity PS4 backend.
 
-## 24 listopada — sklep Lucky Coin / Elite przesłany do prefiksu Orbis-Win
+## 24 November — Lucky Coin and Elite shop update transferred to the Orbis-Win prefix
 
-Port ustawia ceny paczek Lucky Coin: x5 = 100, x50 = 900, x500 = 8000.
-Skórki Elite w sklepie klasowym są dostępne po zakupie odpowiedniej klasy,
-bez wcześniejszego odblokowania `unlock_skins` ani oczekiwania na promocję.
-Warunek zakupu nadal wymaga bazowej klasy i ceny w Lucky Coins.
+The port sets Lucky Coin pack prices to x5 = 100, x50 = 900, x500 = 8000. Elite skins appear in
+the class shop once the corresponding class is purchased. They do not require `unlock_skins` or
+a sale. Buying a skin still requires the base class and its price in Lucky Coins.
 
-PreparationGuard 6/6. Build WindowsLab w Unity 2021.3.6f1: built, ExitCode 0;
-zweryfikowany player x86_64 792 pliki, zero blokad. FTP readback: 3 pliki
-wysłane, zero usunięć, bez force/delete/trust-size. Zmienione 8 plików
-(3 pliki buildu i 5 bieżących plików profilu/rejestru/logów), SHA-256 pełny;
-profil i 8 plików zapisu/rejestru zgodne z kopią sprzed transferu. Archiwum:
+PreparationGuard passed 6/6. The Unity 2021.3.6f1 WindowsLab build reported built, ExitCode 0.
+Validation of the x86_64 player covered 792 files with zero blockers. The FTP transfer sent 3
+files with zero deletions and without force/delete/trust-size. Readback verified full SHA-256
+hashes for the 8 differing files (3 build files and 5 current profile/registry/log files). The
+profile and 8 save/registry files matched the pre-transfer copy. Archive:
 `Artifacts/ps4-save-before-shop-changes.tar.gz`, SHA-256
 `0a956534dccbd31c7cebe2c12779891bb864239c2e98f25633020a4ce9fc274e`.
 
-Zakres platformy pozostaje eksperymentalny: to WindowsLab przez Orbis-Win,
-nie natywny backend PS4. Implementacja i kompilacja są potwierdzone;
-nie wykonano live testu desktopowego nowego sklepu ani obserwacji gameplayu
-na PS4. Potwierdzenie działania cen i zakupów Elite wymaga uruchomienia gry.
-Raporty: `Reports/build-WindowsLab-shop-changes-elevated.json`,
-`Reports/orbis-win-shop-changes-validation.json`,
-`Reports/ps4-shop-changes-verified.json`.
-Zbiorczy stan: `Reports/shop-changes-status.json`.
+The platform route remains experimental: WindowsLab through Orbis-Win, without a native PS4
+backend. Implementation and compilation are confirmed. There was no live desktop test of the new
+shop or gameplay observation on PS4. Prices and Elite purchases still require an in-game check.
+Reports: `Reports/build-WindowsLab-shop-changes-elevated.json`,
+`Reports/orbis-win-shop-changes-validation.json`, `Reports/ps4-shop-changes-verified.json`.
+Overall status: `Reports/shop-changes-status.json`.
 
-## 24 listopada — native-startup-bar PRZESŁANY i zweryfikowany
+## 24 November — native-startup-bar uploaded and verified
 
-Aktualna wersja PS4 to native-startup-bar; zastępuje selection-blue. Użytkownik
-potwierdził zamknięcie Orbis-Win przed aktualizacją. Pull pobrał 5 zmienionych
-plików, stan zapisu/rejestru zachowany w
-Artifacts/ps4-save-before-native-startup-bar.tar.gz, SHA256
-bd0d4dee31514e82fd0a2957cdbe7d035837bf42c5814eafb5c010a4e461f6fa.
-Walidacja pełnego playera: 792 pliki, zero blokad. Push: 484 z 2611 plików,
-1.05 GiB, zero usunięć, bez force/delete. Odczyt SHA wszystkich zmienionych
-plików (także resources.assets.resS), profilu, link table i 8 plików użytkownika/
-rejestru zaliczony: Reports/ps4-native-startup-bar-verified.json. Zapis niezmieniony.
+The PS4 now has native-startup-bar, superseding selection-blue. The user confirmed that
+Orbis-Win was closed before the update. A pull retrieved 5 changed files. The save and registry
+backup is Artifacts/ps4-save-before-native-startup-bar.tar.gz, SHA256
+bd0d4dee31514e82fd0a2957cdbe7d035837bf42c5814eafb5c010a4e461f6fa. Full player validation covered
+792 files with zero blockers. The push sent 484 of 2611 files (1.05 GiB), with zero deletions
+and without force/delete. Hash verification passed for all changed files, including
+resources.assets.resS, the profile, the link table and 8 user/registry files
+(Reports/ps4-native-startup-bar-verified.json). The save was unchanged.
 
-Ekran PlayStation Edition w dokładnym 1920x1080 jest wyłącznie na start procesu
-gry. Wcześniej zatwierdzony projekt zachowano, z tła usunięto nadrukowany napis
-ŁADOWANIE i spinner. Pasek to osobne UI z oryginalnej geometrii NGUI i atlasów:
-GenericProgressBar_Body, EnchantmentBar_Fill oraz progress indicator. Model
-StartupProgressState bierze faktyczne ukończenie etapów i scen; nie używa
-FakeProgress/czasu. Wagi etapów przybliżają udział pracy, nie czas/bajty.
-Przy synchronicznym ładowaniu pasek może stać do następnej klatki. 100% wymaga
-zainicjalizowanej gry i zamknięcia natywnego startu. Po ukończeniu nakładka
-nie włącza się ponownie; pozostałe loadingi zachowują oryginalny wygląd.
-Reports/loading-screen-design.md zawiera podgląd, pochodzenie i prompt.
+The PlayStation Edition screen appears at exactly 1920x1080 only when the game process starts.
+The approved design was retained, with the printed LOADING text and spinner removed from the
+background. The bar is a separate UI element built from the original NGUI geometry and atlases:
+GenericProgressBar_Body, EnchantmentBar_Fill and the progress indicator. StartupProgressState
+tracks completed stages and scenes without FakeProgress or a timer. The weights estimate the
+share of work rather than elapsed time or bytes. Synchronous loading can leave the bar
+stationary until the next frame. It reaches 100% only once the game has initialized and the
+native startup screen closes. The overlay then stays off, and later loading screens keep their
+original appearance. Reports/loading-screen-design.md contains the preview, provenance and
+prompt.
 
-W tej przesyłce są też wcześniejsze niewysłane poprawki: kolor wybranego ptaka
-od razu turkusowy, obrysy postaci wyłącznie podczas wybierania akcji, native-font
-hints bez panelu, izolacja fokusu sklepu od mapy, poziome odkrywanie ofert i
-blokada zatwierdzeń podczas animacji sklepu. Zmniejszono maski obrysów do obszaru
-obiektu, ponownie używa się buforów/list/indeksów; informacyjne logi bez stosów,
-błędy i ostrzeżenia zachowują diagnostykę. job-worker-count 1 zachowane.
-Nie deklarować usunięcia wszystkich ścinek — brak nowego pomiaru FPS na PS4.
+This upload also includes earlier pending fixes. The selected bird turns turquoise immediately.
+Character outlines appear only during action selection. Hints use the native font without a
+panel. Shop focus is isolated from the map, offers are revealed horizontally, and confirmation
+is blocked during shop animations. Outline masks are restricted to the object bounds. Buffers,
+lists and indices are reused. Informational logs omit stack traces while errors and warnings
+retain their diagnostics. job-worker-count 1 was retained. No new PS4 FPS measurement
+establishes whether stuttering was eliminated.
 
-Sprawdzenia: 33 focus/crop/startup, 19 kontrolera, 7 cyklu życia rzeczywistego
-ConsoleLoadingVisual z granicami testowymi, 6 PreparationGuard, 10 build launcher.
-GPU Unity2021 D3D11: oryginalne sprite'y paska przy 25%/75%, 1920x1080;
-liczba niebieskich pikseli 9436/29079, raport startup-bar-render-audit.json.
-Pełny build Unity2021.3.6f1 zaliczony: build-WindowsLab-native-startup-bar.json.
-Końcowy audyt GPU ponowiony z exit0 po ograniczeniu go do jawnego polecenia
--epic-startup-audit (zwykłe menu Build nie przełącza scen edytora).
-Oryginalna scena ContentLoader po audycie zgodna z referencją.
-Pełna kontrola: 28882 pliki, 34 zaplanowane adaptacje, 12 fontów,
-0 nieoczekiwanych zmian — Reports/native-startup-bar-reference-check.log.
+Checks covered 33 focus/crop/startup cases, 19 controller cases, 7 lifecycle cases using the
+real ConsoleLoadingVisual with test boundaries, 6 PreparationGuard cases and 10 build launcher
+cases. The Unity2021 D3D11 GPU audit rendered the original bar sprites at 25%/75% in 1920x1080
+and counted 9436/29079 blue pixels (startup-bar-render-audit.json). The full Unity2021.3.6f1
+build passed (build-WindowsLab-native-startup-bar.json). The final GPU audit returned exit 0
+after it was restricted to the explicit -epic-startup-audit command. The normal Build menu does
+not switch editor scenes. The original ContentLoader scene matched the reference after the
+audit. Full check: 28882 files, 34 planned adaptations, 12 fonts, 0 unexpected changes
+(Reports/native-startup-bar-reference-check.log).
 
-Nie wykonano aktualnego live boot/gameplay na PC ani obserwacji sprzętowej PS4;
-nowy pasek ma audyt GPU i testy kodu, a nie sprzętowe zaliczenie. Test PC poprzedniej
-wersji potwierdził font bez tła, ale został przerwany fizycznym Escape. Obecny
-workflow nie używał CUA, nie ma aktywnego przechwytywania. Proces2752 zamknięty,
-postęp labu w Artifacts/pc-native-startup-bar-tested-save, wcześniejszy izolowany
-zapis przywrócony. Oryginalny EpicPC nietknięty. Referencja nietknięta, praca prywatna.
-Pozostaje odziedziczone ostrzeżenie Idle i brak zdalnego kanału obrazu/pada PS4.
+No live PC boot or gameplay test and no PS4 hardware observation took place for this build. The
+new bar was checked by GPU audit and code tests. The previous version's PC test confirmed the
+font without a background before a physical Escape keypress interrupted it. This workflow did
+not use CUA and no capture is active. Process 2752 was closed, lab progress was saved in
+Artifacts/pc-native-startup-bar-tested-save, and the earlier isolated save was restored. The
+original EpicPC profile and reference were preserved. Work is private. The inherited Idle
+warning and lack of remote PS4 video/controller access remain.
 
-Nie ukrywać wcześniejszych prób: pierwszy audyt szukał paska pod błędnym rootem,
-drugi użył Null graphics, trzeci trafił na pusty eksport Sprites/Default w
-referencji. Wszystkie zakończyły się błędem i nie były wysłane. Raporty
-build-WindowsLab-native-startup-bar-first-failed.json,
--null-graphics-failed.json i -exported-shader-failed.json oraz odpowiadające logi
-zachowane. Końcowy audyt używa rzeczywistego D3D11 i działającego shadera UI.
+Keep the earlier failed attempts on record. The first audit looked for the bar under the wrong
+root, the second used Null graphics, and the third encountered an empty Sprites/Default export
+in the reference. All three failed and none was uploaded. The reports
+build-WindowsLab-native-startup-bar-first-failed.json, -null-graphics-failed.json and
+-exported-shader-failed.json and their logs were retained. The final audit uses real D3D11 and a
+working UI shader.
 
 
-## 24 listopada — pasek startowy i ekran Full HD (weryfikacja trwa)
+## 24 November — startup bar and Full HD screen under verification
 
-Najnowsze żądanie: zastąpić nadrukowane ŁADOWANIE/spinner rzeczywistym starym
-paskiem; ekran PlayStation wyłącznie na start gry, późniejsze loadingi oryginalne.
-Obraz wyczyszczony przez imagegen bez przebudowy logotypu, następnie przygotowany
-przez pipeline assetów do dokładnego 1920x1080. Prywatny zasób:
-PortOverlay/Assets/EpicPort/Resources/EpicConsole/PlayStationStartup1080.png.
-Zachowano wcześniejszy zaakceptowany obraz. Importer NPOT=None, bez mipmap
-i bez kompresji; audyt Unity już potwierdził wymiary 1920x1080.
+The latest request was to replace the printed LOADING text and spinner with the original working
+bar. Only game startup should use the PlayStation screen. Later loading screens should retain
+their original appearance. Imagegen cleaned the image without redesigning the logo. The asset
+pipeline prepared it at exactly 1920x1080. Private asset:
+PortOverlay/Assets/EpicPort/Resources/EpicConsole/PlayStationStartup1080.png. The earlier
+approved image was preserved. The importer uses NPOT=None, with no mipmaps or compression. The
+Unity audit confirmed 1920x1080.
 
-ConsoleLoadingVisual.DrawStartup ma jednorazowe zakończenie; ConsoleControls
-później pozostawia natywne ekrany ładowania bez nakładki. StartupProgressState
-korzysta z faktycznie zakończonych ClientInfo.LoadingTracking (same klucze,
-bez wartości czasu) i odsetka załadowanych scen. Nie używa FakeProgress ani
-upływu czasu. Wagi etapów są przybliżonym udziałem pracy, nie pomiarem bajtów
-lub czasu pozostałego. Pasek nie cofa się; 100% dopiero po inicjalizacji gry
-i zniknięciu oryginalnego startu. Późniejszy loading nie wznawia tego modelu.
-SceneLoadingMgr.PortStartupSceneProgress dodany przez Prepare-Port (34 adaptacje).
+ConsoleLoadingVisual.DrawStartup completes once. ConsoleControls subsequently leaves the native
+loading screens free of the overlay. StartupProgressState uses completed
+ClientInfo.LoadingTracking keys (without timing values) and the fraction of scenes loaded. It
+uses neither FakeProgress nor elapsed time. Stage weights estimate the share of work rather than
+bytes or time remaining. Progress never goes backwards and reaches 100% only after
+initialization and dismissal of the original startup screen. Later loads do not restart the
+model. Prepare-Port adds SceneLoadingMgr.PortStartupSceneProgress (34 adaptations).
 
-NativeLoadingSprite bierze dokładną geometrię OnFill i UV oraz kolory natywnych
-GenericProgressBar_Body, EnchantmentBar_Fill, GenericProgressBar_ProgressIndicator.
-Pasek jest osobnym UI nad tłem; wypełnienie klipowane do postępu, znacznik się
-przemieszcza. Pierwszy audyt Unity wykrył błędny korzeń wyszukiwania: pasek jest
-rodzeństwem m_contentLoaderUI, nie jego dzieckiem. Poprawiono na wspólnego rodzica
-w kodzie i audycie. Pierwszy błąd zachowany w
-Reports/UnityBuild-WindowsLab-6d2e57b787d149f9bec5f1b0e8f97549.log.
+NativeLoadingSprite uses the exact OnFill geometry, UV coordinates and colors of the native
+GenericProgressBar_Body, EnchantmentBar_Fill and GenericProgressBar_ProgressIndicator. The bar
+is a separate UI element above the background. Its fill is clipped to progress and its marker
+moves. The first Unity audit found that the search started under the wrong root: the bar is a
+sibling of m_contentLoaderUI. Both the code and the audit now search from their common parent.
+First failure: Reports/UnityBuild-WindowsLab-6d2e57b787d149f9bec5f1b0e8f97549.log.
 
-Testy: 33 focus/crop/startup, 19 przepływu sterowania, 6 PreparationGuard.
-Raporty Reports/startup-bar-*. Pełny build i audyt GPU 25%/75% są ponawiane:
-Reports/build-WindowsLab-native-startup-bar.json. Audyt generuje preview PNG
-Reports/startup-bar-25.png i -75.png oraz startup-bar-render-audit.json.
-Nie wysyłać przed pomyślnym audytem. Nie było jeszcze transferu nowych zmian;
-PS4 nadal ma selection-blue. Poprzedni proces testowy2752 zamknięty.
-Nie używano CUA w tym podejściu, więc nie ma aktywnego przechwytywania ekranu.
-Zapis labu sprzed wszystkich prób nadal w Artifacts/pc-save-before-shop-polish.
+Tests covered 33 focus/crop/startup, 19 control flow and 6 PreparationGuard cases. Reports:
+Reports/startup-bar-*. The full build and GPU audit at 25%/75% are being rerun
+(Reports/build-WindowsLab-native-startup-bar.json). The audit produces PNG previews
+Reports/startup-bar-25.png and -75.png and startup-bar-render-audit.json. Wait for a successful
+audit before uploading. The new changes have not been transferred. The PS4 still has
+selection-blue. Previous test process 2752 was closed. This attempt used no CUA and has no
+active screen capture. The lab save from before all attempts remains in
+Artifacts/pc-save-before-shop-polish.
 
 
-## 24 listopada — nowa aktualizacja w przygotowaniu (jeszcze NIE na PS4)
+## 24 November — update in preparation, not yet on PS4
 
-Konsola ma nadal selection-blue (ostatni zweryfikowany transfer). Build
-shop-polish powstał, ale test PC został przerwany fizycznym Escape; NIE wysłany.
-Obecna kontynuacja obejmuje także poprawki sklepu: izolacja jego fokusu od mapy,
-poziome odkrywanie ofert, blokada zatwierdzeń podczas animacji, natychmiastowy
-kolor wybranego ptaka. Testy czerwone i zielone: Reports/shop-polish-red.log,
-Reports/shop-polish-green.log.
+The console still has selection-blue, the last verified transfer. The shop-polish build was
+created but a physical Escape keypress interrupted its PC test. It was not uploaded. The current
+work also isolates shop focus from the map, reveals offers horizontally, blocks confirmation
+during animations and immediately updates the selected bird's color. Failing and passing tests:
+Reports/shop-polish-red.log, Reports/shop-polish-green.log.
 
-Nowe zmiany: obrysy tylko podczas wyboru akcji (m_BirdTurnStarted, brak kolejki
-akcji, blokad i auto-battle); font AngryBirds-Regular z referencji zamiast
-GUI.Box; maski obrysu ograniczone do obszaru obiektu, ponownie używane listy,
-command buffer i indeksy siatki. Informacyjne logi bez stack trace, błędy zachowują
-swoje stosy. Brak pomiaru FPS sprzętu — nie twierdzić, że usunięto wszystkie ścinki.
-33 adaptacje źródła, referencja i oryginalny profil EpicPC zachowane.
+Outlines now appear only during action selection (m_BirdTurnStarted with no queued action, input
+lock or auto-battle). Hints use AngryBirds-Regular from the reference instead of GUI.Box.
+Outline masks cover only the object bounds. Lists, the command buffer and mesh indices are
+reused. Informational logs omit stack traces while errors retain them. Hardware FPS was not
+measured, so elimination of all stutter remains unverified. There are 33 source adaptations. The
+reference and original EpicPC profile were preserved.
 
-Użytkownik zobaczył projekt imagegen i zaakceptował go: „Tak, wdrażaj ten projekt”.
-Zatwierdzony obraz w prywatnym PortOverlay/Assets/EpicPort/Resources/EpicConsole/
-PlayStationLoading.png. Oryginał narzędzia:
+The user saw the imagegen design and approved it: “Yes, implement this design.” The approved
+private image is PortOverlay/Assets/EpicPort/Resources/EpicConsole/PlayStationLoading.png.
+Original tool output:
 C:/Users/brun1/.codex/generated_images/01a20581-b57e-7c32-80d3-393700287ab7/exec-0dbd7b7b-d3c5-4a40-b0ba-3c4e64b5180a.png.
-Nowy kod ConsoleLoadingVisual pokazuje go tylko podczas ładowania i startu.
-Obraz oraz font wykluczone z repozytorium. Ekran NIE został jeszcze przesłany.
-Aktualnie budowany Reports/build-WindowsLab-console-performance.json.
+ConsoleLoadingVisual shows it only during loading and startup. The image and font are excluded
+from the repository. The screen has not yet been uploaded. Build in progress:
+Reports/build-WindowsLab-console-performance.json.
 
-Test labu PC: sprzed prób zachowano Artifacts/pc-save-before-shop-polish;
-poprzednie własne procesy 22176 i 4860 zakończone. Przed końcem testu zachować
-bieżący zapis labu w nowym archiwum, przywrócić tę kopię i zresetować node_repl
-(żółta obwódka). Oryginalny EpicPC nietknięty. Sky: po każdym get_window_state
-aktualizować window = state.window, aby nie używać starego stanu wejścia.
-Użytkownikowi wyjaśniono, że fizyczny Escape zatrzymuje automatyzację.
+PC lab test: the pre-test save is in Artifacts/pc-save-before-shop-polish. The earlier test
+processes 22176 and 4860 were closed. Before ending the test, archive the current lab save,
+restore the pre-test copy and reset node_repl to remove the yellow border. The original EpicPC
+profile was untouched. In Sky, update window = state.window after each get_window_state so input
+targets the current window state. The user was told that pressing the physical Escape key stops
+automation.
 
-Po pomyślnym teście PC potrzebne świeże potwierdzenie zamknięcia Orbis-Win przed
-pull/kopią aktualnego zapisu/stage/walidacją/push i SHA read-back. Poprzednie
-zamknięcie dotyczyło starszego transferu; użytkownik odtąd testował konsolę.
-
-
-## 24 listopada — grafika zaznaczenia i gniazdo: selection-blue
-
-Użytkownik potwierdził zamknięcie Orbis-Win i ponownie zlecił poprawienie oraz
-przesłanie zmian. Implementacja: alternatywny atlas poziomów z załącznika
-Hotspots_01.png (512x512 RGBA, SHA256
-5b34e26b984b49183d5963d9688c4b9dedcde93d5f95e4e442469fa36c30d4f0),
-przywracanie poprzednich per-renderer property blocks po zmianie zaznaczenia,
-obrys alfa sylwetki postaci oraz niebieski obrys przycisków i obiektów gniazda.
-Zniknęły żółte prostokąty i małe strzałki. Maski przycisków wykorzystują geometrię
-NGUI z UV, w tym zaokrąglenia i dziewięcioczęściowe sprite'y. Atlas z załącznika
-jest prywatny i wykluczony z repozytorium przez .gitignore.
-
-Dodano wybór CharacterControllerCamp i aktywnych CampProp oraz X wywołujące
-oryginalne OnTouchClicked. CampProp.PortCanSelect zachowuje blokadę kliknięć gry,
-stan inicjalizacji i istnienie modelu. Okno potwierdzenia wyklucza obiekty gniazda;
-obowiązują filtry kolizji, widoczności i samouczka.
-
-Pierwszy player selection-art miał odwrócone w pionie obrysy, pokazane przez
-użytkownika na zrzutach. NIE WYSŁANO go. Poprawka: projekcja ekranowa maski bez
-odwrócenia RT przy bezpośrednim wyświetlaniu w GUI. Obrys postaci ograniczono do
-CharacterAssetController, pomijając pasek zdrowia. Użytkownik potwierdził na PC:
-„Tak, pokrywają się”. Agent obserwował zgodny niebieski obrys przycisku wejścia
-do gniazda, opcji i sklepu w gnieździe, wejście do gniazda przez X oraz atlas
-wybranego poziomu. Raport Reports/pc-selection-blue-verification.json;
-obraz Reports/selection-blue-button.png. Test PID15356 zamknięty, przechwytywanie
-node_repl zresetowane; postęp labu zachowany w Artifacts/pc-selection-blue-tested-save,
-poprzedni izolowany zapis PC przywrócony. Oryginalny profil EpicPC nietknięty.
-
-Pełny build Unity 2021.3.6f1 zaliczony:
-Reports/build-WindowsLab-selection-blue.json. Testy: sterowanie 14/14 (w tym
-4 nowe przypadki gniazda), wybór 17/17, komiks/film 11/11, PreparationGuard 6/6.
-Testy przepływu mają kontrolowaną granicę renderowania i nie testują shaderów;
-zgodność obrazu oceniono osobno w playerze PC. Łącznie 32 adaptacje źródła.
-Dokumentacja sterowania: docs/CONTROLLER.md.
-
-Pull przed aktualizacją pobrał 5 zmienionych z 2611 plików konsoli. Archiwum
-aktualnego zapisu i rejestru Artifacts/ps4-save-before-selection-blue.tar.gz,
-SHA256 ed1c750e0e1edd5f7352e60d4ca841747340e7b431689c82740926400a089807.
-Walidacja lokalnego pełnego playera: 792 pliki, zero blokad
-(Reports/orbis-win-selection-blue-validation.json).
-
-Push zakończony: 484 z 2611 plików, 1.04 GiB, 0 usunięć. Odczyt SHA-256
-WSZYSTKICH zmienionych plików (w tym resources.assets.resS), profilu i tabeli
-symlinków zaliczony. Również 8 plików użytkownika/rejestru odczytano i porównano
-z kopią sprzed aktualizacji: zapis niezmieniony. Raport:
-Reports/ps4-selection-blue-verified.json. Nowy manifest odpowiada wszystkim
-792 plikom zwalidowanego buildu. Ta wersja zastępuje controller-polish.
-Kontrola referencji: 28882 pliki, 32 zaplanowane adaptacje, 12 fontów,
-0 nieoczekiwanych zmian (Reports/reference-integrity.json).
-
-Nie wykonano nowej obserwacji sprzętowej PS4. Runtime i kanał zdalnego obrazu/
-pada nie zostały zmienione. Wciąż pozostaje odziedziczone ostrzeżenie Idle.
-Następny test sprzętowy: wygląd obrysów, gniazdo (ptaki/obiekty), pełna walka,
-zapis i restart. Udany transfer i test PC nie są takim testem.
+After a successful PC test, confirm again that Orbis-Win is closed before pulling and backing up
+the current save, staging, validating, pushing and reading back the hashes. The earlier
+confirmation applied to a previous transfer. The user has tested the console since then.
 
 
-## 24 listopada — poprawki obsługi pada i szczegóły L2 PRZESŁANE
+## 24 November — selection graphics and the nest: selection-blue
 
-Najnowszy build: Reports/build-WindowsLab-controller-polish.json, Unity
-2021.3.6f1, exit 0. Poprawiono priorytet okien potwierdzeń względem komiksu/filmu,
-pojedyncze wywołanie przycisku bez pozostawiania stanu wciśnięcia, brak kliknięcia
-w tło po otwarciu popupu i kasowanie nieaktualnej akcji po utracie tury.
-W popupie domyślnie wybierane jest anulowanie. Ręczny wybór przeciwnika pozostaje
-stabilny. L2 otwiera/zamyka istniejące informacje o podświetlonej postaci;
-kółko najpierw zamyka te informacje. Profil zawiera l2=h; job-worker-count 1
-pozostaje. Instrukcja: docs/CONTROLLER.md.
+The user confirmed that Orbis-Win was closed and again requested the fixes and upload. Changes
+include the alternative level atlas from the attached Hotspots_01.png (512x512 RGBA, SHA256
+5b34e26b984b49183d5963d9688c4b9dedcde93d5f95e4e442469fa36c30d4f0), restoration of each
+renderer's previous property block when selection changes, alpha outlines around character
+silhouettes and blue outlines around buttons and nest objects. The yellow rectangles and small
+arrows are gone. Button masks use the NGUI geometry and UVs, including rounded edges and
+nine-sliced sprites. The attached atlas is private and excluded by .gitignore.
 
-Sprawdzenia: focus 17/17, przepływ rzeczywistej klasy sterowania z granicami
-Unity 10/10, wejście 14/14, komiks/film 11/11, lokalne zasoby 10/10,
-PreparationGuard 6/6. Test PC: szczegóły ptaka i przeciwnika, blokada X podczas
-szczegółów, zamknięcie kółkiem i późniejszy zaakceptowany atak. Raport:
-Reports/pc-controller-polish-smoke.json. Nie ukończono w tej próbie pełnej walki;
-powrót w początkowym samouczku nie otworzył popupu, więc popup sprawdzono tylko
-w testach klasy sterowania. Poprzedni izolowany zapis PC przywrócono, nowy test
-zarchiwizowano. Dokładny proces zamknięty, node_repl zresetowany (obwódka).
+CharacterControllerCamp and active CampProp objects can now be selected. X invokes the original
+OnTouchClicked handler. CampProp.PortCanSelect respects the game's click lock and requires
+initialization and a model. Confirmation dialogs exclude nest objects. Collision, visibility and
+tutorial filters still apply.
 
-PS4: pull 0/2611 zmian, kopia users i rejestru
-Artifacts/ps4-save-before-controller-polish.tar.gz. Walidacja 792 plików bez
-blokad. Push 3/2611 plików, 0 usunięć, bez force/delete; profil także odczytany
-i zgodny. Reports/ps4-controller-polish-verified.json potwierdza SHA zmienionych
-plików, profilu, tabeli dowiązań oraz wszystkich 8 plików użytkownika/rejestru.
-Zapis niezmieniony. Ta aktualizacja zastępuje wcześniejszy console-final.
+The user's screenshots showed vertically flipped outlines in the first selection-art player.
+That build was never uploaded. The fix projects the mask into screen space without flipping the
+render target when drawing directly in the GUI. Only CharacterAssetController contributes to the
+outline, excluding the health bar. On PC the user confirmed, “Yes, they line up.” The agent
+observed matching blue outlines around the nest entry, options and nest shop buttons, entry to
+the nest with X and the selected level's atlas. Report:
+Reports/pc-selection-blue-verification.json. Image: Reports/selection-blue-button.png. Test
+process PID15356 was closed and node_repl capture reset. Lab progress was preserved in
+Artifacts/pc-selection-blue-tested-save and the preceding isolated PC save restored. The
+original EpicPC profile was untouched.
 
-Brak nowej obserwacji sprzętowej PS4: zdalny kanał uruchomienia/obrazu/pada nadal
-niedostępny. Nie prosić użytkownika o TV podczas jego nieobecności. Pozostaje
-odziedziczone ostrzeżenie animacji Idle; tekstowy audyt 161 domyślnych animacji
-nie wykazał brakującej nazwy, ale nie rozwiązuje ostrzeżenia runtime.
+The full Unity 2021.3.6f1 build passed (Reports/build-WindowsLab-selection-blue.json). Test
+results: controls 14/14, including 4 new nest cases, selection 17/17, comic/video 11/11,
+PreparationGuard 6/6. The flow tests use a controlled rendering boundary and do not test
+shaders. Visual alignment was checked separately in the PC player. There are 32 source
+adaptations in total. Controls documentation: docs/CONTROLLER.md.
+
+The pre-update pull retrieved 5 changed files out of 2611 on the console. Current save and
+registry archive: Artifacts/ps4-save-before-selection-blue.tar.gz, SHA256
+ed1c750e0e1edd5f7352e60d4ca841747340e7b431689c82740926400a089807. Validation of the full local
+player covered 792 files with zero blockers (Reports/orbis-win-selection-blue-validation.json).
+
+The push sent 484 of 2611 files (1.04 GiB), with 0 deletions. SHA-256 readback passed for every
+changed file, including resources.assets.resS, the profile and the symlink table. The 8
+user/registry files were also read back and matched the pre-update copy. The save was unchanged.
+Report: Reports/ps4-selection-blue-verified.json. The new manifest matches all 792 files in the
+validated build. This version supersedes controller-polish. Reference check: 28882 files, 32
+planned adaptations, 12 fonts, 0 unexpected changes (Reports/reference-integrity.json).
+
+No new PS4 hardware observation was made. The runtime and remote video/controller channel were
+unchanged. The inherited Idle warning remains. The next hardware test covers outline alignment,
+birds and objects in the nest, a full battle, saving and restart. The successful upload and PC
+test do not verify these on hardware.
 
 
-## 24 listopada — próba samodzielnego testu zdalnego
+## 24 November — controller fixes and L2 details uploaded
 
-Użytkownik jest poza domem i polecił samodzielne sterowanie PS4. Test sprzętowy
-NIE został uruchomiony. Sprawdzono zainstalowany Sony PS Remote Play 9.5.0.08040:
-ma zapis PS4-856, lecz próba kończy się komunikatem braku połączenia; lokalne
-wyszukiwanie przechodziło w internetowe. Unicast discovery UDP 987 nie odpowiedział
-zarówno z Windows, jak i kontenera. Nie zmieniano zapory, PSN ani firmware.
+Latest build: Reports/build-WindowsLab-controller-polish.json, Unity 2021.3.6f1, exit 0.
+Confirmation dialogs now take priority over comics and videos. A button fires once without
+remaining pressed. Opening a popup no longer clicks the background, and losing the turn clears
+any pending action. Cancel is selected by default. Manual target selection remains stable. L2
+opens or closes the existing details for the highlighted character. Circle closes those details
+first. The profile includes l2=h and retains job-worker-count 1. Instructions:
+docs/CONTROLLER.md.
 
-FTP działa; TCP 9295 odpowiada, ale samo to nie dowodzi działającej sesji.
-Końcowy test TCP: 9020 i 9090 zamknięte. Zainstalowany runtime ma script=0,
-więc jego makra wymagają osobnego buildu i uruchomienia aplikacji. Powstał mały
-jednorazowy pomocnik raportujący dostępność funkcji uruchamiania, zbudowany
-z otwartego Scene-Collective/ps4-payload-sdk przypiętego do
-fd4f7299d1da5f5601c164a02b6d6d019ac8630a. Nie wprowadza patchy ani zmian
-uprawnień. NIE WYSŁANO go: connect TCP 9090 odmówione przed sendall. Nie zakładać,
-że jest na konsoli ani że wykonał się choćby natywny probe. Kod i binaria są
-wyłącznie w ignorowanym Artifacts/ps4-remote-probe. Raport dokładnej próby:
+Checks passed for focus (17/17), control flow in the real class with controlled Unity boundaries
+(10/10), input (14/14), comics/video (11/11), local assets (10/10) and PreparationGuard (6/6).
+The PC test opened bird and enemy details, confirmed X was blocked, closed the details with
+Circle and observed a subsequent accepted attack (Reports/pc-controller-polish-smoke.json). This
+attempt did not finish a full battle. Back did not open the popup during the initial tutorial,
+so popup behavior was checked only in control-class tests. The previous isolated PC save was
+restored and the new test archived. The specific test process was closed and node_repl reset to
+remove the border.
+
+PS4: the pull found 0/2611 changes. The users directory and registry were backed up to
+Artifacts/ps4-save-before-controller-polish.tar.gz. Validation covered 792 files with no
+blockers. The push sent 3/2611 files with 0 deletions and without force/delete. The profile also
+matched on readback. Reports/ps4-controller-polish-verified.json confirms hashes for changed
+files, the profile, the link table and all 8 user/registry files. The save was unchanged. This
+update supersedes console-final.
+
+No new PS4 hardware observation was made. Remote launch, video and controller access were still
+unavailable. Do not ask the user to watch the TV while away. The inherited Idle animation
+warning remains. A text audit of 161 default animations found no missing name but does not
+resolve the runtime warning.
+
+
+## 24 November — attempt at an unattended remote test
+
+The user was away and asked for the PS4 to be operated remotely. The hardware test did not
+start. The installed Sony PS Remote Play 9.5.0.08040 had an entry for PS4-856, but the
+connection failed and local discovery fell back to internet search. UDP 987 unicast discovery
+received no response from either Windows or the container. The firewall, PSN and firmware were
+unchanged.
+
+FTP worked and TCP 9295 responded, which alone did not establish a working session. The final
+TCP check found 9020 and 9090 closed. The installed runtime has script=0. Its macros require a
+separate build and a running application. A small one-off helper for reporting launch-function
+availability was built from the open Scene-Collective/ps4-payload-sdk pinned to
+fd4f7299d1da5f5601c164a02b6d6d019ac8630a. It applies no patches and changes no permissions. The
+helper was never sent: TCP 9090 refused the connection before sendall. There is no evidence that
+the helper reached the console or that a native probe ran. The code and binaries exist only in
+the ignored Artifacts/ps4-remote-probe directory. Attempt report:
 Reports/ps4-autonomous-access-attempt.json.
 
-Nowy build gry nadal jest prywatnie zainstalowany i ma zweryfikowane hashe
-(Reports/ps4-console-final-verified.json). Zapisy niezmienione. Brak obecnie
-potwierdzonego działającego kanału zdalnego uruchamiania, obrazu i pada.
-Nie prosić użytkownika o obserwację TV, kiedy pozostaje poza domem; najpierw
-potrzebny działający zdalny kanał. Nie nazywać testów PC ani transferu testem PS4.
-Po próbach przechwytywanie node_repl zostało zresetowane (żółta obwódka).
+The new game build remains privately installed with verified hashes
+(Reports/ps4-console-final-verified.json). Saves were unchanged. There was no confirmed remote
+channel for launching the game, viewing its output and controlling it. Do not ask the user to
+watch the TV while away. A working remote channel is needed first. PC tests and transfers do not
+establish a PS4 test. After these attempts, node_repl capture was reset to remove the yellow
+border.
 
-## 24 listopada — finalny build PRZESŁANY i sprawdzony
+## 24 November — final build uploaded and checked
 
-Użytkownik potwierdził zamknięcie Orbis-Win i zlecił transfer. Pull exit 0:
-0 zmienionych z 2611 plików. Zapis i rejestr zachowano w
+The user confirmed that Orbis-Win was closed and requested the transfer. The pull returned exit
+0 with 0 changed files out of 2611. The save and registry were backed up to
 Artifacts/ps4-save-before-console-final.tar.gz, SHA-256
-27fc94cac132ba2356fe47cf0d4fc5e32ee8abd08bb43054e85e587a18d91648.
-Walidacja pełnego playera: 792 pliki, 0 blokad
-(Reports/orbis-win-console-final-validation.json).
+27fc94cac132ba2356fe47cf0d4fc5e32ee8abd08bb43054e85e587a18d91648. Full player validation covered
+792 files with 0 blockers (Reports/orbis-win-console-final-validation.json).
 
-Push zakończony: 3 z 2611 plików wysłane, 0 usunięć, bez force/delete.
-Reports/ps4-console-final-push.log. Odczyt z PS4 zaliczony:
-Reports/ps4-console-final-verified.json — SHA-256 Assembly-CSharp.dll, .pdb,
-boot.config i profilu, 8 plików użytkownika/rejestru oraz tabela dowiązań.
-Manifest po transferze odpowiada wszystkim plikom walidowanego finalnego buildu.
-Na konsoli są już poprawka chili w samouczku i odblokowanie komiksu po anulowaniu
-popupu wyjścia. Żaden zapis użytkownika nie został zmieniony przez aktualizację.
+The push sent 3 of 2611 files, with 0 deletions and without force/delete
+(Reports/ps4-console-final-push.log). PS4 readback passed
+(Reports/ps4-console-final-verified.json), covering SHA-256 for Assembly-CSharp.dll, .pdb,
+boot.config and the profile, as well as 8 user/registry files and the link table. The
+post-transfer manifest matches every file in the validated final build. The console now has the
+tutorial chili fix and the fix that unblocks the comic after the exit popup is canceled. The
+update changed no user saves.
 
-Sterowanie: gałka/krzyżak wybór; X ptak, potem cel i X; kółko anulowanie/powrót;
-trójkąt chili na podświetlonym ptaku; X następna część komiksu, R1 pominięcie
-komiksu / przełączenie szybkości sceny. -job-worker-count 1 zachowane.
-Nowe sterowanie i finalne poprawki wymagają obserwacji PS4 przez użytkownika.
-Wciąż niezaliczone sprzętowo: pełna walka z tym sterowaniem, zapis/ponowny start,
-offline i pauza/wznowienie. Sam transfer nie jest dowodem działania gry.
+Controls: select with the stick/D-pad. Press X on a bird, select a target, then press X. Circle
+cancels or goes back. Triangle uses chili on the highlighted bird. X advances the comic. R1
+skips the comic or toggles scene speed. The profile retains -job-worker-count 1. The new
+controls and final fixes still require observation on PS4. A full battle with these controls,
+saving and restarting, offline play and pause/resume remain unverified on hardware. The transfer
+alone establishes no gameplay result.
 
-## Aktualizacja 24 listopada — finalny build gotowy
+## 24 November update — final build ready
 
-Dostęp FTP, WMI i zatwierdzanie require_escalated ponownie sprawdzone: działają.
-Poprzednia odmowa uruchomienia końcowego buildu wynikała z limitu kontroli
-zatwierdzeń, nie z oceny niebezpieczeństwa działania; ta blokada już ustąpiła.
+FTP access, WMI and require_escalated approval were checked again and worked. The previous final
+build had been blocked by an approval limit rather than a finding that the action was dangerous.
+That limit had cleared.
 
-Pozytywny test chili PC ZALICZONY: Reports/PC-console-chili-fixed.log zawiera
-User activated rage skill: bird_red_cinematic oraz [EpicConsole] Chili action
-accepted; obraz Reports/console-controls-chili.png. Zamknięto grę testową i
-zresetowano node_repl, usuwając przechwytywanie. Zwycięski profil labu przywrócono,
-próbę chili zarchiwizowano w Artifacts/pc-console-chili-fixed-save.
+The positive chili test passed on PC. Reports/PC-console-chili-fixed.log contains User activated
+rage skill: bird_red_cinematic and [EpicConsole] Chili action accepted. Screenshot:
+Reports/console-controls-chili.png. The test game was closed and node_repl reset to end capture.
+The winning lab profile was restored and the chili test archived in
+Artifacts/pc-console-chili-fixed-save.
 
-Dodatkowo naprawiono blokadę X/R1 po anulowaniu popupu wyjścia w komiksie.
-Regresja czerwona: Reports/cutscene-console-exit-red.log. Po poprawce 11/11
-przypadków zielonych: Reports/cutscene-console-exit-green.log. Końcowy pełny build
-Unity 2021.3.6f1 zaliczony: Reports/build-WindowsLab-console-controls.json.
-31/31 aktualnych adaptacji porównano z hashami referencji i manifestu.
+The fix also restores X/R1 after canceling the exit popup in a comic. The failing regression is
+in Reports/cutscene-console-exit-red.log. All 11/11 cases passed after the fix
+(Reports/cutscene-console-exit-green.log). The final full Unity 2021.3.6f1 build passed
+(Reports/build-WindowsLab-console-controls.json). All 31/31 current adaptations were checked
+against the reference and manifest hashes.
 
-Ostatnie poprawki chili i anulowania popupu NIE SĄ JESZCZE na PS4. Oczekiwane
-potwierdzenie użytkownika, że Orbis-Win jest nadal zamknięty; potem wykonać pull,
-nowe archiwum zapisu/manifestu, stage pełnego buildu z zachowaniem users/.reg,
-walidację, zwykły push bez force/delete i odczyt SHA zmienionych plików oraz
-zapisów. Konsola dotąd ma pierwszą wersję konsolowego sterowania z nadmiernym
-warunkiem chili: Reports/ps4-console-controls-verified.json.
+The latest chili and popup cancellation fixes are not yet on PS4. Awaiting user confirmation
+that Orbis-Win is still closed. Then pull the current files, make a fresh save/manifest archive,
+stage the full build while preserving users/.reg, validate it, do a normal push without
+force/delete and read back the hashes of changed files and saves. The console still has the
+first controller version with the overly restrictive chili condition
+(Reports/ps4-console-controls-verified.json).
 
-## Sterowanie konsolowe — bieżąca kontynuacja 23 listopada
+## Console controls — work continued on 23 November
 
-Użytkownik wyjechał na pewien czas i zlecił samodzielną naprawę błędów oraz
-zastąpienie kursora wyborem postaci/poziomów gałką. Orbis-Win został przez niego
-zamknięty przed aktualizacją. Nowy tryb -epic-console: lewa gałka/krzyżak wybiera
-obiekt, X wybiera ptaka i następnie cel, kółko anuluje, R1 przyspiesza sceny lub
-pomija komiks, X także przechodzi komiks. Trójkąt uruchamia chili na podświetlonym
-ptaku. Źródło referencyjne i zapis EpicPC pozostają nietknięte.
+The user was away and requested unattended bug fixes and stick selection of characters and
+levels in place of the cursor. They closed Orbis-Win before the update. In the new -epic-console
+mode, the left stick or D-pad selects objects. X selects a bird and then a target. Circle
+cancels. R1 speeds up scenes or skips a comic, and X advances the comic. Triangle uses chili on
+the highlighted bird. The reference source and EpicPC save were preserved.
 
-Naprawiono błędne zgłaszanie zmiany niezmiennych danych offline, które przy każdym
-wejściu na mapę powodowało popup restartu. Test regresyjny był czerwony, potem
-10/10 LocalAssetsTests. Naprawiono również null UniqueSpecialShopOffers z logu PS4.
-PC: sterowaniem klawiszowym odpowiadającym profilowi pada ukończono zwykłą walkę
-SouthBeach_01, użyto obrony, ataków i anulowania, odebrano nagrodę (3 gwiazdki),
-wrócono na mapę i wybrano kolejny poziom kierunkiem z przesunięciem kamery.
-Reports/PC-console-controls-chili.log i console-controls-map.png.
+A false change notification for immutable offline data caused a restart popup every time the map
+opened. The regression failed before the fix and all 10/10 LocalAssetsTests passed afterward.
+The null UniqueSpecialShopOffers seen in the PS4 log was also fixed. On PC, the keyboard
+equivalents of the controller profile were used to complete a standard SouthBeach_01 battle,
+defend, attack, cancel, collect a 3-star reward, return to the map and select another level with
+directional input that moved the camera. Evidence: Reports/PC-console-controls-chili.log and
+console-controls-map.png.
 
-Pierwsza aktualizacja tej wersji już na PS4: 3 zmienione pliki, profil, 0 usunięć.
-Odczyt SHA-256 nowych plików, profilu, 8 plików użytkownika i tabeli dowiązań
-zaliczony: Reports/ps4-console-controls-verified.json. Archiwum zapisu:
-Artifacts/ps4-save-before-console-controls.tar.gz (SHA 27fc94ca...d91648).
-UWAGA: dodatkowy test chili wykrył nadmierny warunek PortCanAct: samouczek blokuje
-zwykły drag, ale musi pozwalać na chili. Poprawka tego warunku zbudowana w Unity,
-trwa ponowny pozytywny test PC. Jeszcze NIE wysłano tej ostatniej poprawki na PS4.
-Aktualny player Game/Builds/WindowsLab jest nowszy od konsoli. Nie twierdzić, że
-chili przeszło test, dopóki log nie zawiera Chili action accepted po Space.
+The first update of this version is already on PS4: 3 changed files, the profile and 0
+deletions. SHA-256 readback passed for the new files, profile, 8 user files and link table
+(Reports/ps4-console-controls-verified.json). Save archive:
+Artifacts/ps4-save-before-console-controls.tar.gz (SHA 27fc94ca...d91648). An additional chili
+test found that PortCanAct was too restrictive. The tutorial blocks a normal drag but must allow
+chili. The fix was built in Unity and the positive PC test is being rerun. This latest fix has
+not yet been sent to PS4. The current player in Game/Builds/WindowsLab is newer than the console
+copy. Do not mark the chili test passed until the log shows Chili action accepted after Space.
 
-Profil docelowy Artifacts/epic-port-lab-console.profile, SHA
-6fcf089bf4dbf87a476f8e07ebaee5d0e1e53effb3ff3d1915d34a1d96fe50bb,
-przeszedł parser przypiętego upstreamu (także gałka/Enter/Tab/Space).
-Pełny build: Reports/build-WindowsLab-console-controls.json. Testy focus 14,
-mostka 14, storage 8 i cutscene obecnie 10 przypadków. Reference integrity:
-28882 pliki, 31 planowanych adaptacji, 0 nieplanowanych zmian; po korekcie chili
-31/31 bieżących hashy źródła i adaptacji także porównano z manifestem.
+The target profile Artifacts/epic-port-lab-console.profile, SHA
+6fcf089bf4dbf87a476f8e07ebaee5d0e1e53effb3ff3d1915d34a1d96fe50bb, passed the pinned upstream
+parser, including stick/Enter/Tab/Space mappings. Full build:
+Reports/build-WindowsLab-console-controls.json. Tests cover 14 focus, 14 bridge, 8 storage and
+currently 10 cutscene cases. Reference integrity: 28882 files, 31 planned adaptations and 0
+unplanned changes. After the chili fix, all 31/31 current source and adaptation hashes were also
+compared with the manifest.
 
-PC gry zamykać po dokładnym PID z Reports/pc-console-test.pid; po każdej sesji
-podglądu wykonywać node_repl js_reset, by usunąć żółtą obwódkę. Zapis zwycięskiego
-testu PC zachowany w Artifacts/pc-console-controls-first-win. Trwa nowa czysta
-próba chili. Użytkownik będzie sam obserwował ostateczny wynik PS4 na telewizorze.
-Nowe sterowanie, zapis/odczyt, offline oraz pauza/wznowienie na PS4 nadal wymagają
-sprzętowego potwierdzenia. Znany błąd startowej animacji Idle w SmoothMoves nadal
-w logu; nie udawać, że naprawiono wszystkie możliwe błędy. W trybie konsolowym
-ukryto tylko okno konsoli deweloperskiej Unity, log plikowy zachowuje błędy.
+Close the PC game using the exact PID from Reports/pc-console-test.pid. After each preview, run
+node_repl js_reset to remove the yellow border. The winning PC test save is in
+Artifacts/pc-console-controls-first-win. A fresh chili test is in progress. The user will
+observe the final PS4 result on the TV. The new controls, saving/loading, offline play and
+pause/resume on PS4 still require hardware confirmation. The known SmoothMoves Idle startup
+animation error remains in the log. Console mode hides only the Unity development console
+window. Errors are still written to the log file.
 
-## Najnowszy test: blokada sterowania w komiksie
+## Latest test — controller input blocked in the comic
 
-Użytkownik potwierdził, że komiks się wyświetla, ale nie można kliknąć dalej
-padem. Nie zaliczono pierwszej walki na PS4. Player.log w
-Reports/ps4-comic-input-block.log potwierdza zakończone ładowanie ComicCutscene_01.
-23 listopada o 19:48 UTC wdrożono wyłącznie próbny profil sterowania:
-mode=keyboard, lewa gałka=mysz (800 px/s), X=lewy przycisk myszy,
-kółko/Options=Escape. Pozostałe ustawienia, w tym -job-worker-count 1, zachowano.
-Parser przypiętego upstreamu zaliczony z assertami mapowania. Profil odczytano
-ponownie z PS4 i porównano bajtowo; SHA-256:
-07d1cbfc77c55e8ee5db8378f604a0b0b6d5a2c7c53e0239c9610de5dcc02480.
-Raport: Reports/ps4-mouse-profile-verified.json. Poprzedni profil zachowano w
-Artifacts/ps4-profile-before-mouse.profile (SHA fded91dd...46d8c).
-Gra i zapisy bez zmian. Użytkownik ma zamknąć/otworzyć Orbis-Win i sprawdzić
-przesuwanie kursora oraz kliknięcie dalej; wynik oczekiwany. Nie traktować
-walidacji parsera jako dowodu działania sterowania na konsoli.
-Lokalna biblioteka w kontenerze nadal ma poprzedni profil job-one; po zaliczeniu
-próby ujednolicić profil przed kolejnym push. Nie wykonywać pełnego push bez
-pull zmienionych zapisów.
+The user confirmed that the comic appears but cannot be advanced with the controller. The first
+PS4 battle has not passed. Player.log in Reports/ps4-comic-input-block.log confirms that
+ComicCutscene_01 finished loading. At 19:48 UTC on 23 November, only a trial input profile was
+deployed: mode=keyboard, left stick=mouse (800 px/s), X=left mouse button,
+Circle/Options=Escape. Other settings, including -job-worker-count 1, were retained. The pinned
+upstream parser passed with mapping assertions. The profile was read back from PS4 and compared
+byte for byte. SHA-256: 07d1cbfc77c55e8ee5db8378f604a0b0b6d5a2c7c53e0239c9610de5dcc02480.
+Report: Reports/ps4-mouse-profile-verified.json. The previous profile was retained in
+Artifacts/ps4-profile-before-mouse.profile (SHA fded91dd...46d8c). Game and saves were
+unchanged. The user was asked to close and reopen Orbis-Win, move the cursor and click to
+advance. The result is pending. Parser validation does not establish that the controls work on
+the console. The local container library still has the previous job-one profile. Once the trial
+passes, reconcile the profiles before the next push. Pull changed saves before any full push.
 
-23 listopada: użytkownik potwierdził naprawienie czarnego ekranu po aktualizacji
-obsługi filmu. Kolejny etap to pełna pierwsza walka padem, zapis/odczyt i
-wznowienie na PS4. Wyniki tych etapów nadal oczekiwane; cel nie jest ukończony.
+November 23: The user confirmed that the black screen issue was resolved after the film update.
+The next step is to complete the first fight using the controller, including saving/loading
+and resuming on PS4. The results of these steps are still pending; the goal has not yet been
+achieved.
 
-## Najnowszy wynik — 23 listopada 2026
+## Latest result – November 23, 2026
 
-**Nowy wynik sprzętowy:** `-job-worker-count 1` usuwa początkową blokadę startu;
-użytkownik potwierdził obraz ładowania i dźwięk na PS4. Następny czarny ekran
-wynika z odrzucenia MP4 intro przez Wine (WindowsVideoMedia 0xc00d36c4).
-Próby single-thread graphics i wyłączenia debuggera nie pomogły i zostały cofnięte.
-Rozszerzono istniejący fallback do ComicCutscene_01 na błąd dekodera; 6/6 testów,
-nowy pełny build Unity zaliczony. Poprawka jeszcze nie wdrożona/testowana na PS4;
-trwa zabezpieczanie zapisu z konsoli przed aktualizacją. Szczegóły i bieżący profil:
-najnowsza sekcja docs/HANDOFF.md. Pierwsza walka padem i zapis/wznowienie pozostają
-niepotwierdzone na PS4.
+**New hardware result:** `-job-worker-count 1` resolves the initial startup block; the user
+confirmed the loading screen image and sound on PS4. The subsequent black screen is caused by
+Wine rejecting the MP4 intro (WindowsVideoMedia 0xc00d36c4). Attempts to use single-threaded
+graphics and disable the debugger were unsuccessful and reverted. The existing fallback to
+ComicCutscene_01 has been extended to the decoder error; all 6/6 tests and a new full Unity build
+have passed. The fix has not yet been deployed/tested on PS4; the process of securing console
+saves before the update is ongoing. Details and current profile: latest section docs/HANDOFF.md.
+The first fight with the controller and save/resume functionality remain unconfirmed on PS4.
 
-Aktualizacja: poprawka wideo jest już na PS4. Nowy build i lokalna walidacja
-zaliczone, przesłano tylko trzy zmienione pliki i potwierdzono ich SHA-256,
-profil oraz dowiązania. Zapis konsoli pobrany i zarchiwizowany, dane użytkownika
-pozostały niezmienione. Wynik nowego testu komiksowego fallbacku oczekiwany.
-Reports/ps4-video-fallback-verified.json zawiera dokładne hashe i zakres dowodu.
+Update: The video patch is now available on PS4. The new build and local validation have been
+completed. Only three changed files have been uploaded, and their SHA-256 hashes, profile, and
+links have been confirmed. The console save has been downloaded and archived, and user data
+remains unchanged. The expected result of the new comic strip fallback test is pending.
+Reports/ps4-video-fallback-verified.json contains the exact hashes and verification scope.
 
-Transfer i pełny odczyt SHA-256 z PS4 zakończone: 2606 plików,
-1 935 339 470 bajtów, zgodny profil i tabela dowiązań; bez kasowania plików.
-Reports/ps4-epic-deployment.json, ps4-full-prefix-readback.json,
-ps4-prefix-link-tables.json. Pliki Epic są prywatnie wdrożone. Oczekujemy na
-potwierdzenie startu przez użytkownika na TV; nie ma jeszcze testu gry na PS4,
-pierwszej walki padem ani testu zapisu/wznowienia na konsoli.
+Transfer and full SHA-256 read from PS4 completed: 2606 files, 1,935,339,470 bytes, consistent
+profile and link table; no files were deleted. Reports/ps4-epic-deployment.json,
+ps4-full-prefix-readback.json, ps4-prefix-link-tables.json. Epic files have been privately
+deployed. We are awaiting user confirmation of launch on TV; there has not yet been a PS4 game test,
+controller-based combat test, or console save/restore test.
 
-Wine 11.17 i biblioteka CPU zostały zbudowane; świeży, rzeczywiście zainicjalizowany
-prefiks z DXVK i pełnym playerem przeszedł walidację lokalną (792 pliki playera
-zgodne hashami). Trwa prywatny transfer przez upstream pw_prefix.py bez force/delete;
-log Reports/ps4-prefix-push.log. Odczyt SHA-256 z konsoli i test Epic na PS4 jeszcze
-przed nami. Dokładne polecenie wznowienia i warunki weryfikacji: docs/HANDOFF.md.
+Wine 11.17 and the CPU library have been built; a fresh, properly initialized DXVK prefix and a
+full player have passed local validation (792 player files matching hashes). A private transfer
+via the upstream pw_prefix.py script is ongoing without force/delete; log
+Reports/ps4-prefix-push.log. We still need to verify SHA-256 from the console and run Epic on
+PS4. The exact command for resuming and verification conditions: docs/HANDOFF.md.
 
-Ponowny build po poprawce intra także zaliczony, tym razem launcher Status=built.
-Raport: Reports/build-WindowsLab-intro-fix.json. Test wizualny PC potwierdził
-przejście do walki i mapy; użytkownik potwierdził dźwięk i zakończenie pierwszej
-walki bez blokady. Błąd intra nie wrócił, pozostaje ostrzeżenie animacji [Idle].
-10/10 testów launchera w PowerShell 7 i 5.1, 6/6 PreparationGuard, 3/3 testów
-przejścia intra. Nie jest to test Epic na PS4; prefiks Wine nadal w przygotowaniu.
+Rebuild after the intro fix also completed, this time the launcher status is "built". Report:
+Reports/build-WindowsLab-intro-fix.json. The PC visual test confirmed the transition to combat
+and the map; the user confirmed the sound and the completion of the first battle without any
+blocking. The intro error has not reappeared, and the [Idle] animation warning remains. 10/10
+launcher tests in PowerShell 7 and 5.1, 6/6 PreparationGuard, 3/3 intro transition tests. This
+is not an Epic test on PS4; the Wine prefix is still in progress.
 
-Pełny player WindowsLab został zbudowany: Unity 2021.3.6f1, 239 scen,
-BuildReport Succeeded, 1 572 534 634 bajty. Poprawiono błędną ocenę świeżości
-raportu w launcherze (mieszanie UTC i czasu lokalnego w PS7), 10/10 kontroli.
-Pierwszy test PC wykazał błąd w przejściu z intra (czarny ekran/NullReference).
-Poprawka przez Prepare-Port ma 3/3 regresje; trwa ponowny build i wymaga testu.
-Teraz 30 adaptacji. Nie stwierdzono jeszcze udanej pierwszej walki.
+The full WindowsLab player was built: Unity 2021.3.6f1, 239 scenes, BuildReport Succeeded,
+1,572,534,634 bytes. The incorrect freshness assessment of the report in the launcher (mixing
+UTC and local time in PS7) was fixed, with 10/10 checks passing. The initial PC test revealed an
+error in transitioning from the intro (black screen/NullReference). The Prepare-Port fix has 3/3
+regressions; a rebuild and testing are required. Currently, there are 30 adaptations. A
+successful first battle has not yet been observed.
 
-Przypięty runtime orbis-win v0.0.9 przesłano na PS4 z weryfikacją pełnego SHA-256.
-Użytkownik potwierdził instalację i otwarcie launchera; log sprzętowy potwierdza
-marker 02.99 i launcher video=ok pad=ok, apps=0. Epic nie został jeszcze przesłany
-ani uruchomiony na PS4. Zgodny host Wine nadal się kompiluje w Dockerze.
-Pełny bieżący handoff, ścieżki raportów, archiwa buildu i oddzielnego zapisu:
-najnowszy wpis docs/HANDOFF.md. Referencja i dotychczasowy profil EpicPC chronione.
+The "orbis-win v0.0.9" runtime, with a full SHA-256 verification, has been submitted to PS4. The
+user has confirmed the installation and launch of the launcher; the hardware log confirms marker
+02.99 and launcher status: video=ok, pad=ok, apps=0. The Epic build has not yet been submitted
+or launched on PS4. The Wine host is still being compiled in Docker. The complete current
+handover, including build paths, logs, and archives, and a separate record: the latest entry
+docs/HANDOFF.md. The reference and previous EpicPC profile are protected.
 
-## Bieżąca kontynuacja — 23 listopada 2026
+## Session update – November 23, 2026
 
-Rozszerzone wykonanie zostało zatwierdzone i działa: WMI odczytane, FTP GoldHEN
-odpowiada i przyjmuje anonimowe logowanie. Katalogi orbis-win/GLDS10043 zwróciły
-550; brak transferów i instalacji. Docker Linux Engine działa po uruchomieniu
-Docker Desktop. Dawne blokady dostępu poniżej są historyczne dla tej sesji.
-Rzeczywisty import Unity 2021.3.6f1 jest w toku (pierwszy proces został przerwany
-przy odświeżeniu narzędzi, drugi korzysta z cache). Build niepotwierdzony;
-brak testu desktop, kompletnej gry dla PS4, instalacji i obserwacji sprzętowej.
-Dokładne ścieżki logów i przypięte rewizje Wine: najnowszy wpis docs/HANDOFF.md.
-Wyniki dostępu: Reports/approved-session-progress.json i ftp-approved-inventory.json.
+The extended setup has been approved and is functioning: WMI is being read, FTP GoldHEN is
+responding and accepting anonymous login. The orbis-win/GLDS10043 directories returned 550; no
+transfers or installations were detected. The Docker Linux Engine is running after launching
+Docker Desktop. Previous access restrictions are historical for this session. The actual import
+of Unity 2021.3.6f1 is in progress (the first process was interrupted during tool refresh, the
+second is using a cache). Build is unconfirmed; no desktop test, complete PS4 game installation,
+or hardware observation. Accurate log paths and pinned Wine revisions: the latest entry is
+docs/HANDOFF.md. Access results: Reports/approved-session-progress.json and
+ftp-approved-inventory.json.
 
-## Aktywny cel użytkownika: build, instalacja i test na PS4
+## Active user goal — build, install and test on PS4
 
-Cel pozostaje otwarty do uzyskania wszystkich dowodów:
-1. Kompletny build Angry Birds Epic z przypiętej referencji, uruchamialny wybraną
-   drogą na PS4. Same DLL, player PC, runtime PKG i natywny przykład nie spełniają celu.
-2. Prywatna instalacja tego buildu na PS4 użytkownika, z potwierdzoną tożsamością
-   przesłanych plików i wynikiem instalacji.
-3. Obserwacja na docelowym PS4: start offline, obraz i dźwięk, pełna pierwsza walka
-   sterowana padem, zapis/ponowne wczytanie oraz wznowienie. Zachować logi i wynik.
+The goal remains open until all of the following are evidenced:
+1. A full build of Angry Birds Epic from the pinned reference that runs on PS4 through the
+   selected route. DLLs alone, a PC player, a runtime PKG or a native sample do not meet the
+   goal.
+2. Private installation of this build on the user's PS4, with confirmation of the transferred
+   files' identity and the installation result.
+3. Observation on the target PS4: offline launch, video and audio, a complete first battle using
+   the controller, saving/reloading and resume. Keep the logs and result.
 
-Agent sam wykonuje dostępne kroki i prowadzi pracę do tego celu. Nie zamykać
-celu po statycznych testach ani deklarować działania bez obserwacji sprzętowej.
-Aktualny stan: BLOCKED, nieukończony. Dowody ograniczeń są w
-Reports/private-ps4-release-status.json: problem licencji Unity/WMI w sesji,
-WSL E_ACCESSDENIED, brak Docker Linux Engine, zakaz dostępu do gniazda FTP.
-Brak Windows Player i kompletnego prefiksu Wine; natywny backend Unity PS4 nieobecny.
-Do dalszego wykonania potrzebne środowisko z działającą licencją Unity, hostem
-zgodnego Wine i dostępem sieciowym do konsoli. Nie omijać ograniczeń uprawnień,
-nie powtarzać identycznych zablokowanych prób bez zmiany warunków i nie udawać
-pracy w tle po zakończeniu aktywnej sesji. Referencja i istniejące zapisy chronione.
+The agent performs the available steps toward this goal. Static checks do not close it, and
+hardware operation requires observation. Current state: BLOCKED, incomplete.
+Reports/private-ps4-release-status.json records the Unity licensing/WMI issue in this session,
+WSL E_ACCESSDENIED, unavailable Docker Linux Engine and denied FTP socket access. No Windows
+Player or complete Wine prefix is available. The native Unity PS4 backend is absent. Further
+execution requires working Unity licensing, a compatible Wine host and network access to the
+console. Respect permission limits, avoid repeating blocked attempts under identical conditions
+and do not claim background work after the active session ends. The reference and existing saves
+are protected.
 
-## Najnowsze ustalenia: prywatne wdrożenie i kompilacja bibliotek
+## Latest findings: private deployment and library compilation
 
-Użytkownik potwierdził prywatną instalację na własnym PS4; bez publicznej publikacji.
-Odnaleziono rzeczywisty log wcześniejszej próby użytkownika:
-Reports/UnityBuild-WindowsLab-38b3a58f45054ee3b372c995af0f8696.log (około 18:01 UTC).
-Potwierdza start/import w Unity 2021.3.6f1 oraz błędy kompilacji pakietów:
-Unity Ads 3.7.5: CS0619 ScreenOrientation.Landscape;
-Shader Graph 12.1.7: CS1061 Material.rawRenderQueue.
-To koryguje historyczne stwierdzenia „nigdy nie wykonano importu”. Import nie
-zakończył się sukcesem i nie powstał player.
+The user confirmed a private installation on their own PS4; no public release. The actual log of
+the user's earlier attempt was found:
+Reports/UnityBuild-WindowsLab-38b3a58f45054ee3b372c995af0f8696.log (around 18:01 UTC). It
+confirms start-up/import in Unity 2021.3.6f1 and package compilation errors: Unity Ads 3.7.5:
+CS0619 ScreenOrientation.Landscape; Shader Graph 12.1.7: CS1061 Material.rawRenderQueue. This
+corrects the historical statements that "import was never performed". The import did not
+complete successfully and no player was produced.
 
-Przez Prepare-Port usunięto z manifestu Game niewykorzystywane Ads i Shader Graph.
-W kodzie/zasobach Assets nie znaleziono odwołań do ich API ani plików shadergraph;
-GraphicsSettings używa built-in pipeline. Lock zachowuje wersje pozostałych
-pakietów i usuwa nieosiągalne render-pipelines.core oraz searcher.
-Nie zmieniono silnika ani referencji. Teraz 29 adaptowanych plików zamiast 27.
-6/6 testów PreparationGuard przechodzi, w tym spójność zależności, brak aktualizacji
-wersji i ochrona obcych edycji manifestu. Raport: unity-package-compatibility.json.
-Nie wykonano ponownego importu po tej poprawce; sesja narzędziowa nadal nie ma
-prawidłowego dostępu do WMI/usługi licencji. Nie kasować licencji.
+Through Prepare-Port, the unused Ads and Shader Graph were removed from the Game manifest. In
+the Assets code and assets, no references to their APIs and no shadergraph files were found;
+GraphicsSettings uses the built-in pipeline. The lock keeps the versions of the remaining
+packages and removes the unreachable render-pipelines.core and searcher. The engine and the
+reference were not changed. Now 29 adapted files instead of 27. 6/6 PreparationGuard tests pass,
+including dependency consistency, no version updates and protection against foreign edits to the
+manifest. Report: unity-package-compatibility.json. No re-import was performed after this fix;
+the tool session still lacks proper access to WMI/the licensing service. Do not delete the
+licence.
 
-Tools/Test-UnityAssemblyCompile.ps1 użył kompilatora C# dołączonego do Unity2021
-i trzech odpowiedzi kompilatora zapisanych przez rzeczywisty import.
-Firstpass, Assembly-CSharp i Assembly-CSharp-Editor: każdy exit 0.
-Usunięto z kopii odpowiedzi wyłącznie referencje bibliotek należących do usuniętych
-pakietów, według ich asmdef; wyjścia i referencje między trzema kompilowanymi
-bibliotekami skierowano do osobnego Artifacts/UnityAssemblyCompile-*.
-Nie podmieniano cache Unity. Raport: Reports/unity-assembly-compile.json.
-To kompilacja C# z ustawieniami edytora, nie import/serializacja zasobów, Windows
-Player, test gry ani build PS4. Nie traktować DLL jako gry do uruchomienia.
+Tools/Test-UnityAssemblyCompile.ps1 used the C# compiler shipped with Unity2021 and three
+compiler responses written by the real import. Firstpass, Assembly-CSharp and
+Assembly-CSharp-Editor: each exit 0. Only references to libraries belonging to the removed
+packages were deleted from the copy of the responses, according to their asmdef; outputs and
+references between the three compiled libraries were directed to a separate
+Artifacts/UnityAssemblyCompile-*. The Unity cache was not swapped. Report:
+Reports/unity-assembly-compile.json. This is a C# compilation with editor settings, not
+import/asset serialization, a Windows Player, a game test or a PS4 build. Do not treat the DLL
+as a game to run.
 
-REA sprawdziło nowe DLL: IL-only, bez wymuszenia 32-bit. Main ma 1560 deklaracji
-P/Invoke (1559 RCSSDK, 1 chimera), firstpass ma 0. Nie mylić z wcześniejszym
-wynikiem 0 dla 12 dostarczonych DLL pluginów. Osiągalność P/Invoke podczas
-rozgrywki offline nie została tu wykonana. Raport: unity-compiled-native-boundaries.json.
+REA inspected the new DLL: IL-only, no 32-bit forcing. Main has 1560 P/Invoke declarations (1559
+RCSSDK, 1 chimera), firstpass has 0. Do not confuse this with the earlier result of 0 for the 12
+delivered plugin DLLs. P/Invoke reachability during offline gameplay was not exercised here.
+Report: unity-compiled-native-boundaries.json.
 
-Aktualne kontrole środowiska: FTP 192.168.100.212:2121 odrzucone przez uprawnienia
-gniazd hosta; WSL E_ACCESSDENIED; brak Docker Desktop Linux Engine. Referencja
-nie zawiera gotowego EXE. Standardowy PS4Standard odmawia: brak PS4Support,
-standardowego SDK i profilu wejścia potwierdzonego na sprzęcie. Nie ma wdrożenia.
-Źródło autora orbis-win potwierdza wymaganie kompletnego prefiksu na zgodnym Wine
-przygotowanego na Linuksie: https://github.com/plastikman/orbis-win .
-Pobranie dokładnej instrukcji dla v0.0.9 nadal niedostępne (DNS hosta / błąd czytnika).
-Nie generować zgadywanego profilu ani atrap prefiksu. Następny rzeczywisty krok:
-pełny Unity WindowsLab build w środowisku z działającą licencją, potem host Wine,
-prefiks i prywatne wdrożenie przez dostępne połączenie konsoli; osobno test sprzętowy.
+Current environment checks: FTP 192.168.100.212:2121 rejected by host socket permissions; WSL
+E_ACCESSDENIED; no Docker Desktop Linux Engine. The reference contains no ready-made EXE.
+Standard PS4Standard refuses: no PS4Support, no standard SDK and no entry profile confirmed on
+hardware. There is no deployment. The orbis-win author's source confirms the requirement of a
+complete prefix on compatible Wine prepared on Linux: https://github.com/plastikman/orbis-win .
+Downloading the exact instructions for v0.0.9 is still unavailable (host DNS / reader error). Do
+not generate a guessed profile or prefix stubs. The next real step: a full Unity WindowsLab
+build in an environment with a working licence, then the Wine host, prefix and private
+deployment over the available console connection; a hardware test separately.
 
-## Kontynuacja automatyczna: blokada projektu i WindowsLab
+## Automatic continuation: project lock and WindowsLab
 
-Użytkownik polecił samodzielnie sprawdzać procesy i wykonywać skrypty,
-zamiast przekazywać mu kolejne polecenia. Działać autonomicznie w dostępnym
-zakresie; zgłaszać faktyczne ograniczenia środowiska bez sugerowania
-niepotwierdzonej awarii komputera lub konsoli.
+The user instructed that processes be checked and scripts executed independently, instead of
+handing him further commands. Act autonomously within the available scope; report real
+environment limitations without suggesting an unconfirmed failure of the computer or the
+console.
 
-Wcześniej UnityLockfile rzeczywiście odmawiał wyłącznego otwarcia, ale kolejna
-próba wyłącznego otwarcia powiodła się. Nie ustalono poprzedniego właściciela.
-CIM, tasklist i Restart Manager nie dostarczyły listy właścicieli w tej sesji;
-REA/Frida nie działa z powodu brakującego frida_binding.node.
-Nie usuwano pliku i nie zatrzymywano żadnego istniejącego procesu.
+Earlier, UnityLockfile did refuse the exclusive open, but a subsequent attempt at an exclusive
+open succeeded. The previous owner was not determined. CIM, tasklist and Restart Manager did not
+provide an owner list in this session; REA/Frida does not work because frida_binding.node is
+missing. The file was not deleted and no existing process was stopped.
 
-Naprawiono launcher: sama obecność UnityLockfile nie oznacza otwartego edytora.
-Wyłączne otwarcie służy jako kontrola; błąd dostępu nadal blokuje start.
-Unity zachowuje własną kontrolę blokady przy starcie. Dwa dodatkowe testy
-odróżniają zajęty plik od nieużywanej pozostałości i sprawdzają jej zachowanie.
-Łącznie 7/7 testów launchera przechodzi w Windows PowerShell 5.1.
-Raport: Reports/unity-lock-diagnosis.json oraz Reports/build-launcher-checks.json.
+The launcher was fixed: the mere presence of UnityLockfile does not mean the editor is open. An
+exclusive open serves as the check; an access error still blocks the start. Unity keeps its own
+lock check at start-up. Two additional tests distinguish a busy file from an unused leftover and
+check its behaviour. In total 7/7 launcher tests pass in Windows PowerShell 5.1. Report:
+Reports/unity-lock-diagnosis.json and Reports/build-launcher-checks.json.
 
-Samodzielnie ponowiono WindowsLab przez Windows PowerShell 5.1.
-Raport tej próby: Reports/build-WindowsLab-autonomous.json; log Unity
-UnityBuild-WindowsLab-4eb6f75ff80a43deb74b6013d6de9f5f.log w Reports.
-Początkowy log ponownie wskazuje błędy WMI i brak kanału usługi licencji.
-Nie utożsamiać uruchomienia procesu ani exit 0 z wykonaniem importu lub buildu.
-Nie zmieniano licencji, referencji ani instalacji Unity w projekcie PS3.
+WindowsLab was re-run independently through Windows PowerShell 5.1. Report of this attempt:
+Reports/build-WindowsLab-autonomous.json; Unity log
+UnityBuild-WindowsLab-4eb6f75ff80a43deb74b6013d6de9f5f.log in Reports. The initial log again
+indicates WMI errors and no licensing service channel. Do not equate starting a process or exit
+0 with performing an import or build. The licence, the reference and the Unity installation in
+the PS3 project were not changed.
 
-Wynik tej próby: Unity wystartowało, po 60 s zgłosiło timeout kanału licencji,
-a zapasowy mechanizm odrzucił identyfikację maszyny. Zakończyło się exit 0,
-bez importu, potwierdzenia BuildReport i bez EpicPortLab.exe. Launcher zwrócił
-niepowodzenie; nie zgłoszono gotowego buildu. Wynik jest ograniczeniem bieżącej
-sesji wykonawczej; nie potwierdza braku ważnej licencji w normalnej sesji użytkownika.
-Nie wykonano desktop play testu, builda PS4 ani obserwacji sprzętowej.
+The result of this attempt: Unity started, after 60 s it reported a licensing channel timeout,
+and the fallback mechanism rejected the machine identification. It ended with exit 0, with no
+import, no BuildReport confirmation and no EpicPortLab.exe. The launcher returned a failure; no
+completed build was reported. The result is a limitation of the current execution session; it
+does not confirm the absence of a valid licence in a normal user session. No desktop play test,
+PS4 build or hardware observation was performed.
 
 
-## Aktualizacja: Unity 2021 znalezione, próba WindowsLab
+## Update: Unity 2021 found, WindowsLab attempt
 
-Wskazany przez użytkownika edytor istnieje:
+The editor indicated by the user exists:
 `C:\Users\brun1\Documents\ChatGPT\PS3 PORT-private\tools\Unity2021\2021.3.6f1\Editor\Unity.exe`.
-Wersja pliku: `2021.3.6f1_7da38d85baf6`; moduł WindowsStandaloneSupport obecny.
-Nie zmieniano projektu PS3 ani instalacji edytora.
-Poprawiono Build-Port.ps1: dopuszcza dokładną wersję z opcjonalnym hashem rewizji.
-Test rzeczywistego edytora odtwarzał odmowę przed poprawką; po poprawce 5/5
-kontroli launchera przechodzi, bez uruchamiania Unity przez testy.
+File version: `2021.3.6f1_7da38d85baf6`; the WindowsStandaloneSupport module is present. The PS3
+project and the editor installation were not changed. Build-Port.ps1 was fixed: it accepts the
+exact version with an optional revision hash. A test with the real editor reproduced the refusal
+before the fix; after the fix 5/5 launcher checks pass, without the tests starting Unity.
 
-Rzeczywista próba WindowsLab uruchomiła Unity, ale zakończyła się przed importem:
-błędy WMI, timeout IPC usługi licencji i odrzucenie identyfikatora komputera
-przez zapasowy mechanizm licencji. Przyczyny poza ograniczeniami sesji nie
-potwierdzono. Nie usuwać ani nie zmieniać licencji użytkownika na tej podstawie.
-Unity zwróciło exit 0, ale launcher nie uznał buildu za udany: brak playera
-oraz świeżego potwierdzenia BuildReport. Raport: Reports/build-WindowsLab.json;
-log wskazany w raporcie. Instalacja: Reports/unity-2021-installation-observed.json.
-Nie wykonano importu/kompilacji w Unity, testu gry na PC, builda PS4 ani obserwacji PS4.
+The real WindowsLab attempt started Unity but ended before import: WMI errors, licensing service
+IPC timeout and rejection of the computer identifier by the fallback licensing mechanism. The
+causes beyond session limitations were not confirmed. Do not delete or change the user's licence
+on that basis. Unity returned exit 0, but the launcher did not consider the build successful: no
+player and no fresh BuildReport confirmation. Report: Reports/build-WindowsLab.json; log
+indicated in the report. Installation: Reports/unity-2021-installation-observed.json. No
+import/compilation in Unity, no PC game test, no PS4 build and no PS4 observation was performed.
 
-Użytkownik przypomniał ponytail, graphify i REA. Instrukcje ponytail oraz graphify
-odczytano z podanych przez niego lokalizacji. Graphify query wskazało launcher,
-PortBuild i SourceCompileAudit; graf jest historyczny i nie dowodzi bieżącego stanu.
-Nie przebudowywano całego grafu. REA statycznie odczytało CoreModule z podanej
-instalacji (Reports/unity-2021-rea.json), bez uruchomienia biblioteki.
+The user reminded about ponytail, graphify and REA. The ponytail and graphify instructions were
+read from the locations he provided. Graphify query pointed to the launcher, PortBuild and
+SourceCompileAudit; the graph is historical and does not prove the current state. The whole
+graph was not rebuilt. REA statically read CoreModule from the indicated installation
+(Reports/unity-2021-rea.json), without running the library.
 
-Następna próba w zwykłym PowerShellu użytkownika (z dostępną usługą licencji):
+The next attempt in the user's normal PowerShell (with the licensing service available):
 
 ```powershell
 Set-Location -LiteralPath 'C:\Users\brun1\Documents\ChatGPT\PS4 PORT'
 .\Tools\Build-Port.ps1 -Target WindowsLab -UnityEditorPath 'C:\Users\brun1\Documents\ChatGPT\PS3 PORT-private\tools\Unity2021\2021.3.6f1\Editor\Unity.exe'
 ```
 
-Jeśli także zwykła sesja zgłosi licencję, sprawdzić jej aktywację w Unity Hub.
-Sam błąd sesji narzędziowej nie uzasadnia kasowania istniejącej licencji.
-### Kontrola statyczna API Unity 2021
+If the normal session also reports a licence, check its activation in Unity Hub. The tool
+session error alone does not justify deleting an existing licence.
+### Unity 2021 API static check
 
-Reports/source-compile-audit-unity2021.json: referencja 2 błędy, Game 0 błędów,
-0 nowych błędów. To porównanie Roslyn/.NET 8 z API wskazanego Unity 2021,
-bez importu zasobów i bez odtworzenia granic assembly/package Unity.
-Pierwszy wynik (13 błędów referencji, 2 w Game) zachowano w raporcie
-source-compile-audit-unity2021-initial-probe.json. Dwa błędy Game pochodziły
-z brakującego UNITY_5_5_OR_NEWER w audytorze, a nie z potrzebnej zmiany NGUI.
-Poprawiono audytor i dodano listę symboli do raportu; nie zmieniano gry.
-Ta aktualizacja zastępuje wcześniejsze stwierdzenia o braku zainstalowanego edytora.
+Reports/source-compile-audit-unity2021.json: reference 2 errors, Game 0 errors, 0 new errors.
+This is a comparison of Roslyn/.NET 8 with the API of the indicated Unity 2021, without asset
+import and without reproducing Unity's assembly/package boundaries. The first result (13
+reference errors, 2 in Game) is kept in the report
+source-compile-audit-unity2021-initial-probe.json. The two Game errors came from a missing
+UNITY_5_5_OR_NEWER in the auditor, not from a needed NGUI change. The auditor was fixed and a
+symbol list was added to the report; the game was not changed. This update replaces earlier
+statements about no installed editor.
 
-## Najnowsza aktualizacja — 22 listopada 2026, 16:49 UTC
+## Latest update – November 22, 2026, 16:49 UTC
 
-Pobrane pliki są już obecne: pakiet orbis-win v0.0.9 i instalator Unity
-2021.3.6f1. Ponowna weryfikacja SHA-256 obu plików oraz podpisu Unity (Valid)
-zakończyła się powodzeniem. `Config/orbis-win.json`: runtimeDownloaded=true;
-compatibilityVerified pozostaje false.
-Próba startu instalatora w sesji narzędziowej została zablokowana przed
-utworzeniem procesu błędem Windows „Nieprawidłowa relokacja biblioteki DLL
-systemu”; nie ustalono przyczyny. Raport: Reports/unity-2021-install.json.
-Nie zainstalowano Unity. Użytkownik musi uruchomić instalator w zwykłej sesji
-Windows; ścieżka i następne polecenie buildu: docs/ORBIS_WIN_RUN.md.
-Ponowne Prepare-Port zakończone powodzeniem: 27 adaptacji, 12 prefabów fontów,
-bez zmian referencji. Kontrola WindowsLab: blocked, brak edytora. Walidator
-orbis-win akceptuje obecność i hash runtime'u; nadal brak Windows Player,
-kompletnego prefiksu i profilu. Nie wykonano importu/kompilacji Unity,
-testu gry na PC, builda PS4 ani obserwacji sprzętowej.
-Ta aktualizacja zastępuje historyczne stwierdzenia poniżej o braku pobranych
-plików; nie zastępuje pozostałych ograniczeń.
+The downloaded files are now present: the orbis-win v0.0.9 package and the Unity 2021.3.6f1
+installer. Re-verification of the SHA-256 hashes of both files, as well as the Unity signature
+(Valid), was successful. `Config/orbis-win.json`: runtimeDownloaded=true; compatibilityVerified
+remains false. Attempting to start the installer in a tool session was blocked by a Windows
+error: "Invalid DLL library relocation"; the cause is unknown. Report:
+Reports/unity-2021-install.json. Unity was not installed. The user must run the installer in a
+standard Windows session; the path and subsequent build command: docs/ORBIS_WIN_RUN.md. The
+second Prepare-Port was completed successfully: 27 adaptations, 12 font prefabs, without changes
+to references. WindowsLab control: blocked, no editor. The orbis-win validator accepts the
+presence and hash of the runtime; the Windows Player, complete prefix, and profile are still
+missing. Unity import/compilation, PC game testing, PS4 build, and hardware observation were not
+performed. This update replaces the historical statements below regarding the missing files; it
+does not replace the remaining limitations.
 
 
-Aktualizacja: 22 listopada 2026. **Nie ma jeszcze grywalnego portu PS4 ani pakietu PKG.**
+Update: November 22, 2026. **There is currently no playable version for PS4 or a PKG (packaged
+game) available.**
 
-Wybrana przez użytkownika próba: WindowsLab przez orbis-win na PS4, z zachowaniem
-Unity 2021.3.6f1. Dodano konfigurację przypiętego runtime'u i lokalną walidację
-wejść (6/6 testów syntetycznych). Pobranie repozytorium zatrzymał DNS; brakuje
-Windows Player, instalatora runtime'u i kompletnego prefiksu. Nie wykonano Wine
-ani instalacji. Szczegóły: `docs/ORBIS_WIN_RUN.md`. Historyczne informacje o
-standardowym backendzie Unity poniżej nie oznaczają aktywnej drogi tej próby.
+User-selected test: WindowsLab by orbis-win on PS4, with Unity 2021.3.6f1. Added configuration
+for the pinned runtime and local input validation (6 out of 6 synthetic tests passed).
+Downloading the repository stopped DNS; the Windows Player, runtime installer, and complete
+prefix are missing. Wine and installation were not performed. Details: `docs/ORBIS_WIN_RUN.md`.
+The historical information about the standard Unity backend below does not indicate that this
+test is currently active.
 
-## Cel i źródło
+## Purpose and Source
 
-Użytkownik wskazał środowisko homebrew: „HEN 14.00, GoldHEN v2.4b18.14 Coded by
-SiSTRo”, konsola `192.168.100.212`, port FTP `2121`. To informacje przekazane przez
-użytkownika; nie odczytano wersji firmware ani HEN z urządzenia. Próba połączenia
-została zatrzymana przez uprawnienia gniazd sieciowych na hoście sesji.
+The user indicated the following environment: "HEN 14.00, GoldHEN v2.4b18.14, coded by SiSTRo",
+console `192.168.100.212`, FTP port `2121`. This information was provided by the user; the
+firmware version and HEN on the device were not read. The connection attempt was terminated due
+to network port permissions on the host session.
 
-Jedynym źródłem zachowania gry jest lokalna dekompilacja
-`C:\Users\brun1\Downloads\EpicPCv2.0.0-decomp` i jej dostarczone dane. To już
-zmodyfikowana baza PC/offline, a nie czysta wersja mobilna. Wymaga edytora
-Unity **2021.3.6f1 (7da38d85baf6)**. Nie zmieniono wersji silnika.
-Brak dostarczonej licencji na dystrybucję gry i jej dekompilacji. Praca jest lokalna;
-pakiet prac zawiera wyłącznie nowe narzędzia, adaptacje i raporty, bez plików gry.
-Autorzy oryginału: Rovio / Chimera Entertainment. Projekt nie jest oficjalnym wydaniem.
+The only source for preserving the game is the local decompilation
+`C:\Users\brun1\Downloads\EpicPCv2.0.0-decomp` and the accompanying data. This is a modified
+PC/offline version, not a clean mobile version. It requires Unity Editor version **2021.3.6f1
+(7da38d85baf6)**. The engine version has not been changed. There is no license included for
+distributing or decompiling the game. The work is local; the package contains only new tools,
+adaptations, and reports, without any game files. Original authors: Rovio / Chimera
+Entertainment. This project is not an official release.
 
-## Wyniki rozpoznania
+## Results of the examination
 
-| Obszar | Stwierdzony wynik |
+| Area | Finding |
 |---|---|
-| Pliki źródłowe projektu | 28 882, łącznie 1 129 940 123 bajty |
-| C# przed adaptacją | 1354 pliki |
-| Sceny | 239 zasobów; 242 wpisy w build settings, 3 powtórzenia |
-| Lokalne metadane | 41 wpisów, wszystkie wskazane pliki istnieją |
-| Assetbundle | 22 puste pliki; 1 ma 155 bajtów. Baza PC pomija ich ładowanie w `GenericAssetProvider` i korzysta z Resources; kompletność providerów wymaga testów |
-| Dane balansu | 54 tabele gry + 5 tabel wydarzeń, łącznie 15 227 rekordów |
-| Przykładowe tabele | 687 umiejętności, 47 wpisów ptaków, 471 wpisów świń |
-| Schemat danych | Wszystkie 59 tabel odczytane dostarczonym `ABHModelSerializer`; brak nierozwiązanych typów |
-| Zapis PC | `StorageUnityImpl`: temp/flush/replace per klucz pod `persistentDataPath/prefs`, invariant float i odczyt starszych przecinków, fallback do PlayerPrefs; osobna tożsamość labu także w edytorze; brak implementacji zapisu PS4 |
-| Usługi | Baza ma implementacje null/offline m.in. zakupów, reklam, tożsamości i zdalnego zapisu; lokalne assets |
-| Importy natywne | Deklaracje `RCSSDK` i `chimera` w runtime; `FreeType`/`kernel32` w kodzie edytora. Sama deklaracja nie dowodzi aktywnego wywołania; ścieżki wymagają prześledzenia |
-| Zainstalowany edytor | Unity 6000.6.9f1, moduły Windows i WebGL |
-| Narzędzia PS4 | OpenOrbis z archiwum użytkownika jest rozpakowane i skonfigurowane; clang/LLD 22 z instalacji Unity przechodzą test kompilacji/linkowania. Nadal brak Unity PS4 support/SDK Sony i backendu silnika dla homebrew |
+| Project source files | 28 882 files totaling 1 129 940 123 bytes |
+| C# before adaptation | 1354 files |
+| Scenes | 239 assets, 242 build settings entries, 3 repeats |
+| Local metadata | 41 entries, all referenced files present |
+| Asset bundles | 22 empty files and 1 file of 155 bytes. The PC baseline skips loading them in `GenericAssetProvider` and uses Resources. Provider coverage needs testing. |
+| Balancing data | 54 game tables and 5 event tables totaling 15 227 records |
+| Sample tables | 687 skills, 47 bird entries, 471 pig entries |
+| Data schema | The supplied `ABHModelSerializer` read all 59 tables with no unresolved types |
+| PC saves | `StorageUnityImpl` writes, flushes and replaces a temporary file per key under `persistentDataPath/prefs`. It uses invariant floats, reads legacy decimal commas and falls back to PlayerPrefs. The editor also uses a separate lab identity. PS4 saving is unimplemented. |
+| Services | The baseline has null/offline implementations for purchases, ads, identity and remote saves, among others, and uses local assets |
+| Native imports | Runtime declarations for `RCSSDK` and `chimera`, editor code for `FreeType`/`kernel32`. Declarations alone do not establish active calls. The paths require tracing. |
+| Installed editor | Unity 6000.6.9f1 with Windows and WebGL modules |
+| PS4 tools | OpenOrbis from the user's archive is unpacked and configured. clang/LLD 22 from the Unity installation passes the compile/link check. Unity PS4 support, the Sony SDK and a homebrew engine backend remain missing. |
 
-## Zweryfikowane mapowanie umiejętności
+## Validated skill mapping
 
-Wartości odczytano przez refleksję z DLL dostarczonych z tą wersją, bez przepisywania z pamięci.
+The values were read using reflection from the DLLs provided with this version, without copying
+them from memory.
 
-| Wartość | `SkillTargetTypes` | `SkillEffectTypes` |
+| Value | `SkillTargetTypes` | `SkillEffectTypes` |
 |---|---|---|
-| 0 | brak wpisu | None |
+| 0 | No entry | None |
 | 1 | Attack | Blessing |
 | 2 | Support | Curse |
 | 3 | Passive | Passive |
@@ -719,354 +680,334 @@ Wartości odczytano przez refleksję z DLL dostarczonych z tą wersją, bez prze
 | 5 | SetPassive | SetPassive |
 | 6 | SetHit | SetHit |
 
-Opis binarnej listy hashy od użytkownika pozostaje notatką, nie gotowym schematem.
-Nie znaleziono/wskazano osobnego pliku tej listy do weryfikacji. Nie założono
-jednobajtowych długości: ProtoBuf używa varintów. Zapis „20 bajtów MD5” wymaga
-sprawdzenia na próbce; MD5 ma 16 bajtów, a 32 znaki hex można zapisać jako 0x20.
-Nie zaimplementowano parsera na podstawie niepotwierdzonych długości.
+The user's description of a binary hash list remains a note. No separate list file was found or
+identified for verification. No single-byte lengths were assumed: ProtoBuf uses varints. The
+description “20 bytes of MD5” needs checking against a sample. MD5 has 16 bytes, and 32
+hexadecimal characters can be represented as a length of 0x20. No parser was implemented from
+unconfirmed lengths.
 
-## Audyt lokalizacji i naprawa 22 listopada
+## Localization audit and repair on 22 November
 
-Wszystkie 11 plików `Assets/Resources/Loca` odczytano poprawnie: po 5603 wpisy.
-Siedem poprawnych plików live ma po 5662 wpisy. Cztery pliki live zgłaszają
-`OverflowException` w oryginalnej dekompilacji przed naprawą, przy odczycie
-dostarczonym serializerem na .NET 8:
+All 11 `Assets/Resources/Loca` files loaded successfully with 5603 entries each. The seven valid
+live files have 5662 entries each. Before repair, four live files in the original decompilation
+raised `OverflowException` when read with the supplied serializer on .NET 8:
 
 - `live_Chinese__Simplified_.bytes`
 - `live_Chinese__Traditional_.bytes`
 - `live_Japanese.bytes`
 - `live_Korean.bytes`
 
-Nie zastępowano ich automatycznie starszymi plikami Resources: różnią się zakresem
-tekstu. Zidentyfikowano nieprawidłowe długości UTF-8/podwiadomości ProtoBuf.
-W kopii `Game` naprawiono wyłącznie ramki, zachowując wszystkie klucze, kolejność
-i oryginalne bajty tekstów. Każdy z czterech plików zawiera komplet 5662 wpisów.
+The older Resources files cover different texts and were not substituted automatically. The
+audit identified invalid UTF-8 string and ProtoBuf submessage lengths. Only framing was repaired
+in the `Game` copy, preserving every key, the order and the original text bytes. Each of the
+four files contains all 5662 entries.
 
-| Język | Naprawione długości tekstów | Naprawione długości wpisów |
+| Language | Text lengths repaired | Entry lengths repaired |
 |---|---:|---:|
-| Chiński uproszczony | 1311 | 1311 |
-| Chiński tradycyjny | 1311 | 1311 |
-| Japoński | 1311 | 1311 |
-| Koreański | 1294 | 1294 |
+| Simplified Chinese | 1311 | 1311 |
+| Traditional Chinese | 1311 | 1311 |
+| Japanese | 1311 | 1311 |
+| Korean | 1294 | 1294 |
 
-`Tools/Repair-LocalizationFraming.py` jest wywoływane przez `Prepare-Port`.
-Wymaga jednoznacznych kluczy z tej samej angielskiej lokalizacji live, odrzuca
-brakujące/duplikowane kotwice i niepoprawny UTF-8 oraz odmawia nadpisania innych
-edycji. Waliduje wszystkie cztery cele przed zapisem, a pliki wymienia atomowo.
-Niezależny odczyt oryginalnym `ABHModelSerializer` potwierdził po 5662 wpisy
-i identyczne hashe kluczy/tekstów odzyskanych ze źródła. Wszystkie 22 sprawdzane
-lokalizacje teraz przechodzą audyt; 59 tabel balansu i 18 innych plików pozostało
-identycznych. Pięć testów naprawy i 15 testów wejścia przechodzi.
+`Prepare-Port` calls `Tools/Repair-LocalizationFraming.py`. It requires unambiguous keys from
+the corresponding English live localization, rejects missing or duplicate anchors and invalid
+UTF-8, and refuses to overwrite unrelated edits. It validates all four targets before writing
+and replaces each file atomically. An independent read with the original `ABHModelSerializer`
+confirmed 5662 entries each and matching hashes for keys and texts recovered from the source.
+All 22 localizations now pass the audit. The 59 balancing tables and 18 other files remain
+identical. Five repair tests and 15 input tests pass.
 
-Oryginalna dekompilacja i jej wadliwe pliki pozostają nienaruszone. Przed naprawą
-raport zachowano w `Reports/data-audit-before-framing-repair.json`; wynik i dowód
-zachowania treści w `localization-repair.json`, `localization-crosscheck.json`
-i `localization-regression.json`. Nie testowano jeszcze tych danych w uruchomionym
-Unity ani na konsoli. Dwa pliki
-`*LocaBalancingData` i `dev_German` nie należą do tego testu lokalizacji.
+The original decompilation and its malformed files were preserved. The pre-repair report is
+`Reports/data-audit-before-framing-repair.json`. Results and evidence of content preservation
+are in `localization-repair.json`, `localization-crosscheck.json` and
+`localization-regression.json`. These data have not yet been tested in a running Unity player or
+on the console. The files `*LocaBalancingData` and `dev_German` are outside this localization
+test.
 
-## Macierz adaptacji
+## Adaptation matrix
 
-| System | Pliki odniesienia | Zmiana | Stan dowodów |
+| System | Reference files | Change | Evidence |
 |---|---|---|---|
-| Wejście | TouchInputHandler, UICamera i 8 bezpośrednich czytników myszy | Wspólna próbka pozycji, przytrzymania, naciśnięcia, zwolnienia i zoomu | Zaimplementowane; testy rdzenia i porównanie kompilacji statycznej; bez uruchomienia gry |
-| Nawigacja wstecz | AndroidBackButtonMgr | Podpięcie do istniejącego rejestru BackButton; anulowanie przeciągania ma pierwszeństwo | Zaimplementowane; wymaga próby UI |
-| Przerwanie gestu | CharacterControllerBattleGround, ConsumableBattleButtonController, RageMeterController | Anulowany gest korzysta z istniejącej ścieżki nietrafienia/cleanup, nie wybiera celu; NGUI nie emituje click/drop | Zaimplementowane; bez testu sceny walki |
-| Rdzeń kursora | nowe PointerState, PortInput, PortInputDriver | Martwa strefa, ograniczenie pozycji, czas niezależny od timeScale, ponowne uzbrojenie po neutralnym wejściu | 15 testów rdzenia zaliczone |
-| Odłączenie pada | PortInput | Odczyt stanu połączenia co klatkę podczas sterowania; anulowanie gestu i blokada potwierdzenia przy podłączeniu z przytrzymanym przyciskiem | 12 testów faktycznego mostka z granicą Unity; bez pada fizycznego |
-| Budowanie | nowy PortBuild | Lab Windows z osobnym katalogiem zapisu; deduplikacja scen; kontrolowany development build PS4 dla standardowej ścieżki Unity | Nowe C# przechodzi kontrolę API; nie wykonano builda Unity |
-| Błędy bazy | BattleResultWon, NGUITools, SalesManagerService | Usunięty SerializeField z eventu; poprawny namespace Profiler; użycie istniejącego GetTimestamp zamiast nieistniejącego DateTime.TotalSeconds() | Porównanie diagnostyk usuwa 12 błędów; brak testu gry |
-| Dane i balans | oryginalne DLL i pliki bytes | Narzędzie odczytu, liczenia i SHA-256; nie zmienia danych | Test rzeczywistych 59 tabel zaliczony |
-| Zapis i reset PC | StorageUnityImpl, LocalSaveFiles, ProjectSettings | Zapis do pliku tymczasowego, flush i wymiana; liczby niezależne od kultury, reset niepustego katalogu bez rekurencyjnego kasowania; izolacja profilu edytora | 8/8 testów faktycznej implementacji na .NET 8; brak Unity/PS4 |
-| Profil i pauza/wznowienie | ProfileStringSerializedImpl, AppResumeService | Aktualizacja metadanych przed serializacją, przywrócenie trzech pól po błędzie zapisu; lokalny zapis przed pauzą/sync, retry przy wznowieniu; jeden snapshot i cleanup blokady crona | 17/17 sprawdzeń z faktycznymi serializerami i plikami; 15 niepowodzeń dla kodu referencyjnego; bez pauzy konsoli |
-| Lokalny pipeline zasobów | AssetsServiceLocalImpl, AssetInfoExtensions | Propagacja błędu metadanych, zakończenie pustego batcha, inicjalizacja interfejsu i kontynuacja offline; poprawne lokalne ścieżki/URI | 10/10 testów faktycznego providera/cache/loadera z granicą Unity; brak scen |
-| Wybór lokalizacji | ABHLocaService | Koniec wymuszania angielskiego dla CJK; wartości chińskie Unity i kultura UI poza Androidem | Faktyczny serwis i loadery: 22/22 sprawdzenia, w tym wszystkie 11 plików live po 5662 wpisy |
-| Fonty CJK | FontInitializer, Prepare-FontResources.py | Zachowanie referencji przy zmianie języka; 12 wariantów Resources ze źródłowych prefabów lite i pełnych TTF | 4/4 testy generatora i powiązań ze sceną; bez importu Unity i renderowania |
-| Mapowanie PS4 | brak profilu hardware | Profil wymagany przed standardowym buildem PS4; domyślne mapowanie jest tylko próbne dla PC | Brak walidacji DualShocka |
-| Zapisy/użytkownik PS4 | StorageUnityImpl / usługi platformowe | Brak implementacji konsolowej | Do wykonania |
-| Backend homebrew | Unity + środowisko GoldHEN | Nie ma ustalonej ścieżki silnika | Blokada architektoniczna |
+| Input | TouchInputHandler, UICamera and 8 direct mouse readers | Shared sample for position, hold, press, release and zoom | Implemented, core tests and static compilation comparison completed. Game not run. |
+| Back navigation | AndroidBackButtonMgr | Uses the existing BackButton registry, with drag cancellation taking priority | Implemented, UI test pending |
+| Gesture interruption | CharacterControllerBattleGround, ConsumableBattleButtonController, RageMeterController | Canceled gestures use the existing miss/cleanup path without selecting a target. NGUI emits no click/drop. | Implemented, combat scene untested |
+| Cursor core | New PointerState, PortInput, PortInputDriver | Dead zone, position clamping, timing independent of timeScale and rearming after neutral input | 15 core tests passed |
+| Controller disconnect | PortInput | Checks connection each frame during input, cancels the gesture and blocks confirmation when reconnecting with the button held | 12 tests of the real bridge with controlled Unity inputs, no physical controller |
+| Build | New PortBuild | Windows lab with a separate save directory, scene deduplication and controlled PS4 development build for the standard Unity route | New C# passed the API check. No Unity build performed. |
+| Baseline errors | BattleResultWon, NGUITools, SalesManagerService | Removed SerializeField from an event, corrected the Profiler namespace and used the existing GetTimestamp instead of nonexistent DateTime.TotalSeconds() | Diagnostic comparison eliminated 12 errors. Game untested. |
+| Data and balance | Original DLLs and bytes files | Read-only tool to deserialize, count and calculate SHA-256 | Checks on all 59 actual tables passed |
+| PC saving and reset | StorageUnityImpl, LocalSaveFiles, ProjectSettings | Write a temporary file, flush and replace. Culture-independent numbers, reset of a nonempty directory without recursive deletion, isolated editor profile. | 8/8 tests of the actual implementation on .NET 8, no Unity/PS4 test |
+| Profile and pause/resume | ProfileStringSerializedImpl, AppResumeService | Update metadata before serialization, restore three fields after a failed save, save locally before pause/sync, retry on resume, take one snapshot and release the cron lock | 17/17 checks with actual serializers and files, 15 failures on the reference code. Console pause untested. |
+| Local asset pipeline | AssetsServiceLocalImpl, AssetInfoExtensions | Propagate metadata errors, complete empty batches, initialize the interface and continue offline, correct local paths/URIs | 10/10 tests of the actual provider/cache/loader with controlled Unity boundaries. No scenes. |
+| Language selection | ABHLocaService | Stop forcing English for CJK. Use Unity's Chinese language values and UI culture outside Android. | Actual service and loaders passed 22/22 checks, including all 11 live files with 5662 entries each |
+| CJK fonts | FontInitializer, Prepare-FontResources.py | Preserve references during language changes. Generate 12 Resources variants from lite prefabs and full TTFs. | 4/4 generator and scene binding tests, no Unity import or rendering |
+| PS4 mapping | No hardware profile | Require a profile for a standard PS4 build. Default mapping is provisional for PC. | DualShock unverified |
+| PS4 saves/user | StorageUnityImpl / platform services | No console implementation | Pending |
+| Homebrew backend | Unity + GoldHEN environment | Engine route unresolved | Architectural blocker |
 
-## Testy wykonane i ich granice
+## Tests performed and their limits
 
-1. `dotnet run --project Tests/PointerTests`: **15/15** sprawdzeń. Naciśnięcie,
-   przytrzymanie, jednokrotne zwolnienie, utrata fokusu, powrót z nadal wciśniętym
-   przyciskiem, anulowanie, dryf, prędkość po przekątnej, 30/60 fps, granice ekranu.
-2. `Tests/UnityApiCompile`: nowe pliki runtime/editor kompilują się bez błędów
-   i ostrzeżeń z zainstalowanymi API Unity 6000. Sprawdzono także gałąź `UNITY_PS4`.
-   **To nie jest kompilacja gry ani build PS4.**
-3. `Tools/SourceCompileAudit`: baza ma **52** diagnostyki błędów z API Unity 6000;
-   adaptacja ma **40**, bez nowych błędów względem bazy. Pozostaje 36 błędów
-   przestarzałych API Unity 6000 oraz 4 różnice PhysicMaterial/PhysicsMaterial.
-   Te błędy nie dowodzą niezgodności z Unity 2021; nie naprawiano ich przez migrację silnika.
-4. `Tools/EpicDataAudit`: po naprawie 59/59 tabel i 22/22 lokalizacje odczytane;
-   kod zakończenia 0. Dla czterech naprawionych plików zgodność tekstów potwierdzona
-   porównaniem SHA-256 z niezależnego odczytu oryginalnym serializerem.
-5. `Tools/Invoke-Preflight`: po dodaniu OpenOrbis natywne narzędzia są wykrywane;
-   wynik nadal **BLOCKED** z jedną aktywną blokadą ścieżki homebrew: backend Unity.
-   Braki standardowej ścieżki Unity są raportowane osobno w `UnityToolchainBlockers`.
-6. `Tools/Test-Console`: dostęp do gniazda zablokowany przez uprawnienia hosta;
-   brak bannera FTP, logowania, listowania plików, transferów czy instalacji.
-7. `Tools/Verify-Reference`: porównuje SHA-256 wszystkich plików kopii z wejściem
-   oraz manifestem 27 planowanych adaptacji. **28 882 pliki porównane, 27 planowanych
-   zmian, 0 nieplanowanych zmian - weryfikacja zaliczona.** Sprawdza również
-   12 nowych prefabów fontów oraz ich meta. Wynik w `Reports/reference-integrity.json`.
-   Ponowne przygotowanie nie zmienia manifestu ani raportu naprawy. Wszystkie
-   hashe 27 adaptacji, nakładki i wariantów fontów są zgodne (`Reports/prepare-idempotence.json`).
-8. `Tools/Test-OpenOrbis`: **kompilacja i linkowanie zaliczone**. C++17 z nagłówkiem
-   `orbis/Pad.h`, libc++, libc i CRT daje ELF64 x86-64 przy użyciu clang/LLD
-   22.0.0git. Linkowany import: `libkernel.so`. Brak błędów i ostrzeżeń w końcowym
-   przebiegu. Pierwsza próba wykazała brak deklaracji nanosleep w ścisłym C++17;
-   dodanie `_POSIX_C_SOURCE=200809L` udostępniło API POSIX w nagłówkach musl.
-   Nie zmieniano nagłówków/bibliotek SDK, nie uruchamiano próbki ani nie tworzono PKG.
-9. `Tests/LocalizationFraming/test_repair.py`: **5/5**; obejmuje odzysk długości
-   wielobajtowych, powtarzalność, odrzucanie błędów i ochronę edycji. Weryfikuje też
-   11 rzeczywistych plików live: 7 poprawnych pozostaje identycznych, 4 odzyskane
-   zachowują pełne zestawy kluczy i poprawny UTF-8.
-10. `Tests/StorageTests`: **8/8**, w tym awaria kodowania i odmowa wymiany
-    zablokowanego pliku zachowują poprzedni zapis, zmiana pl-PL/en-US, starszy
-    przecinek, fallback PlayerPrefs, ochrona ścieżek i reset. Te same testy
-    przed zmianą miały 5 niepowodzeń. Test używa faktycznego źródła gry,
-    oryginalnego interfejsu z DLL oraz atrap ścieżki Unity/PlayerPrefs.
-11. `Tests/InputBridgeTests`: **12/12**; odtworzono błąd normalnego zwolnienia
-    przy odłączeniu przed kolejnym pollingiem. Faktyczny `PortInput` jest
-    wykonywany z kontrolowanymi wartościami Unity; obejmuje też podłączenie
-    z przytrzymanym potwierdzeniem, pause/resume i priorytet anulowania.
-12. `Tests/LocalAssetsTests`: **10/10**; ten sam zestaw dla referencji daje
-    6 błędów. Łączy faktyczny provider, LocalAssets, SkynestMetaDataCache,
-    AssetInfoExtensions i oryginalne modele z DLL. Harmonogram Unity, logi
-    i utrwalenie indeksu zasobów są zastąpione granicą testową. Pliki są
-    syntetycznymi fixture'ami w katalogu tymczasowym. Nie uruchamia scen gry.
-13. `Tests/LocalizationFlowTests`: **22/22**. Faktyczny ABHLocaService, oba loadery,
-    LocaHelper, kompresja i serializer/model DLL odczytują wszystkie 11 live języków
-    po 5662 wpisy; teksty porównywane z każdym właściwym plikiem. Obejmuje wybór
-    systemowy, chińskie warianty/regiony i zmianę fontów. Referencyjny kod z tymi
-    samymi naprawionymi danymi daje **13 niepowodzeń**; to odrębny test od audytu
-    oryginalnych wadliwych ramek. Unity Resources/WWW/język/scheduler i obiekty fontów
-    są kontrolowaną granicą testową. Dwa ostrzeżenia o nieużywanych polach pochodzą
-    z referencyjnego ABHLocaService.
-14. `Tests/FontResources/test_prepare.py`: **4/4**, bez pominięć na tym hoście.
-    Powtarzalność 12 wariantów, zachowanie źródła, ochrona edycji i pełne font data,
-    oraz rzeczywista scena i klucze używane przez GenericAssetProvider.
-15. `Tests/ProfileLifecycleTests`: **17/17**; oryginalny kod profilu i wznowienia
-    ma **15 niepowodzeń** przy tym samym przygotowanym storage. Faktyczny manager,
-    serializery, modele DLL i tymczasowe pliki; kontrolowane zegary, cron,
-    sesje, planowanie usług zdalnych oraz ścieżka Unity. Obejmuje zapis/odczyt
-    nowych metadanych, odrzucenie/wyjątek zapisu, uszkodzony/pusty profil,
-    brak blokady crona po błędzie serializacji/planowania, deduplikację żądań,
-    zapis przed pause sync i ponowienie po odblokowaniu pliku. Dwa ostrzeżenia
-    o MD5CryptoServiceProvider są odziedziczone w próbie .NET 8. Nie testuje
-    rzeczywistego suspend/resume ani zapisu PS4.
-16. `Tests/PreparationGuard/Test-Guard.ps1`: **4/4** na tymczasowym podzbiorze
-    referencji. Wykonuje rzeczywisty Prepare-Port: powtarzalność, aktualizacja
-    dokładnie zidentyfikowanej poprzedniej adaptacji, odrzucenie i zachowanie
-    obcej edycji oraz odrzucenie starego hasha po zmianie referencji.
-17. `Tests/ResourceProviders/test_audit.py`: **2/2**, syntetyczne deklaracje YAML
-    sprawdzające kolejność kluczy, wielkość liter, memory link, wykluczenia,
-    nieprawidłową ścieżkę i jawne raportowanie duplikatów. Pełny audyt rzeczywistej
-    kopii: 79 providerów, 2150 rozwiązanych deklaracji, 1 brakujący zasób,
-    0 duplikatów kluczy. Nie sprawdza importu, typu ani zależności Unity.
+1. `dotnet run --project Tests/PointerTests`: **15/15** checks. Covers press, hold, single
+   release, focus loss, focus return with the button held, cancellation, drift, diagonal speed,
+   30/60 fps and screen bounds.
+2. `Tests/UnityApiCompile`: the new runtime and editor files compile without errors or warnings
+   against the installed Unity 6000 APIs. The `UNITY_PS4` branch was also checked. **This did
+   not compile the game or build a PS4 player.**
+3. `Tools/SourceCompileAudit`: the baseline produces **52** error diagnostics with Unity 6000
+   APIs. The adaptation produces **40**, with no new errors relative to baseline. The remaining
+   diagnostics comprise 36 obsolete Unity 6000 API errors and 4 PhysicMaterial/PhysicsMaterial
+   differences. They do not establish incompatibility with Unity 2021. No engine migration was
+   made to clear them.
+4. `Tools/EpicDataAudit`: after repair, 59/59 tables and 22/22 localizations loaded, exit code
+   0. For the four repaired files, SHA-256 comparison against an independent read using the
+   original serializer confirmed matching texts.
+5. `Tools/Invoke-Preflight`: the native tools are detected after adding OpenOrbis. The homebrew
+   route remains **BLOCKED** by one active dependency, the Unity backend. Missing components for
+   the standard Unity route are recorded separately in `UnityToolchainBlockers`.
+6. `Tools/Test-Console`: host permissions blocked socket access. No FTP banner, login, file
+   listing, transfer or installation.
+7. `Tools/Verify-Reference` compares SHA-256 for every file in the copy against the input and
+   the manifest of 27 planned adaptations. **28 882 files compared, 27 planned changes, 0
+   unplanned changes. Verification passed.** It also checks the 12 new font prefabs and their
+   metadata. Result: `Reports/reference-integrity.json`. Repeating preparation leaves the
+   manifest and repair report unchanged. All hashes for the 27 adaptations, overlay and font
+   variants matched (`Reports/prepare-idempotence.json`).
+8. `Tools/Test-OpenOrbis`: **compilation and linking passed**. C++17 with `orbis/Pad.h`, libc++,
+   libc and CRT produced an ELF64 x86-64 binary using clang/LLD 22.0.0git. Linked import:
+   `libkernel.so`. The final run produced no errors or warnings. The first attempt found no
+   nanosleep declaration in strict C++17 mode. Adding `_POSIX_C_SOURCE=200809L` exposed the
+   POSIX API in the musl headers. The SDK headers and libraries were preserved. The sample was
+   not run and no PKG was created.
+9. `Tests/LocalizationFraming/test_repair.py`: **5/5**. Covers recovery of multibyte lengths,
+   repeatability, rejection of malformed input and protection of edits. Also checks the 11
+   actual live files: the 7 valid files remain identical and the 4 repaired files retain all
+   keys and valid UTF-8.
+10. `Tests/StorageTests`: **8/8**. An encoding failure and refusal to replace a locked file both
+    preserve the previous save. Other cases cover switching pl-PL/en-US, legacy decimal commas,
+    PlayerPrefs fallback, path protection and reset. The same tests produced 5 failures before
+    the change. They use actual game source, the original interface from the DLL and test
+    doubles for the Unity path and PlayerPrefs.
+11. `Tests/InputBridgeTests`: **12/12**. Reproduced an incorrect normal release when
+    disconnecting before the next poll. The actual `PortInput` runs with controlled Unity
+    inputs. Cases also cover connection with confirm held, pause/resume and cancellation
+    priority.
+12. `Tests/LocalAssetsTests`: **10/10**. The same suite produces 6 errors against the reference.
+    It combines the actual provider, LocalAssets, SkynestMetaDataCache, AssetInfoExtensions and
+    original DLL models. The tests control the Unity scheduler, logs and asset index persistence
+    and use synthetic files in a temporary directory. They do not run game scenes.
+13. `Tests/LocalizationFlowTests`: **22/22**. The actual ABHLocaService, both loaders,
+    LocaHelper, compression and serializer/model DLLs read all 11 live languages with 5662
+    entries each. The texts are compared against the corresponding files. Cases cover system
+    selection, Chinese variants/regions and font changes. The reference code produces **13
+    failures** with the same repaired data. This test is separate from the audit of the original
+    malformed frames. The tests control Unity Resources, WWW, language, scheduler and font
+    objects. Two unused-field warnings come from the reference ABHLocaService.
+14. `Tests/FontResources/test_prepare.py`: **4/4**, no skips on this host. Checks repeatability
+    of 12 variants, source preservation, edit protection, complete font data and the actual
+    scene and keys used by GenericAssetProvider.
+15. `Tests/ProfileLifecycleTests`: **17/17**. The original profile and resume code produces **15
+    failures** with the same prepared storage. The tests use the actual manager, serializers,
+    DLL models and temporary files. They control clocks, cron, sessions, remote service
+    scheduling and the Unity path. Cases cover saving/loading new metadata, save rejection or
+    exception, corrupt or empty profiles, cron remaining available after serialization or
+    scheduling failure, request deduplication, saving before pause sync and retry after file
+    unlock. Two MD5CryptoServiceProvider warnings are inherited in the .NET 8 probe. Actual
+    suspend/resume and PS4 saving were not tested.
+16. `Tests/PreparationGuard/Test-Guard.ps1`: **4/4** on a temporary subset of the reference.
+    Runs the actual Prepare-Port and checks repeatability, updating an exactly identified
+    earlier adaptation, rejecting and preserving an unrelated edit, and rejecting a stale hash
+    after a reference change.
+17. `Tests/ResourceProviders/test_audit.py`: **2/2**. Synthetic YAML declarations test key
+    order, case sensitivity, memory links, exclusions, invalid paths and explicit duplicate
+    reporting. The full audit of the actual copy found 79 providers, 2150 resolved declarations,
+    1 missing asset and 0 duplicate keys. It does not check Unity import, types or dependencies.
 
-## Profil i stan wznowienia
+## Profile and resume state
 
-SaveProfile w bazie zapisywał payload przed zmianą czasu i aktywności. Adaptacja
-serializuje po tych zmianach. Odrzucony zapis lub wyjątek przywraca dokładnie
-LastSaveTimestamp, ActivityIndicator i ClientVersion; interfejs tagu parsera ma
-tylko setter, więc nie deklarujemy rollbacku wszystkich pól. Null i pusty payload
-nie nadpisują pliku. LoadCurrentProfile odrzuca null po deserializacji.
+The baseline SaveProfile wrote the payload before updating the time and activity. The adaptation
+serializes after those changes. A rejected write or exception restores LastSaveTimestamp,
+ActivityIndicator and ClientVersion. The parser tag interface exposes only a setter, so rollback
+of all fields is unverified. Null and empty payloads do not overwrite the file.
+LoadCurrentProfile rejects null after deserialization.
 
-AppResumeService zapisuje lokalnie przed synchronizacją przy pauzie, loguje
-odmowę/wyjątek i ponawia nieudany zapis przy wznowieniu. Snapshot profilu jest
-serializowany raz przed rejestracją blokady crona; wyjątek planowania czyści stan,
-a trwające żądanie blokuje nakładające się żądania. Nie zmieniono algorytmu
-aktywności ani nie podłączono systemu save data PS4. Próbki profili są syntetyczne,
-zapisane w wydzielonym katalogu tymczasowym, bez istniejącego profilu użytkownika.
+AppResumeService saves locally before pause synchronization, logs a rejection or exception and
+retries a failed save on resume. It serializes the profile snapshot once before registering the
+cron lock. A scheduling exception clears the state, and an in-flight request prevents
+overlapping requests. The activity algorithm was preserved. PS4 save data was not integrated.
+Synthetic profiles were written to a dedicated temporary directory without using the existing
+user profile.
 
-## Statyczne pokrycie providerów Resources
+## Static coverage of Resources providers
 
-`Reports/resource-providers.json` sprawdza deklaracje GenericAssetProvider
-w scenach i prefabach według faktycznych reguł PC, w tym IBundles dla fontów.
-2150 z 2151 deklaracji znajduje plik. Wyjątek to UpgradeChest_Large w providerze
-BundlePrefabsAssetProvider sceny Root, klucz
-`Prefabs/1_WorldMap/1_Interface/BundlePrefabs/UpgradeChest_Large`. Cała referencja
-nie zawiera tak nazwanego pliku; znaleziono 30 innych prefabów skrzyń.
-Nie użyto ich jako zamiennika. Brak bezpośredniego wystąpienia nazwy w C# nie
-wyklucza wywołania dynamicznego z danych; osiągalność wymaga wykonania gry.
-Audyt obejmuje również potencjalnie nieużywane obiekty i nie dowodzi kompletności
-wszystkich zależności ani gotowości projektu do importu.
+`Reports/resource-providers.json` checks GenericAssetProvider declarations in scenes and prefabs
+using the actual PC rules, including IBundles for fonts. Files resolve for 2150 of 2151
+declarations. The exception is UpgradeChest_Large in the Root scene's
+BundlePrefabsAssetProvider, key
+`Prefabs/1_WorldMap/1_Interface/BundlePrefabs/UpgradeChest_Large`. No file of that name occurs
+anywhere in the reference. The 30 other chest prefabs found were not substituted. The absence of
+a direct C# reference does not rule out a dynamic lookup from data. Reachability requires a game
+run. The audit includes potentially unused objects and does not establish full dependency
+coverage or import readiness.
 
-## Przywrócenie wyboru języka i fontów
+## Restoring language and font selection
 
-Baza PC miała dodatkowy bypass w CleanupLanguageName, który po naprawie danych
-wciąż zamieniał języki CJK na English. Usunięto go w Game. Osobne wartości Unity
-ChineseSimplified/ChineseTraditional wskazują właściwe pliki; legacy Chinese
-poza Androidem korzysta z CurrentUICulture, uwzględniając TW/Hant/HK/MO. JNI
-pozostaje wyłącznie w gałęzi Android poza edytorem. To nie jest test rzeczywistych
-wartości języka zwracanych przez PS4.
+Even after the data repair, the PC baseline's CleanupLanguageName bypass still replaced CJK
+languages with English. The bypass was removed in Game. Unity's distinct
+ChineseSimplified/ChineseTraditional values select their respective files. Outside Android,
+legacy Chinese uses CurrentUICulture, including TW/Hant/HK/MO. JNI remains confined to the
+Android branch outside the editor. Actual language values returned by PS4 were not tested.
 
-FontInitializer czyści teraz aktywne podmiany, zachowując źródłowe referencje
-zestawów. Scena ContentLoader zawiera pięć zestawów, które współdzielą siedem
-fontów bazowych. Oryginalny provider w trybie FromBundle szuka prefabów przez
-Resources/IBundles; brakujące 12 wariantów zostało wygenerowanych pod dokładnie
-tymi kluczami. Używają dostarczonych TTF z includeFontData=1. Nie zmieniano scen,
-oryginalnych prefabów lite, fontów ani sposobu działania providera.
+FontInitializer now clears active replacements while retaining the source set references.
+ContentLoader has five sets sharing seven base fonts. In FromBundle mode the original provider
+looks for prefabs through Resources/IBundles. The 12 missing variants were generated under those
+exact keys using the supplied TTFs with includeFontData=1. Scenes, original lite prefabs, fonts
+and provider behavior were preserved.
 
-Źródła, warianty, GUID i SHA-256 są opisane w `Reports/font-resources.json`;
-statyczne powiązania z rzeczywistą sceną w `font-resource-links.json`. Warianty
-istnieją wyłącznie w Game. Narzędzia i pakiet nie zawierają prefabów, TTF ani tekstów
-lokalizacji. Pokrycie glifów, shaping, import Unity, czytelność UI i pamięć fontów
-wymagają dalszych testów w silniku i na sprzęcie.
+`Reports/font-resources.json` documents the sources, variants, GUIDs and SHA-256 hashes.
+`font-resource-links.json` records static bindings to the actual scene. The variants exist only
+in Game. The tools and package contain no prefabs, TTFs or localization texts. Glyph coverage,
+shaping, Unity import, UI readability and font memory still require engine and hardware tests.
 
-## Zapis i ładowanie offline — dalsza iteracja 22 listopada
+## Offline saving and loading — further work on 22 November
 
-Przed zapisem tworzony jest pełny plik tymczasowy w tym samym katalogu. Po flush
-istniejący plik jest wymieniany przez `File.Replace`; brak obejścia kasującego
-poprzedni zapis. Gwarancje atomowości i trwałości na filesystemie konsoli muszą
-zostać sprawdzone dopiero po integracji właściwego PS4 save data. Ta zmiana
-dotyczy lokalnej implementacji PC; nie montuje zapisu i nie wybiera użytkownika PS4.
+Each save writes a complete temporary file in the same directory. After flushing, `File.Replace`
+replaces the existing file. There is no fallback that deletes the preceding save. Atomicity and
+durability on the console filesystem require verification after integration with PS4 save data.
+This change applies to local PC storage. It does not mount a save or select a PS4 user.
 
-`Game/ProjectSettings/ProjectSettings.asset` używa `PS4PortLab/EpicPortLab`, także
-dla przyszłego Play Mode w edytorze. Nie odczytywano ani nie migrowano istniejącego
-profilu użytkownika. Faktyczna izolacja w uruchomionym Unity pozostaje do sprawdzenia.
+`Game/ProjectSettings/ProjectSettings.asset` uses `PS4PortLab/EpicPortLab`, including for future
+editor Play Mode sessions. The existing user profile was neither read nor migrated. Isolation in
+a running Unity session still needs verification.
 
-Provider zwraca błąd 2 dla brakujących wpisów metadanych i przekazuje go do wywołującego.
-Pusty batch oraz offline `ReloadBalancingIfneeded` kończą callback. Ta ostatnia
-kontynuacja jest używana przez `ContentLoader.CheckforRestartApp` i ścieżkę wyników
-wydarzeń w `BattleResultWon`; wymaga testu tych ekranów w grze. Sprawdzanie pliku,
-MD5 i usuwanie używają rzeczywistej ścieżki lokalnej, dekodując file URI przez `Uri.LocalPath`.
-Usunięto obcinanie `file:///`, które traciło początkowy ukośnik POSIX, oraz stały
-prefiks `/private` przy kasowaniu. Nie sprawdzano dostępu do `/app0` na konsoli.
+The provider returns error 2 for missing metadata entries and passes it to the caller. An empty
+batch and offline `ReloadBalancingIfneeded` complete the callback. That continuation is used by
+`ContentLoader.CheckforRestartApp` and the event results path in `BattleResultWon`. Those
+screens require in-game testing. File checks, MD5 and deletion use the actual local path,
+decoding file URIs with `Uri.LocalPath`. Removed the `file:///` truncation that lost the leading
+POSIX slash and the fixed `/private` prefix for deletion. Access to `/app0` on the console was
+not tested.
 
-Statyczny ślad aktywnych usług jest w `Reports/offline-startup-audit.json`.
-Profil offline wybiera zwykły serializer, a flagę deszyfrowania balansu baza
-ustawia na false. Nie dodano atrap `chimera` ani RCS. Inspekcja REA biblioteki
-komponentów (`managed-storage-boundaries.json`) wykazała IL-only, brak wymuszenia
-32-bit i brak P/Invoke. Nie obejmuje to zgodności pozostałych DLL ani silnika.
-Dalsza inspekcja wszystkich 12 dostarczonych DLL również wykazała zero deklaracji
-P/Invoke w ich metadanych (`Reports/plugin-native-boundaries.json`). Nie usuwa to
-importów natywnych w źródłach C# i nie dowodzi zgodności API, AOT ani backendu PS4.
-Bezpośrednia próba HEAD oficjalnego instalatora Unity 2021.3.6f1 zakończyła się
-błędem DNS; niczego nie pobrano ani nie zainstalowano.
+`Reports/offline-startup-audit.json` records the static trace of active services. The offline
+profile selects the normal serializer and the baseline sets the balance decryption flag to
+false. No `chimera` or RCS stubs were added. REA inspection of the component library
+(`managed-storage-boundaries.json`) showed IL-only code, no 32-bit requirement and no P/Invoke.
+This does not cover compatibility of the remaining DLLs or the engine. Further inspection of all
+12 supplied DLLs found zero P/Invoke declarations in their metadata
+(`Reports/plugin-native-boundaries.json`). Native imports still exist in the C# source. API, AOT
+and PS4 backend compatibility remain unverified. A direct HEAD request to the official Unity
+2021.3.6f1 installer failed at DNS resolution. Nothing was downloaded or installed.
 
-## Dostarczone archiwum OpenOrbis
+## Supplied OpenOrbis archive
 
-`C:\Users\brun1\Downloads\toolchain-llvm-18.tar.gz` ma 158 688 666 bajtów.
-SHA-256: `3C7CD5BB593CA74FA1C13FD59F3938DC0FC07985167F7275063019E63ABE4526`.
-Archiwum zawiera 2882 wpisy, 2595 zwykłych plików i 296 694 477 bajtów danych
-po rozpakowaniu. Nie było linków ani ścieżek wychodzących poza katalog docelowy.
+`C:\Users\brun1\Downloads\toolchain-llvm-18.tar.gz` is 158 688 666 bytes, SHA-256
+`3C7CD5BB593CA74FA1C13FD59F3938DC0FC07985167F7275063019E63ABE4526`. The archive has 2882
+entries, 2595 regular files and 296 694 477 bytes of extracted data. It contained no links or
+paths outside the destination.
 
-SDK znajduje się w `Toolchains/OpenOrbis-llvm18/OpenOrbis/PS4Toolchain`; konfiguracja
-lokalizacji SDK i kompilatora jest w `Config/toolchain.json`. Nie modyfikowano
-globalnych zmiennych środowiska, instalacji Unity ani źródła gry.
+The SDK is in `Toolchains/OpenOrbis-llvm18/OpenOrbis/PS4Toolchain`. `Config/toolchain.json`
+records the SDK and compiler locations. The global environment variables, Unity installation and
+game source were preserved.
 
-Paczka zawiera nagłówki, biblioteki docelowe, CRT, linker script, przykłady oraz
-narzędzia create-fself/create-gp4/LibOrbisPkg dla hostów. Nie ma w niej binariów
-clang/LLD ani modułu eksportu Unity. W nagłówkach libc++ widnieje
-`_LIBCPP_VERSION=11000`; sama nazwa pliku „llvm-18” nie ustala wersji narzędzi.
-Nie ustalono numeru commitu/wydania tej paczki na podstawie checksum wydania.
+The archive includes headers, target libraries, CRT, a linker script, examples and the host
+tools create-fself/create-gp4/LibOrbisPkg. It contains neither clang/LLD binaries nor a Unity
+export module. The libc++ headers contain `_LIBCPP_VERSION=11000`. The “llvm-18” filename alone
+does not establish the tool versions. No archive commit or release number was established from a
+release checksum.
 
-`libkernel_unity.so` i `libmonosgen.so` są bibliotekami importowymi/stubami.
-Odczytane sekcje `.text` mają odpowiednio 52 i 9102 bajty, z powtarzającym się
-kodem stubów (pętle `jmp -2`), a nie implementacją silnika Unity/Mono. Ich nazwy
-nie rozwiązują brakującego backendu. Nie wykonywano tych plików.
+`libkernel_unity.so` and `libmonosgen.so` are import libraries/stubs. Their `.text` sections are
+52 and 9102 bytes respectively and contain repeated stub code (`jmp -2` loops). They provide no
+Unity/Mono engine implementation or missing backend. Neither file was executed.
 
-Dowody: `Reports/toolchain-install.json`, `Reports/native-toolchain-check.json`;
-zachowano pierwsze niepowodzenie w `Reports/native-toolchain-initial-failure.json`.
-SDK i wynikowy ELF są wykluczone z repozytorium i z pakietu narzędzi.
+Evidence: `Reports/toolchain-install.json`, `Reports/native-toolchain-check.json`. The first
+failure was preserved in `Reports/native-toolchain-initial-failure.json`. The SDK and resulting
+ELF are excluded from the repository and tool package.
 
-Nie uruchamiano: importu/kompilacji w Unity 2021, gry na PC, builda PS4,
-instalacji PKG, testu konsolowego, profilowania pamięci/GPU/CPU ani certyfikacji.
-Nie ma podstaw do podania procentu ukończenia całego portu. Cel 1080p/60 fps
-na bazowym PS4 jest roboczy i wymaga pomiaru.
+No Unity 2021 import/compilation, PC gameplay, PS4 build, PKG installation, console test,
+memory/GPU/CPU profiling or certification was performed. There is no basis for a completion
+percentage for the whole port. The working target of 1080p/60 fps on a base PS4 requires
+measurement.
 
-## Blokada i następny etap
+## Blocker and next step
 
-Dodano `Tools/Build-Port.ps1` z trybem InspectOnly oraz osobnymi celami WindowsLab
-i PS4Standard. Zabezpiecza istniejące wyniki, przypięty edytor, moduł i otwarty
-projekt, zapisuje powód odmowy i wymaga świeżego potwierdzenia BuildReport.
-4/4 testy negatywne launchera przechodzą na tymczasowej kopii ustawień.
-Kontrola rzeczywistego projektu nadal odmawia startu: brak edytora, SDK i profilu
-wejścia. Nie uruchomiono Unity. Instrukcja lokalna i scenariusz obserwacji sprzętu
-są w `CONSOLE_RUN.md`; nie wykonano pakowania, transferu ani instalacji.
+Added `Tools/Build-Port.ps1` with InspectOnly mode and separate WindowsLab and PS4Standard
+targets. It protects existing outputs and open projects, checks the pinned editor and module,
+records rejection reasons and requires a fresh BuildReport receipt. All 4/4 negative launcher
+tests passed on a temporary settings copy. Inspection of the actual project still refuses launch
+because the editor, SDK and input profile are missing. Unity was not started. `CONSOLE_RUN.md`
+contains local instructions and the hardware observation procedure. No packaging, transfer or
+installation took place.
 
-Po ocenie kolejnych linków użytkownika preferujemy zachowanie Unity i etap
-Unity PS4 → build → pakowanie. [Ocena materiałów](UNITY_FPKG_ROUTE.md) rozróżnia
-historyczny poradnik dla 2017.2.0p2 od niepotwierdzonej konfiguracji 2021.3+.
-Nie rozpoczęto migracji do starszego Unity ani do innego silnika.
+After reviewing the user's additional links, the preferred route retains Unity and follows Unity
+PS4 → build → packaging. [Assessment of the sources](UNITY_FPKG_ROUTE.md) distinguishes the historical
+2017.2.0p2 guide from the unconfirmed 2021.3+ configuration. No migration to an older Unity
+version or another engine has begun.
 
-**M0: potwierdzić ścieżkę silnika na PS4 homebrew.** Unity wymaga własnego backendu
-platformowego; GoldHEN ani adres FTP go nie dostarczają. OpenOrbis dostarcza
-toolchain natywny oparty na clang/lld, nie moduł eksportu tego projektu Unity.
-Wniosek projektowy: bez rzeczywistego backendu/runtime'u Unity trzeba osobno
-zaplanować przeniesienie zależności Unity, NGUI i SmoothMoves do innego silnika/runtime'u.
-Nie ustalono jeszcze zakresu ani kosztu takiej przebudowy.
+**M0: confirm the engine route on PS4 homebrew.** Unity requires a platform backend. Neither
+GoldHEN nor an FTP address supplies one. OpenOrbis provides a native clang/lld toolchain without
+a Unity export module for this project. In the absence of an actual Unity backend/runtime,
+moving the Unity, NGUI and SmoothMoves dependencies to another engine/runtime requires separate
+planning. Scope and cost have not been established.
 
-Jeżeli użytkownik posiada zgodny, legalnie dostępny zestaw Unity PS4, należy wskazać
-jego lokalizację, wersję i sposób uruchamiania na docelowej konsoli; potem wykonać
-rzeczywisty build/probę na sprzęcie. W przeciwnym razie najpierw potrzebny jest
-przetestowany minimalny projekt wybranego otwartego runtime'u na PS4, a następnie
-konwersja jednej sceny i jednej pełnej walki. Sam natywny hello-world nie jest portem gry.
+If the user has lawful access to a compatible Unity PS4 installation, identify its location,
+version and launch procedure for the target console, then build and test on hardware. Otherwise,
+first test a minimal project for the chosen open runtime on PS4, then convert one scene and one
+complete battle. A native hello-world alone does not port the game.
 
-Po rozstrzygnięciu M0: odbudować baseline w poprawnym edytorze, sprawdzić startup
-offline, sprawdzić naprawione lokalizacje w grze, rozegrać początkową
-walkę padem, wdrożyć zapis i wznowienie, dopiero potem profilować pełny przebieg.
+After resolving M0, rebuild the baseline in the correct editor, check offline startup and
+repaired localizations in the game, play the first battle with the controller and implement
+saving and resume. Profile the full run afterward.
 
-## Źródła zewnętrzne
+## External sources
 
-- Użytkownik: [AB-Epic-Deserializer](https://github.com/igtbap/AB-Epic-Deserializer).
-  Nie udało się pobrać zawartości: czytnik WWW odmówił dla tego repo, Git nie
-  rozwiązał domeny w środowisku sesji. Nie wykonano programu z tego adresu ani
-  plików wykonywalnych podanych na Google Drive. Do analizy repo potrzebne jest ZIP
-  lub lokalna kopia udostępniona w tej rozmowie.
-- [OpenOrbis — README](https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain): rola
-  toolchainu i wymagania clang/lld, `OO_PS4_TOOLCHAIN`.
-- [Unity 2021.3 — platform development](https://docs.unity3d.com/2021.3/Documentation/Manual/PlatformSpecific.html):
-  obsługa platform zamkniętych przez odpowiednią konfigurację platformy/modułu.
-- [GoldHEN](https://github.com/GoldHEN/GoldHEN): projekt środowiska homebrew.
-  Nie zweryfikowano kompatybilności wersji zgłoszonej przez użytkownika z firmware konsoli.
+- User-supplied [AB-Epic-Deserializer](https://github.com/igtbap/AB-Epic-Deserializer). The web
+  reader refused access to the repository and Git could not resolve the domain in the session
+  environment. No program from this address or executables linked on Google Drive were run.
+  Analysis requires a ZIP or local copy supplied in this conversation.
+- [OpenOrbis — README](https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain) describes the
+  toolchain's role and the clang/lld and `OO_PS4_TOOLCHAIN` requirements.
+- [Unity 2021.3 — platform
+  development](https://docs.unity3d.com/2021.3/Documentation/Manual/PlatformSpecific.html)
+  describes closed-platform support through the appropriate platform/module configuration.
+- [GoldHEN](https://github.com/GoldHEN/GoldHEN) is the homebrew environment project.
+  Compatibility between the user-reported version and console firmware was not verified.
 
-Raporty maszynowe i SHA-256 znajdują się w `Reports/`. Dane gry pozostają w kopii
-roboczej; pakiet narzędzi nie zawiera oryginalnych bibliotek, scen, tekstur ani tekstów lokalizacji.
+Machine-readable reports and SHA-256 hashes are in `Reports/`. Game data remains in the working
+copy. The tool package contains no original libraries, scenes, textures or localization texts.
 
-## Kontynuacja 22 listopada 2026, 19:36 UTC
+## Continuation — 22 November 2026, 19:36 UTC
 
-Ponownie wykonano Test-Console: uprawnienia gniazda hosta blokują FTP; nie dowodzi
-to awarii PS4. Get-CimInstance Win32_OperatingSystem: odmowa dostępu CIM.
-Dwa żądania rozszerzonych uprawnień zwróciły `aborted by user`; nie uzyskano
-podwyższonego wykonania ani wyników prób poza piaskownicą.
-WindowsLab InspectOnly przeszedł. Faktyczna próba Build-Port z przypiętym
-Unity 2021.3.6f1 zakończyła się po timeout IPC licencji, błędach WMI i odrzuceniu
-identyfikacji maszyny przez fallback. Exit 0 bez playera i potwierdzenia sukcesu
-nie jest udanym buildem. Nie kasowano ani nie zmieniano licencji.
-Prepare-OrbisWin potwierdził hash runtime, ale brak kompletu playera, prefiksu
-i profilu. Brak nowej implementacji; brak zakończonego importu/kompilacji Unity,
-testu PC, buildu PS4, instalacji i obserwacji PS4. Referencja i zapisy bez zmian.
-Wyniki: Reports/session-access-continuation.json,
+Test-Console was rerun. Host socket permissions blocked FTP, which does not establish a PS4
+failure. Get-CimInstance Win32_OperatingSystem returned CIM access denied. Two escalation
+requests returned `aborted by user`. Neither elevated execution nor results outside the sandbox
+were obtained. WindowsLab InspectOnly passed. The actual Build-Port attempt with pinned Unity
+2021.3.6f1 ended after a licensing IPC timeout, WMI errors and fallback rejection of machine
+identification. Exit 0 without a player or success receipt is not a successful build. The
+license was neither deleted nor changed. Prepare-OrbisWin confirmed the runtime hash but lacked
+the complete player, prefix and profile. No new implementation, completed Unity
+import/compilation, PC test, PS4 build, installation or PS4 observation. The reference and saves
+were unchanged. Results: Reports/session-access-continuation.json,
 Reports/build-WindowsLab-continuation.json, Reports/orbis-win-continuation.json.
-## Naprawa diagnostyki i ponowne polaczenie — 22 listopada 2026
+## Diagnostics fix and reconnection — 22 November 2026
 
-Build-Port wywoluje teraz Read-UnityBuildFailure.ps1: WMI, timeout IPC licencji
-oraz odrzucenie identyfikacji maszyny sa jawnymi blokadami, nawet przy exit 0.
-9/9 testow launchera przeszlo. To naprawa raportowania, nie dostepu do hosta.
-Proba Unity zapisana w UnityBuild-WindowsLab-870aa8618ae44915bae9b2fb69dca314.log
-zostala przerwana utrata srodowiska; brak koncowego raportu i playera.
-Po ponownym polaczeniu CIM nadal odmawia dostepu, a FTP jest blokowane przez
-uprawnienia gniazda hosta. Nowa polityka sesji automatycznie odrzuca sandbox
-approval i rules; nie ponawiano zadania eskalacji ani takiego samego buildu.
-Nie resetowano WMI, nie kasowano licencji, nie zmieniono referencji ani zapisow.
-Brak zakonczonego importu, testu PC, buildu PS4, instalacji i obserwacji PS4.
-Dokladny stan: Reports/access-repair-status.json.
-## Kontrola calej kopii playera — 22 listopada 2026
+Build-Port now calls Read-UnityBuildFailure.ps1. WMI errors, licensing IPC timeout and rejection
+of the machine identity are explicit blockers even with exit 0. All 9/9 launcher tests passed.
+This improves reporting, not host access. Loss of the environment interrupted the Unity attempt
+recorded in UnityBuild-WindowsLab-870aa8618ae44915bae9b2fb69dca314.log. There was no final
+report or player. After reconnection, CIM still denied access and host socket permissions
+blocked FTP. The new session policy automatically rejected sandbox approval and rules. No
+identical escalation or build was retried. WMI was not reset, licenses were not deleted and the
+reference and saves were preserved. No completed import, PC test, PS4 build, installation or PS4
+observation. Exact status: Reports/access-repair-status.json.
+## Full player copy check — 22 November 2026
 
-Prepare-OrbisWin sprawdza teraz kazdy plik wybranego buildu WindowsLab wobec
-kopii w prefiksie: obecnosc, rozmiar i SHA-256. Wczesniej porownywano tylko EXE.
-Trzy regresje odtworzyly przyjecie brakujacego UnityPlayer.dll, starego
-Assembly-CSharp.dll i brakujacego dodatkowego zasobu. Po poprawce 9/9 testow
-syntetycznych przechodzi. Realna walidacja pozostaje blocked: brak playera,
-prefiksu i profilu. Runtime ma zgodny przypiety hash; nie wykonano instalacji.
-Instrukcja glowna autora dostepna przez wyszukiwanie potwierdza koniecznosc
-kompletnego prefiksu. Nie uzyskano dokladnego parsera v0.0.9 ani rewizji Wine;
-nie generowano zgadywanego profilu. Brak importu Unity, testu PC, buildu PS4
-oraz obserwacji sprzetowej. Referencja, zapisy i konsola bez zmian.
-Raporty: Reports/orbis-win-payload-change.json,
+Prepare-OrbisWin now checks every file of the selected WindowsLab build against the copy in the
+prefix: presence, size and SHA-256. Previously only the EXE was compared. Three regressions
+reproduced acceptance of a missing UnityPlayer.dll, an old Assembly-CSharp.dll and a missing
+additional asset. After the fix 9/9 synthetic tests pass. Real validation remains blocked: no
+player, prefix and profile. The runtime has a matching pinned hash; no installation was
+performed. The author's main instructions, available through search, confirm the need for a
+complete prefix. The exact v0.0.9 parser and the Wine revision were not obtained; no guessed
+profile was generated. No Unity import, PC test, PS4 build or hardware observation. Reference,
+saves and console unchanged. Reports: Reports/orbis-win-payload-change.json,
 Reports/orbis-win-checks.json, Reports/orbis-win-full-player-validation.json.
 

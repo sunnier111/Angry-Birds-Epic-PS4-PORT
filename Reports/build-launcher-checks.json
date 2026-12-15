@@ -1,6 +1,6 @@
 {
-  "GeneratedUtc": "2026-11-24T15:18:43.8669155Z",
-  "Checks": 10,
+  "GeneratedUtc": "2026-12-14T21:54:46.9098743Z",
+  "Checks": 9,
   "Failures": 0,
   "Scope": "Build launcher rejection paths on a temporary project; no Unity process or game build",
   "Results": [
@@ -16,11 +16,6 @@
     },
     {
       "Name": "client launch alone is not classified as a licensing failure",
-      "Passed": true,
-      "Error": null
-    },
-    {
-      "Name": "installed pinned editor with revision suffix passes inspection without launch",
       "Passed": true,
       "Error": null
     },

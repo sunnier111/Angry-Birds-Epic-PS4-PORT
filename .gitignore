@@ -14,6 +14,7 @@ pasted-context-1.txt
 /Artifacts/AngryBirdsEpic-OnePkgBuild-*/
 # Release deliverables: too large for the repository, published as release assets.
 /Artifacts/AngryBirdsEpic-PS4-Game.pkg
+/Artifacts/AngryBirdsEpic-PS4-Game-*.pkg
 /Artifacts/EpicPort-Setup.pkg
 /Artifacts/EpicPort-Setup-30.pkg
 /Artifacts/AngryBirdsEpic-PS4-OnePkg-30.pkg

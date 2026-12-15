@@ -1,48 +1,48 @@
-# Ścieżki silnika — sprawdzenie 22 listopada 2026
+# Engine routes — check of 22 November 2026
 
-Nie powstał build PS4. Nie znaleziono potwierdzonego publicznego zamiennika
-backendu Unity dla tego projektu 2021.3.6f1. Znaleziono dodatkową ścieżkę
-eksperymentalną: uruchomienie Windows Player przez orbis-win na PS4.
+No PS4 build was produced. No confirmed public replacement for the Unity backend
+was found for this 2021.3.6f1 project. An additional experimental route was
+found: running a Windows Player through orbis-win on the PS4.
 
-| Kandydat | Ustalenie | Przydatność dla Epic |
+| Candidate | Finding | Usefulness for Epic |
 |---|---|---|
-| Oficjalny moduł Unity PlayStation | Unity kieruje dostęp przez program deweloperski PlayStation i Unity Pro | Właściwy rodzaj backendu; publiczna strona nie potwierdza dostępności historycznej pary 2021.3.6f1/SDK ani pracy na konsoli użytkownika |
-| UnityOrbisBridge | Biblioteka PRX/DLL instalowana w Plugins istniejącego projektu Unity | Integracja funkcji systemowych; z dokumentacji nie wynika zastąpienie eksportera/runtime'u Unity |
-| OpenOrbis | Nagłówki, biblioteki importowe i narzędzia natywne | Dostępne lokalnie; nie implementują scen, NGUI, SmoothMoves ani Unity Player |
-| Homebrodot | Lista platform projektu obejmuje m.in. PSP, Vitę i Switch; nie wymienia PS4 | Nie jest potwierdzonym backendem dla tego zadania |
-| ps4-kit | Natywny runtime, warstwa GPU i narzędzia dla portów C/C++ | Kandydat infrastruktury przy osobnej przebudowie; nie importer projektu Unity |
-| orbis-win | Autor opisuje Wine na Orbis OS i wyniki innych gier z jednej konsoli PS4 Pro | Kandydat do osobnej próby Windows Player, bez konwersji scen; brak wyniku Epic |
+| Official Unity PlayStation module | Unity routes access through the PlayStation developer programme and Unity Pro | The right kind of backend; the public page does not confirm the availability of the historical 2021.3.6f1/SDK pair or that it works on the user's console |
+| UnityOrbisBridge | A PRX/DLL library installed into Plugins of an existing Unity project | Integration of system functions; the documentation does not indicate that it replaces the Unity exporter/runtime |
+| OpenOrbis | Headers, import libraries and native tools | Available locally; they do not implement scenes, NGUI, SmoothMoves or the Unity Player |
+| Homebrodot | The project's platform list includes PSP, Vita and Switch, among others; it does not list PS4 | Not a confirmed backend for this task |
+| ps4-kit | A native runtime, GPU layer and tools for C/C++ ports | An infrastructure candidate for a separate rebuild; not a Unity project importer |
+| orbis-win | The author describes Wine on Orbis OS and results of other games from a single PS4 Pro console | A candidate for a separate Windows Player attempt, without scene conversion; no Epic result |
 
-## Najbliższy eksperyment bez Unity PS4
+## The nearest experiment without Unity PS4
 
-Zachować Game i Unity 2021.3.6f1. Zbudować WindowsLab; backend Unity Windows
-nadal jest potrzebny do utworzenia programu z samej dekompilacji. Najpierw
-rozegrać walkę i sprawdzić zapis na PC. To osobna obserwacja od uruchomienia PS4.
+Keep Game and Unity 2021.3.6f1. Build WindowsLab; the Unity Windows backend is
+still needed to create a program from the decompilation itself. First play a
+fight and check saving on the PC. That is a separate observation from running on the PS4.
 
-Następnie ocenić WindowsLab w orbis-win. Autor wymaga kompletnego prefiksu
-przygotowanego na Linuksie przy użyciu Wine zgodnego z wydaniem runtime'u.
-Profil musi odpowiadać rzeczywistej architekturze EXE. Nasz plan WindowsLab jest
-64-bitowy; nie kopiować do niego przykładowego profilu pe32. Potwierdzić obsługę
-architektury, UnityPlayer i dostarczonego Mono przed tworzeniem profilu do wdrożenia.
-Dobór renderera i wejścia wymaga próby, nie ma zweryfikowanego presetu Epic.
+Then evaluate WindowsLab in orbis-win. The author requires a complete prefix
+prepared on Linux using a Wine consistent with the runtime release.
+The profile must match the real architecture of the EXE. Our WindowsLab plan is
+64-bit; do not copy the example pe32 profile into it. Confirm support for the
+architecture, UnityPlayer and the supplied Mono before creating a profile for deployment.
+Renderer and input selection requires an attempt; there is no verified Epic preset.
 
-Nie przesyłać samego EXE ani pustego prefiksu. Nie kopiować istniejących zapisów
-użytkownika. Nie zmieniać firmware ani instalacji konsoli na podstawie wyników
-autora z innego urządzenia. Ta ścieżka jest warstwą zgodności, nie natywnym portem.
+Do not upload the EXE alone or an empty prefix. Do not copy the user's existing
+saves. Do not change the firmware or the console installation based on the
+author's results from another device. This route is a compatibility layer, not a native port.
 
-## Stan wykonania w tej sesji
+## Execution status in this session
 
-- Brak wygenerowanego WindowsLab i brak lokalnego edytora 2021.3.6f1.
-- WSL: wywołanie listy dystrybucji zwróciło Wsl/E_ACCESSDENIED.
-- Docker: brak dostępnego serwera Docker Desktop Linux Engine.
-- Nie utworzono prefiksu Wine; nie pobrano ani nie uruchomiono runtime'u.
-- Brak testu Epic w Wine, pakowania PS4, instalacji i obserwacji konsoli.
+- No WindowsLab produced and no local 2021.3.6f1 editor.
+- WSL: the distribution list call returned Wsl/E_ACCESSDENIED.
+- Docker: no available Docker Desktop Linux Engine server.
+- No Wine prefix created; the runtime was not downloaded or run.
+- No Epic test in Wine, no PS4 packaging, installation or console observation.
 
-Nie zmieniono aktywnego backendu ani wersji silnika. Następna użyteczna próba
-tej alternatywy wymaga Windows Player oraz działającego hosta Linux i dopiero
-potem weryfikacji runtime'u na docelowej konsoli.
+The active backend and engine version were not changed. The next useful attempt
+at this alternative requires a Windows Player and a working Linux host, and only
+then verification of the runtime on the target console.
 
-## Źródła pierwotne
+## Primary sources
 
 - https://unity.com/solutions/playstation
 - https://github.com/ItsJokerZz/UnityOrbisBridge

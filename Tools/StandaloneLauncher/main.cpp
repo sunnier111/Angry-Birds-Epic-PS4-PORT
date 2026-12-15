@@ -68,10 +68,8 @@ bool ensure_directory(const char* path)
         buffer[i] = 0;
         if (mkdir(buffer, 0777) != 0) {
             struct stat info {};
-            buffer[i] = saved;
             if (stat(buffer, &info) != 0 || !S_ISDIR(info.st_mode))
                 return false;
-            continue;
         }
         buffer[i] = saved;
     }
@@ -111,8 +109,7 @@ bool copy_file(const char* from, const char* to)
             break;
     }
     close(input);
-    close(output);
-    return ok;
+    return close(output) == 0 && ok;
 }
 
 bool copy_tree(const char* from, const char* to, int* files)
@@ -160,6 +157,29 @@ bool file_exists(const char* path)
     return stat(path, &info) == 0;
 }
 
+// Only called for the private staging tree. Unlink symlinks without following them.
+bool remove_staging_tree(const char* path)
+{
+    struct stat info {};
+    if (lstat(path, &info) != 0)
+        return false;
+    if (!S_ISDIR(info.st_mode))
+        return unlink(path) == 0;
+    DIR* directory = opendir(path);
+    if (!directory)
+        return false;
+    bool ok = true;
+    for (dirent* entry = readdir(directory); entry; entry = readdir(directory)) {
+        if (strcmp(entry->d_name, ".") == 0 || strcmp(entry->d_name, "..") == 0)
+            continue;
+        char child[kMaxPath];
+        if (!join_path(child, sizeof(child), path, entry->d_name) || !remove_staging_tree(child))
+            ok = false;
+    }
+    closedir(directory);
+    return ok && rmdir(path) == 0;
+}
+
 // Unpack into a sibling directory and rename at the end: an interrupted first launch
 // leaves only the staging copy, never a half-written prefix that would look complete.
 bool materialize_prefix()
@@ -179,13 +199,19 @@ bool materialize_prefix()
     }
 
     sceKernelDebugOutText(0, "[ABEP] first run: unpacking the bundled Wine prefix\n");
-    if (!ensure_directory(kPrefixStaging)) {
+    if (lstat(kPrefixStaging, &info) == 0 && !remove_staging_tree(kPrefixStaging)) {
+        sceKernelDebugOutText(0, "[ABEP] cannot clean the interrupted prefix staging directory\n");
+        return false;
+    }
+    if (!ensure_directory("/data/prospero-win/prefixes") || mkdir(kPrefixStaging, 0777) != 0) {
         sceKernelDebugOutText(0, "[ABEP] cannot create the prefix directory\n");
         return false;
     }
 
     int files = 0;
     if (!copy_tree(kPrefixSource, kPrefixStaging, &files) || rename(kPrefixStaging, kPrefixTarget) != 0) {
+        if (!remove_staging_tree(kPrefixStaging))
+            sceKernelDebugOutText(0, "[ABEP] prefix staging cleanup failed\n");
         sceKernelDebugOutText(0, "[ABEP] prefix unpack failed, the next launch retries\n");
         return false;
     }
@@ -205,12 +231,32 @@ bool materialize_prefix()
 // Same reasoning for the profile: the runtime only reads it from the library directory.
 bool materialize_profile()
 {
-    if (file_exists(kProfileTarget))
+    FILE* bundled = fopen(kProfileSource, "rb");
+    if (!bundled)
+        return false;
+    FILE* installed = fopen(kProfileTarget, "rb");
+    bool identical = false;
+    if (installed) {
+        int a, b;
+        do {
+            a = fgetc(bundled);
+            b = fgetc(installed);
+        } while (a == b && a != EOF);
+        identical = a == EOF && b == EOF && !ferror(bundled) && !ferror(installed);
+        fclose(installed);
+    }
+    fclose(bundled);
+    if (identical)
         return true;
     struct stat info {};
     if (stat(kProfileSource, &info) != 0 || !S_ISREG(info.st_mode))
         return false;
-    if (!ensure_directory(kProfileDirectory) || !copy_file(kProfileSource, kProfileTarget)) {
+    if (!ensure_directory(kProfileDirectory))
+        return false;
+    char staging[kMaxPath];
+    snprintf(staging, sizeof(staging), "%s.%d.tmp", kProfileTarget, (int)getpid());
+    if (!copy_file(kProfileSource, staging) || rename(staging, kProfileTarget) != 0) {
+        unlink(staging);
         sceKernelDebugOutText(0, "[ABEP] cannot install the bundled profile\n");
         return false;
     }
