@@ -115,7 +115,8 @@ Do not read this repository as a claim of gameplay parity with the original game
 
 ## Credits and license
 
-The decompilation this port was built from comes from the **Angry Birds Epic Modding Hub**
+The decompilation this port was built from was published by **chuck6900**
+(<https://github.com/chuck6900>) and comes from the **Angry Birds Epic Modding Hub**
 Discord community — <https://discord.gg/angry-birds-epic-modding-hub-1224277794037698640>.
 Credit for that work belongs to the people who produced it there.
 

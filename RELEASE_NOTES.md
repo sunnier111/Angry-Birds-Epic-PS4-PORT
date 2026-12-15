@@ -45,5 +45,6 @@ Install at your own risk, on your own console. Full records, including failures,
 
 ## Credits
 
-The decompilation this port was built from comes from the **Angry Birds Epic Modding Hub**
+The decompilation this port was built from was published by **chuck6900**
+(<https://github.com/chuck6900>) and comes from the **Angry Birds Epic Modding Hub**
 Discord community: <https://discord.gg/angry-birds-epic-modding-hub-1224277794037698640>.
