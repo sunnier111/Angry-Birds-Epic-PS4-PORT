@@ -11,9 +11,9 @@
     "BuildLauncher": "9 passed, 0 failed",
     "UnityImportCompilation": "Not run",
     "DesktopPlayTesting": "Not run",
-    "PS4HardwareObservation": "unverified"
+    "PS4HardwareObservation": "Setup 01.03 completed and returned to XMB on the development console with an existing prefix. See setup-console-diagnosis.json."
   },
-  "SourceDrift": "Both local packages were rebuilt from the corrected launcher and verified by extraction. The console was not contacted or updated.",
+  "SourceDrift": "Both local packages were rebuilt and validated. Setup 01.03 was installed and tested on the development console. Game 01.02 hardware launch is unverified.",
   "Fixed": [
     {
       "Id": "setup-false-complete",
@@ -126,8 +126,8 @@
       "Id": "return-to-shell-unverified",
       "Severity": "medium",
       "Where": "Tools/StandaloneLauncher/main.cpp return_to_shell()",
-      "Problem": "sceSystemServiceNavigateToGoHome() followed by an endless sleep replaced the SIGSYS exit, but has never run on the console. If the shell refuses the request the app idles on a black screen.",
-      "Options": "Verify with the rebuilt setup package."
+      "Problem": "Setup 01.02 completed on an existing prefix. SceShellUI then crashed in the foreground-user event after sceSystemServiceNavigateToGoHome(). See Reports/setup-console-diagnosis.json.",
+      "Options": "The launcher now requests application termination via sceSystemServiceLoadExec(\"exit\", nullptr) and logs the result if it returns before waiting. Setup 01.03 passed the exit retest on the affected console. Verify first-run extraction with an isolated fresh prefix."
     },
     {
       "Id": "toolchain-depends-on-unity-6000",

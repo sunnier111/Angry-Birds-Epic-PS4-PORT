@@ -3,10 +3,10 @@
 Step-by-step for the two port packages. Both are installed through the console's package
 installer, and the setup app has to be started once before the game.
 
-| Package | Title ID | Size | SHA-256 |
-|---------|----------|------|---------|
-| `EpicPort-Setup.pkg` | `ABEP00002` | 471 924 736 B | `4E14C4D9B3811750925BD0F1159BCF7BDFFB2654B51F0B2DCF208C25C7274C8A` |
-| `AngryBirdsEpic-PS4-Game.pkg` | `ABEP00001` | 2 143 879 168 B | `A26AFF31D37499C3EBD7160E17963145956D0B67F2D4F93D90DBD6219889A03F` |
+| Package | Title ID | Version | Size | SHA-256 |
+|---------|----------|---------|------|---------|
+| `EpicPort-Setup.pkg` | `ABEP00002` | 01.03 | 471 924 736 B | `4514948037AAD0343746F5A149CA14FAC8B313E9ED8293DAA302B2FF8AD4B223` |
+| `AngryBirdsEpic-PS4-Game.pkg` | `ABEP00001` | 01.02 | 2 143 879 168 B | `54CE7A86D55C95067FBDB1067B1E45C9DFD9A031BFFA0140E51FE81E8ABD1F5F` |
 
 Why two: the game player alone is 1.47 GiB and the orbis-win runtime is another 0.5 GiB, so
 a package that also carried the Wine prefix would be 2.4 GiB — more than a release asset can
@@ -15,6 +15,8 @@ hold. The setup package carries the prefix (363 MB of files) and installs it for
 This is a homebrew deployment on a console you own. Nothing here is a Sony-sanctioned
 install path, and no step has been verified on more than the one console used for
 development.
+
+Build both packages locally using the [build instructions](../README.md#build). The release notes track the launcher, validation and hardware test scope.
 
 ## 0. What you need
 
@@ -66,10 +68,11 @@ On the console:
 
 1. Open **Settings → Debug Settings → Game → Package Installer**.
 2. Select **Epic Port Setup** and confirm the install.
-3. Start the **Epic Port Setup** tile from the XMB. It unpacks 1 815 files into
+3. On the XMB tile, select **Options → Information** and confirm version **01.03**.
+4. Start **Epic Port Setup**. A first run is designed to unpack 1 815 files into
    `/data/prospero-win/prefixes/epic-port-lab`, writes
-   `/data/prospero-win/profiles/epic-port-bundled.profile`, and requests a return to the XMB. That return is unverified on hardware.
-4. If the tile shows an error instead, look for the `[ABEP]` lines in the kernel log (TCP
+   `/data/prospero-win/profiles/epic-port-bundled.profile`, and asks SystemService to close the application. Closing automatically is expected. On the development PS4, Setup 01.03 completed and closed with an existing Wine prefix.
+5. If the tile shows an error instead, look for the `[ABEP]` lines in the kernel log (TCP
    port 3232) before trying again.
 
 On subsequent runs the launcher preserves an existing prefix and updates the installed runtime profile only if its bytes differ. It removes incomplete staging before retrying an interrupted extraction.
@@ -77,7 +80,8 @@ On subsequent runs the launcher preserves an existing prefix and updates the ins
 ## 4. Install and start the game
 
 1. Back in **Package Installer**, select **Angry Birds Epic** and confirm the install.
-2. Start the **Angry Birds Epic** tile.
+2. Select **Options → Information** on the XMB tile and confirm version **01.02**.
+3. Start **Angry Birds Epic**.
 
 Expect, in order: the launcher starts, the embedded orbis-win runtime comes up, the
 WindowsLab player opens at 1920x1080 and the game's own loading screen appears.
@@ -90,12 +94,13 @@ backs out. There is no mouse cursor — navigation is focus based.
 
 | Symptom | What it usually means |
 |---------|----------------------|
-| `CE-34878-0` on the setup tile (before build 31) | The launcher did its work and then exited by syscall, which the kernel refuses for an installed app. The rebuilt launcher asks the shell to go home. The hardware result is unverified. |
+| `CE-34878-0` on the setup tile (before build 31) | The launcher completed setup and then exited through a syscall the kernel rejected. |
+| `CE-36329-3` after Setup 01.02 logged `setup complete` | On the test console, the request to navigate home triggered a foreground-user exception in SceShellUI (`0x80960009`). Setup 01.03 requests application termination through SystemService. The replacement path closed normally after setup completion on the development console. |
 | `CE-36329-3` on the setup tile (builds that dropped `sce_module/`) | The klog shows `exception: 0xa0020102 (PRX_SCE_MODULE_LOAD_ERROR)` and `Lack of a .prx file in /app0/sce_module is detected`; the `copyin: eboot.bin has nonsleeping lock` line above it belongs to the same crash dump and is not a separate fault. Fixed: the current package ships all 17 `sce_module/*.prx` files. |
 | `CE-30008-1` on launch | The launcher could not hand over to the runtime. Check that the game package is the current one (magic bytes of `eboot.bin` are `4F 15 3D 1D`) and that the setup app was run at least once. |
-| Game starts, black window, no game | The runtime came up without the prefix. Run the setup app once, then try the game again. |
-| Stuck on the loading screen | The runtime started but the prefix or profile does not match the player. |
-| Black screen, no error | The runtime opened a window but graphics did not initialise. Confirm the profile still says `graphics = dxvk` and `desktop = 1920x1080`. |
+| Game starts, black window, no game | Check the runtime log and verify that setup created the prefix and installed the profile. |
+| Stuck on the loading screen | Check the runtime and player logs for the last completed startup step. |
+| Black screen, no error | Check the runtime and player logs for graphics errors. Confirm the profile still says `graphics = dxvk` and `desktop = 1920x1080`. |
 | Package installer does not list a file | The file is not in `/data/pkg`, the transfer is incomplete, or the name lost its `.pkg` extension. |
 | Setup app ends immediately and the game still fails | Look for `[ABEP] prefix unpack failed, the next launch retries` in the kernel log: the copy was interrupted, start the setup tile again. |
 
@@ -113,12 +118,11 @@ shows an error code before any runtime screen appears.
 
 - Both packages built and digest-validated: yes (`Reports/one-pkg-game-build.json`,
   `Reports/setup-pkg-build.json`).
-- Earlier packages were installed and their XMB tiles observed. Installation of these rebuilt packages is unverified.
+- Setup 01.03 was installed and launched. The console log confirmed setup completion and a normal return to the XMB with an existing Wine prefix.
 - Game running from its tile: **not verified.** The only recorded tile start returned
   `CE-30008-1` (`Reports/one-pkg-launch-attempt.json`). The orbis-win runtime app itself
   has been observed running and reading the game pad, which is a different thing.
-- **The setup app unpacking the prefix and installing the profile is new and has not been
-  run on a console.** Until it is, expect the possibility described in the table above.
+- Fresh Wine prefix extraction and profile installation on first launch are unverified. The confirmed hardware test reused an existing prefix and a matching profile.
 - Focus navigation, shop, elixirs and the level-info overlay: verified on the desktop
   WindowsLab player; several newer features are still unconfirmed on hardware.
 - Frame rate and memory on base hardware: not measured.

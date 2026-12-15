@@ -1,0 +1,67 @@
+{
+  "CapturedUtc": "2026-12-15T20:48:44.6439325Z",
+  "UserReportedError": "CE-36329-3 on opening Epic Port Setup",
+  "InstalledTitleId": "ABEP00002",
+  "InstalledAppVersion": "01.02",
+  "InstalledPackageBytes": 471924736,
+  "InstalledPackageHeaderDigest": "091B84FAC617BF115343F0749B94CEAD8D7DB3B409228A07D38146019AE13602",
+  "InstalledPackageHeaderDigestMatchesLocal": true,
+  "InstalledMetadataSource": "/system_data/priv/appmeta/ABEP00002/param.sfo and /user/app/ABEP00002/app.json",
+  "StagedPackageBytes": 471924736,
+  "ExistingPrefixRegistryFiles": [
+    "system.reg",
+    "user.reg",
+    "userdef.reg"
+  ],
+  "InstalledProfileMatchesBundledSHA256": true,
+  "Klog": "Reports/setup-klog-20261215-204945.log",
+  "RootCause": "The reported CE-36329-3 corresponds to a SceShellUI crash after the setup requests navigation home. The underlying foreground-user error is unverified.",
+  "SetupLaunchByAgent": false,
+  "RetestUtc": "2026-12-15T20:51:40.2939191Z",
+  "KlogEvidence": {
+    "AppVersion": "01.02",
+    "Setup": [
+      "[ABEP] one-pkg bootstrap entered",
+      "[ABEP] existing Wine prefix found, left untouched",
+      "[ABEP] setup complete: no runtime in this package",
+      "[ABEP] asking the shell to return to the home screen"
+    ],
+    "ShellException": "SceShellUI (NPXS20001), SYSTEM_VM_RUNTIME 0xa0028401, PsmNativeException 0x80960009 in SetForegroundUserId via PSButtonListener"
+  },
+  "RemainingVerification": "Fresh prefix extraction, launch on other consoles, and game tile launch remain unverified.",
+  "ExitFixCandidate": {
+    "Previous": "sceSystemServiceNavigateToGoHome()",
+    "Replacement": "sceSystemServiceLoadExec(\"exit\", nullptr)",
+    "ReturnedRequest": "Log return code and wait for application closure.",
+    "SetupAppVersion": "01.03",
+    "GameAppVersion": "01.02",
+    "PackageValidation": "Each package passed all 28 PkgTool pkg_validate checks. Extracted SFO identifies the expected versions and title IDs.",
+    "Sources": [
+      "https://github.com/bucanero/PS4CheatsManager/blob/main/source/main.c",
+      "https://github.com/alechurri/Crash-Team-Racing-Turbocharged-ps4/releases/tag/v0.1.2-ps4"
+    ],
+    "HardwareStatus": "Verified on the development PS4 with an existing Wine prefix.",
+    "SetupTransfer": {
+      "RemotePath": "/data/pkg/EpicPort-Setup.pkg",
+      "RemoteBytes": 471924736,
+      "LocalSHA256": "4514948037AAD0343746F5A149CA14FAC8B313E9ED8293DAA302B2FF8AD4B223",
+      "Result": "FTP upload completed. FTP SIZE matches the local file."
+    },
+    "HardwareRetest": {
+      "ObservedUtc": "2026-12-15T21:10:07.9161509Z",
+      "AppVersion": "01.03",
+      "UserObservation": "The app opened and closed shortly afterward.",
+      "Klog": [
+        "ScePatchChecker: title_id='ABEP00002', app_version='01.03'",
+        "[ABEP] existing Wine prefix found, left untouched",
+        "[ABEP] setup complete: no runtime in this package",
+        "[ABEP] requesting application exit through SystemService",
+        "[Syscore App] processParam: elfPath = exit",
+        "[SL] AppFocusChanged [ABEP00002] -> [NPXS20001]",
+        "[sceProcessStarter] ProcessTerm() ABEP00002",
+        "[BGFT] GameStopped(ABEP00002, 2) end"
+      ],
+      "Result": "Setup completed and the XMB regained focus. No SceShellUI exception or rejected exit request was observed in the captured launch and close."
+    }
+  }
+}

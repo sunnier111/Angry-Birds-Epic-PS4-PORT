@@ -1,5 +1,5 @@
 {
-  "GeneratedUtc": "2026-12-14T22:00:36.414939+00:00",
+  "GeneratedUtc": "2026-12-15T21:03:20.1401205Z",
   "Status": "rebuilt-validated-current-hardware-unverified",
   "Decision": "The single 2.4 GB package was split into two. The player plus the orbis-win runtime already fill GitHub's 2 GiB release-asset limit, so the Wine prefix cannot travel in the same file.",
   "Packages": [
@@ -10,10 +10,10 @@
       "TitleId": "ABEP00001",
       "ContentId": "IV0000-ABEP00001_00-ABEPICPORT000001",
       "Bytes": 2143879168,
-      "SHA256": "A26AFF31D37499C3EBD7160E17963145956D0B67F2D4F93D90DBD6219889A03F",
+      "SHA256": "54CE7A86D55C95067FBDB1067B1E45C9DFD9A031BFFA0140E51FE81E8ABD1F5F",
       "Payload": "player 792 files, embedded orbis-win runtime, runtime profile",
-      "Validation": "pkg_validate exit 0, all 28 checks OK. Extracted eboot.bin magic 4F 15 3D 1D, 17 sce_module PRXs. Extracted SFO title, title ID, content ID and APP_VER match this entry. APP_TYPE=1, ATTRIBUTE=0, SYSTEM_VER=0.",
-      "AppVersion": "01.01"
+      "Validation": "pkg_validate exit 0, all 28 checks OK. Extracted SFO matches APP_VER 01.02 and TITLE_ID ABEP00001. Builder verified staged SELF magic 4F 15 3D 1D.",
+      "AppVersion": "01.02"
     },
     {
       "Role": "Setup",
@@ -22,16 +22,16 @@
       "TitleId": "ABEP00002",
       "ContentId": "IV0000-ABEP00002_00-ABEPICPORT000002",
       "Bytes": 471924736,
-      "AppVersion": "01.02",
-      "SHA256": "4E14C4D9B3811750925BD0F1159BCF7BDFFB2654B51F0B2DCF208C25C7274C8A",
+      "AppVersion": "01.03",
+      "SHA256": "4514948037AAD0343746F5A149CA14FAC8B313E9ED8293DAA302B2FF8AD4B223",
       "Payload": "Wine prefix 1815 files / 362 805 213 B, runtime profile, all 17 sce_module/*.prx, no player and no runtime",
-      "Validation": "pkg_validate exit 0, all 28 checks OK. Extracted eboot.bin magic 4F 15 3D 1D, 17 sce_module PRXs. Extracted SFO title, title ID, content ID and APP_VER match this entry. APP_TYPE=1, ATTRIBUTE=0, SYSTEM_VER=0.",
+      "Validation": "pkg_validate exit 0, all 28 checks OK. Extracted SFO matches APP_VER 01.03 and TITLE_ID ABEP00002. Builder verified staged SELF magic 4F 15 3D 1D.",
       "Supersedes": "Artifacts\\EpicPort-Setup-30.pkg (APP_VER 01.00), which reached main and then died on exit with CE-34878-0; and every build that dropped sce_module/, which the kernel refused with CE-36329-3"
     }
   ],
   "Bootstrap": {
     "Shared": "Tools/StandaloneLauncher/main.cpp, one binary in both packages",
-    "Setup": "Updates the bundled profile when missing or different. Unpacks a missing prefix through the sibling staging directory and renames it on success. Requests the home screen when finished.",
+    "Setup": "Updates the bundled profile when missing or different. Unpacks a missing prefix through the sibling staging directory and renames it on success. Requests termination through sceSystemServiceLoadExec(\"exit\", nullptr) when finished. Logs the return code and waits if the request returns.",
     "Game": "Updates the bundled profile when missing or different and requires the installed prefix before handing off to the embedded runtime.",
     "Safety": "Reuses an existing prefix with system.reg or the marker. Refuses an incomplete existing prefix. Removes failed or interrupted staging without following symlinks."
   },
@@ -54,7 +54,7 @@
     "Fix": "The setup package ships the runtime package's whole sce_module/ set (17 PRXs) again. Verified in the built package's GP4 and file table.",
     "RuledOut": "The fself flags never mattered: create-fself.exe defaults to -ptype fake and -paid 0x3800000000000011, so the earlier --paid 0x3800000000000011 and the later --ptype fake produce the same SELF."
   },
-  "PS4HardwareObservation": "unverified for both rebuilt packages. No console connection, upload, installation or launch during this rebuild. Historical observations: The 12:49 UTC build (SHA-256 5C206D...) was uploaded to /data/pkg on the console and has not been launched. Earlier observation: setup-30 reached main on hardware (klog shows [ABEP] existing Wine prefix found, setup complete) and died on exit with CE-34878-0; the later ATTRIBUTE=0 / no-sce_module build never reached main. Nothing here proves that the setup app writes the prefix on a fresh console, that the profile install works, or that the game tile starts afterwards.",
+  "PS4HardwareObservation": "Setup 01.03 completed and returned control to the XMB on the development PS4 with an existing Wine prefix. Klog recorded the SystemService exit and documented no shell exception during the observed launch and close. See Reports/setup-console-diagnosis.json. Fresh prefix extraction, other consoles and Game 01.02 launch remain unverified.",
   "UnityImportCompilation": "Not run during this rebuild. The game package reuses the existing WindowsLab Mono player.",
   "DesktopPlayTesting": "Not run during this rebuild."
 }

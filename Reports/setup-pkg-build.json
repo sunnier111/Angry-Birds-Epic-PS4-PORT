@@ -1,10 +1,10 @@
 {
-  "GeneratedUtc": "2026-12-14T21:56:53.4577121Z",
+  "GeneratedUtc": "2026-12-15T21:02:06.0911497Z",
   "Status": "created-static-validation-passed-hardware-unverified",
   "Mode": "Setup",
   "Package": "C:\\Users\\brun1\\Documents\\ChatGPT\\PS4 PORT\\Artifacts\\EpicPort-Setup.pkg",
   "Bytes": 471924736,
-  "SHA256": "4E14C4D9B3811750925BD0F1159BCF7BDFFB2654B51F0B2DCF208C25C7274C8A",
+  "SHA256": "4514948037AAD0343746F5A149CA14FAC8B313E9ED8293DAA302B2FF8AD4B223",
   "Title": "Epic Port Setup",
   "TitleId": "ABEP00002",
   "ContentId": "IV0000-ABEP00002_00-ABEPICPORT000002",

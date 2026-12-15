@@ -29,10 +29,9 @@ Preparation, Unity build and PKG packaging are scripted and repeatable
 - `Game/` — the adapted Unity project: game scripts, assets and the prepared WindowsLab player.
 - `Tests/` — host-side checks for pointer, input bridge, storage, profile lifecycle,
   local assets, localization flow and Unity API compile.
-- `Artifacts/` — build metadata; the packages themselves are release assets (see **Install on a console**).
+- `Artifacts/` — build metadata; locally built packages and build metadata (see **Install on a console**).
 - `Reports/` — exact verification records, including failures.
 - `docs/` — handoff notes, route analysis, console run procedure.
-- `graphify-out/` — knowledge graph of the project and its route report.
 
 ## Requirements
 
@@ -64,19 +63,19 @@ whatever state the package carries, then starts the runtime if the package has o
 
 ## Install on a console
 
-Two packages, no console preparation:
+Build the two packages above, then follow the installation guide for setup 01.03 and game 01.02.
 
 | Package | What it installs |
 |---------|------------------|
-| `EpicPort-Setup.pkg` (`ABEP00002`, 472 MB) | the Wine prefix and the runtime profile, unpacked to `/data/prospero-win/` when the tile is started once |
-| `AngryBirdsEpic-PS4-Game.pkg` (`ABEP00001`, 2 143 879 168 B) | the player, the orbis-win runtime and the profile |
+| `EpicPort-Setup.pkg` (`ABEP00002`, 01.03) | the Wine prefix and the runtime profile, unpacked to `/data/prospero-win/` when the tile is started once |
+| `AngryBirdsEpic-PS4-Game.pkg` (`ABEP00001`, 01.02) | the player, the orbis-win runtime and the profile |
 
 They are separate because the player plus the runtime already fill a 2 GiB release asset;
 the setup package carries the prefix instead. An existing prefix is left alone, so saves
 survive a reinstall.
 
 ```powershell
-.\Tools\Install-Port.ps1 -ConsoleHost 192.168.100.212
+.\Tools\Install-Port.ps1 -ConsoleHost <CONSOLE_IP>
 ```
 
 That checks both SHA-256 values, uploads both packages to `/data/pkg/` and verifies their
@@ -102,7 +101,7 @@ Separate statements, because they are separate facts:
 | Unity import/compilation | Passing on 2021.3.6f1 (build log in `Reports/`) |
 | Desktop play testing | Performed on WindowsLab for navigation, shop, elixirs, outlines |
 | PS4 build | Built: game package 2 143 879 168 B + setup package 471 924 736 B, both digest-validated |
-| PS4 hardware observation | Partial: both packages install and show their tiles; the orbis-win runtime app itself was observed running and reading the game pad. The game tile has not started: the only recorded launch returned `CE-30008-1`, and the setup app has never completed on a console. |
+| PS4 hardware observation | Setup 01.03 completed and returned to the XMB on the development console with an existing Wine prefix. Fresh extraction, compatibility on additional consoles and the Game 01.02 tile launch are unverified. |
 
 Known gaps: the packaged `Assets/Resources/Loca` tables deserialize but hold 5603 entries
 where the valid live Western tables hold 5662, so they are not a full substitute for them;

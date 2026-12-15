@@ -20,7 +20,7 @@ $title = if ($includePlayer) { 'Angry Birds Epic' } else { 'Epic Port Setup' }
 $titleId = if ($includePlayer) { 'ABEP00001' } else { 'ABEP00002' }
 $contentId = if ($includePlayer) { 'IV0000-ABEP00001_00-ABEPICPORT000001' } else { 'IV0000-ABEP00002_00-ABEPICPORT000002' }
 # Higher than any installed copy so the package installer replaces it instead of refusing.
-$appVersion = if ($includePlayer) { '01.01' } else { '01.02' }
+$appVersion = if ($includePlayer) { '01.02' } else { '01.03' }
 if (!$PackagePath) {
     $PackagePath = Join-Path $root $(if ($includePlayer) { 'Artifacts\AngryBirdsEpic-PS4-Game.pkg' } else { 'Artifacts\EpicPort-Setup.pkg' })
 }

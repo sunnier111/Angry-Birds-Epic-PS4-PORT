@@ -264,13 +264,16 @@ bool materialize_profile()
     return true;
 }
 
-// An installed app cannot end by returning from main: exit() reaches _exit(), the
-// kernel refuses that syscall (signal 12, SIGSYS) and the shell reports CE-34878-0.
-// Asking the shell to go home and idling until it closes us is the only clean end.
+// The shell's synthetic home-button event crashed SceShellUI on the test console.
+// Request application termination through SystemService and wait if it returns.
 [[noreturn]] void return_to_shell()
 {
-    sceKernelDebugOutText(0, "[ABEP] asking the shell to return to the home screen\n");
-    sceSystemServiceNavigateToGoHome();
+    sceKernelDebugOutText(0, "[ABEP] requesting application exit through SystemService\n");
+    const int32_t result = sceSystemServiceLoadExec("exit", nullptr);
+    char failed[128];
+    snprintf(failed, sizeof(failed), "[ABEP] exit request returned 0x%08x (%d); close the application from the PS menu\n",
+             static_cast<unsigned int>(result), static_cast<int>(result));
+    sceKernelDebugOutText(0, failed);
     for (;;)
         sceKernelUsleep(1000000);
 }

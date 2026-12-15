@@ -1,5 +1,5 @@
 {
-  "GeneratedUtc": "2026-12-14T21:54:46.9098743Z",
+  "GeneratedUtc": "2026-12-15T20:57:46.4060797Z",
   "Checks": 9,
   "Failures": 0,
   "Scope": "Build launcher rejection paths on a temporary project; no Unity process or game build",

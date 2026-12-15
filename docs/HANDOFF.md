@@ -1,5 +1,15 @@
 # PS4 PORT — handoff
 
+## 15 December 2026 — Setup 01.03 closes normally on the development console
+
+Setup 01.02 completed with an existing Wine prefix, then crashed SceShellUI while
+requesting home navigation. The shared launcher now requests application termination
+through SystemService. The log for Setup 01.03 shows setup completion, process
+termination and restored XMB focus. Fresh prefix extraction and Game 01.02 launch
+remain unverified. See [installation](INSTALL.md) and
+[console diagnosis](../Reports/setup-console-diagnosis.json).
+
+
 ## 24 November — private One-PKG installer installed, launch error still open
 
 The private package `Artifacts/AngryBirdsEpic-PS4-OnePkg.pkg` (2,143,354,880 bytes, SHA-256
